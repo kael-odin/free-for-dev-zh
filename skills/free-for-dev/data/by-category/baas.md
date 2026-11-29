@@ -1,4 +1,4 @@
-# BaaS（21 条服务）
+# BaaS（20 条服务）
 
 
   * [Activepieces](https://www.activepieces.com) - 构建自动化流程，在你的应用后端把多个应用连接起来。例如，当应用中触发某个事件时发送 Slack 消息，或向 Google Sheet 添加一行。免费额度为每月最多 5,000 个任务。 🟡
@@ -6,10 +6,9 @@
   * [backendless.com](https://backendless.com/) - 面向移动端和 Web 的 BaaS，免费提供 1 GB 文件存储、每月 50,000 条推送通知，以及表中 1000 个数据对象。 ✅
   * [connectycube.com](https://connectycube.com) - 不限量的聊天消息、点对点语音与视频通话、文件附件和推送通知。应用用户数不超过 1000 时免费。 ❓
   * [convex.dev](https://convex.dev/) - 响应式后端即服务（BaaS），托管你的数据（支持关联关系的文档与可序列化的 ACID 事务）、serverless 函数，以及向各类客户端流式推送更新的 WebSocket。小项目免费——最多 1M 条记录、每月 5M 次函数调用。 ❓
-  * [ETLR](https://etlr.io) - 使用 YAML 定义、版本管理并部署自动化脚本。面向开发者的拖拽式自动化工具替代方案。可用于定时任务、AI agent 和基础设施监控。免费额度为每月 100 credits。 ✅
   * [Flutter Flow](https://flutterflow.io) - 无需编写一行代码即可构建 Flutter 应用 UI。还提供 Firebase 集成。免费计划包含 UI Builder 的完整访问权限和免费模板。 ✅
   * [getstream.io](https://getstream.io/) - 用几个小时（而非几周）构建可扩展的应用内聊天、消息、音视频和 Feed 流。 ✅
-  * [IFTTT](https://ifttt.com) - 自动化你常用的应用和设备。免费 2 个 Applet。 ✅
+  * [IFTTT](https://ifttt.ai/) - 自动化你常用的应用和设备。免费 2 个 Applet。 ✅
   * [Integrately](https://integrately.com) - 一键自动化繁琐任务。免费 100 个任务，15 分钟（执行间隔）。 ✅
   * [LeanCloud](https://leancloud.app/) - 移动后端服务。免费提供 1GB 数据存储、256MB 实例、每日 3K API 请求和每日 10K 推送。（API 与 Parse Platform 非常相似） ✅
   * [nhost.io](https://nhost.io) - 面向 Web 和移动应用的 Serverless 后端。免费计划包含 PostgreSQL、GraphQL (Hasura)、身份验证、存储和 Serverless Functions。 ✅

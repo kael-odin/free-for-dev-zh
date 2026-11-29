@@ -10,7 +10,7 @@
   * [jsdelivr.com](https://www.jsdelivr.com/) - 免费、快速且可靠的开源 CDN。支持 npm、GitHub、WordPress、Deno 等。 🔴
   * [Microsoft Ajax](https://learn.microsoft.com/en-us/aspnet/ajax/cdn/overview) - Microsoft Ajax CDN 托管了 jQuery 等流行的第三方 JavaScript 库，方便你轻松地将它们添加到 Web 应用中 ✅
   * [Namecheap Supersonic](https://www.namecheap.com/supersonic-cdn/#free-plan) - 免费 DDoS 防护 ✅
-  * [ovh.ie](https://www.ovh.ie/ssl-gateway/) - 免费 DDoS 防护与 SSL 证书 ✅
+  * [ovh](https://www.ovhcloud.com/en-ie/security/ssl-gateway/) - 免费 DDoS 防护与 SSL 证书 ✅
   * [PromoProxy](https://promoproxy.net/) - 免费的云端 Secure Web Gateway（安全 Web 网关）。免费套餐最多支持 5 个用户，每天 1 GB。 ✅
   * [raw.githack.com](https://raw.githack.com/) - **rawgit.com** 的现代替代品，直接使用 Cloudflare 托管文件 ✅
   * [Skypack](https://www.skypack.dev/) - 100% 原生 ES Module 的 JavaScript CDN。每个域名每月 100 万次请求免费。 ✅

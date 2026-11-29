@@ -1,4 +1,4 @@
-# 源代码仓库（12 条服务）
+# 源代码仓库（13 条服务）
 
 
   * [Bitbucket](https://bitbucket.org/) - 最多 5 名用户可使用不限量的公开和私有 Git 仓库，并附带用于 CI/CD 的 Pipelines。 🟡
@@ -13,6 +13,7 @@
   * [RocketGit](https://rocketgit.com) - 基于 Git 的代码仓库托管服务。提供不限数量的公开和私有仓库。 ✅
   * [savannah.gnu.org](https://savannah.gnu.org/) - 为自由软件项目提供协作式软件开发管理服务（面向 GNU 项目）。 ✅
   * [savannah.nongnu.org](https://savannah.nongnu.org/) - 为自由软件项目提供协作式软件开发管理服务（面向非 GNU 项目）。 ✅
+  * [Upstream](https://upstream.codes/) - Over 10,000 pushes/sec, the fastest Git host. 100 free repos, public or private, with LFS, merge checks, semantic code search, and AI ❓
 
 **[⬆️ 返回顶部](#table-of-contents)**
 

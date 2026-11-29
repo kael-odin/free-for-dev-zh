@@ -1,4 +1,4 @@
-# 其他免费资源（11 条服务）
+# 其他免费资源（12 条服务）
 
 
   * [get.localhost.direct](https://get.localhost.direct) - 为 localhost 开发提供更优的 `*.localhost.direct` 通配符 SSL 证书（由公共 CA 签发），支持子域名 ❓
@@ -12,6 +12,7 @@
   * [SimpleBackups.com](https://simplebackups.com/) - 面向服务器和数据库（MySQL、PostgreSQL、MongoDB）的备份自动化服务，备份直接存储到云存储服务商（AWS、DigitalOcean 和 Backblaze）。提供支持 1 个备份的免费计划。 ✅
   * [SimpleRestore](https://simplerestore.io) - 轻松完成 MySQL 备份恢复。无需代码或服务器，即可将 MySQL 备份恢复到任意远程数据库。 ❓
   * [SnapShooter](https://snapshooter.com/) - 面向 DigitalOcean、AWS、LightSail、Hetzner 和 Exoscale 的备份解决方案，支持将数据库、文件系统和应用直接备份到基于 s3 的存储。提供每日备份 1 个资源的免费计划。 ✅
+  * [VPS Snaps](https://vpssnaps.com) - Automated server backups and snapshots across 8 cloud providers, stored in your own bucket or Google Drive. Free plan: 1 server, daily backups, no credit card. ❓
 
 **[⬆️ 返回顶部](#table-of-contents)**
 

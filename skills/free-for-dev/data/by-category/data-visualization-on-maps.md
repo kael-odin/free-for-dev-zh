@@ -1,4 +1,4 @@
-# 地图数据可视化（22 条服务）
+# 地图数据可视化（24 条服务）
 
 
   * [Clockwork Micro](https://clockworkmicro.com/) - 像钟表一样精准运转的地图工具。每月 50,000 次免费查询（地图瓦片、db2vector、高程）。 ✅
@@ -19,10 +19,12 @@
   * [maptiler.com](https://www.maptiler.com/cloud/) - 矢量地图、地图服务及用于地图可视化的 SDK。提供每周更新的免费矢量瓦片和四种地图样式。 ✅
   * [nominatim.org](https://nominatim.org/) - OpenStreetMap 的免费地理编码服务，提供全球地址搜索功能和逆地理编码能力。 ✅
   * [opencagedata.com](https://opencagedata.com) - 聚合 OpenStreetMap 及其他开放地理数据源的地理编码 API。每天 2,500 次免费查询。 ✅
+  * [opengeocoding.com](https://opengeocoding.com) - Source-available geocoder in Rust: address search, autocomplete and reverse geocoding on open data. Self-host it or use the hosted API. Fifty thousand free queries/month. ❓
   * [osmnames](https://osmnames.org/) - 地理编码服务，搜索结果按相关 Wikipedia 页面的热度排序。 ✅
   * [positionstack](https://positionstack.com/) - 为全球地点和坐标提供免费地理编码。个人使用每月 25,000 次请求。 ✅
-  * [stadiamaps.com](https://stadiamaps.com/) - 地图瓦片、路径规划、导航及其他地理空间 API。非商业用途和测试每天 2,500 次免费地图浏览和 API 请求。 ✅
+  * [stadiamaps.com](https://stadiamaps.com/) - Map tiles, routing, navigation, and other geospatial APIs. 200,000 free credits/month for non-commercial usage and testing. ❓
   * [SqlInt](https://sqlint.com) - 浏览器内 SQL 工作区，附带多种免费工具，包括 JOIN 可视化、SQL 格式化器、CSV/JSON 转 SQL 转换器以及练习题，无需账号或信用卡。 ✅
+  * [waymorphic.com](https://waymorphic.com/) - Vector map tiles (OpenMapTiles schema), MapLibre styles, geocoding and reverse geocoding APIs. No API key, no request limit, fair use policy. ❓
 
 **[⬆️ 返回顶部](#table-of-contents)**
 

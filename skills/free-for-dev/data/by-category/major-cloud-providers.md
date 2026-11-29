@@ -1,18 +1,18 @@
-# 主要云服务提供商（73 条服务）
+# 主要云服务提供商（84 条服务）
 
 
   * [Google Cloud Platform](https://cloud.google.com) 🟡
-    - App Engine - 每天 28 小时前端实例，9 小时后端实例
-    - Cloud Firestore - 1GB 存储，每天 50,000 次读取、20,000 次写入、20,000 次删除
-    - Compute Engine - 1 台非抢占式 e2-micro 实例、30GB HDD、5GB 快照存储（仅限特定区域）、每月从北美到所有区域目的地（不含中国和澳大利亚）的 1GB 网络出站流量
-    - Cloud Storage - 5GB 存储，1GB 网络出站流量
-    - Cloud Shell - 基于网页的 Linux shell/主 IDE，附带 5GB 持久化存储。每周限 60 小时
-    - Cloud Pub/Sub - 每月 10GB 消息量
-    - Cloud Functions - 每月 200 万次调用（包括后台调用和 HTTP 调用）
-    - Cloud Run - 每月 200 万次请求、360,000 GB-秒内存、180,000 vCPU-秒计算时间、每月 1 GB 从北美区域发出的网络出站流量
-    - Google Kubernetes Engine - 单个区域级集群免收集群管理费，每个用户节点按标准 Compute Engine 价格计费
-    - BigQuery - 每月 1 TB 查询量、每月 10 GB 存储空间
-    - Cloud Build - 每天 120 构建分钟
+    * [App Engine](https://cloud.google.com/appengine) - 28 frontend instance hours per day, nine backend instance hours per day ❓
+    * [Cloud Firestore](https://cloud.google.com/firestore) - 1GB storage, 50,000 reads, 20,000 writes, 20,000 deletes per day ❓
+    * [Compute Engine](https://cloud.google.com/compute) - 1 non-preemptible e2-micro, 30GB HDD, 5GB snapshot storage (restricted to certain regions), 1 GB network egress from North America to all region destinations (excluding China and Australia) per month ❓
+    * [Cloud Storage](https://cloud.google.com/storage) - 5GB, 1GB network egress ❓
+    * [Cloud Shell](https://cloud.google.com/shell) - Web-based Linux shell/primary IDE with 5GB of persistent storage. 60-hour limit per week ❓
+    * [Cloud Pub/Sub](https://cloud.google.com/pubsub) - 10GB of messages per month ❓
+    * [Cloud Functions](https://cloud.google.com/functions) - 2 million invocations per month (includes both background and HTTP invocations) ❓
+    * [Cloud Run](https://cloud.google.com/run) - 2 million requests per month, 360,000 GB-seconds memory, 180,000 vCPU-seconds of compute time, 1 GB network egress from North America per month ❓
+    * [Google Kubernetes Engine](https://cloud.google.com/kubernetes-engine) - No cluster management fee for one zonal cluster. Each user node is charged at standard Compute Engine pricing ❓
+    * [BigQuery](https://cloud.google.com/bigquery) - 1 TB of querying per month, 10 GB of storage each month ❓
+    * [Cloud Build](https://cloud.google.com/build) - 120 build-minutes per day ❓
     * [Google Colab](https://colab.research.google.com/) - 免费的 Jupyter Notebooks 开发环境。 ❓
     * [Kaggle](https://www.kaggle.com/) - 提供 4 核 CPU、30 GB 内存的 Jupyter Notebooks 计算环境，无每周使用量限制。完成手机号验证后，可免费添加 1 块 Nvidia Tesla P100 GPU 或 2 块 Nvidia Tesla T4 GPU，每周使用限额为 30 GPU 小时。完成身份验证后，可免费使用 1 台配备 96 核 CPU 和 330 GB 内存的 TPU v3-8，每周使用限额为 20 小时。详情请查看 [技术规格](https://www.kaggle.com/docs/notebooks#technical-specifications)。 🟡
     * [ChromeRemoteDesktop](https://remotedesktop.google.com/) - 免费的远程桌面应用，可连接的设备数量几乎没有限制，隶属于 Google，因此需要 Google 账号。 🔴
@@ -39,7 +39,7 @@
     * [Active Directory](https://azure.microsoft.com/services/active-directory/) - 500,000 个对象 ❓
     * [Active Directory B2C](https://azure.microsoft.com/services/active-directory/external-identities/b2c/) - 每月 50,000 名存储用户 ❓
     * [Azure DevOps](https://azure.microsoft.com/services/devops/) - 5 名活跃用户，私有 Git 仓库数量不限 🟡
-    * [Azure Pipelines](https://azure.microsoft.com/services/devops/pipelines/) - 开源项目可在 Linux、macOS 和 Windows 上免费使用 10 个并行作业，时长不限 🟡
+    * [Azure Pipelines](https://azure.microsoft.com/services/devops/pipelines/) - 1 free job limited to 60 minutes per job, 1800 minutes per month for Linux, macOS, and Windows ❓
     * [Microsoft IoT Hub](https://azure.microsoft.com/services/iot-hub/) - 每天 8,000 条消息 🟡
     * [Load Balancer](https://azure.microsoft.com/services/load-balancer/) - 750 小时、15GB 数据处理量和 5 条规则（12 个月） 🟡
     * [Notification Hubs](https://azure.microsoft.com/services/notification-hubs/) - 100 万条推送通知 🟡

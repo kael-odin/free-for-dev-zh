@@ -1,7 +1,8 @@
-# 教育与职业发展（21 条服务）
+# 教育与职业发展（24 条服务）
 
 
-  * [Cisco Networking Academy, Skills for All](https://skillsforall.com/) - 提供与认证对齐的免费课程，主题涵盖网络安全、网络技术和 Python。 ✅
+  * [BylineCV](https://bylinecv.com/) - Form-based CV and cover letter builder to pass ATS filters and organize all your versions in one place. Free forever for core CV building, exports, and storage, with daily AI limits. ❓
+  * [Cisco Networking Academy](https://netacad.com/) - 提供与认证对齐的免费课程，主题涵盖网络安全、网络技术和 Python。 ✅
   * [CloudCertPrep](https://cloudcertprep.io) - 免费、开源的 AWS 认证模拟考试题库，针对 CLF-C02 提供 1,050+ 道题目。功能包括限时模拟考试、按知识域练习、间隔重复和进度跟踪。 ✅
   * [CodeTrain](https://codetrain.ai) - AI 编程导师，在你自己的代码库上进行教学，绝不替你写代码。免费额度：每月 10 节浏览器内课程，Python/JS 在客户端运行，无需绑定信用卡。 ❓
   * [DeepLearning.AI Short Courses](https://www.deeplearning.ai/short-courses/) - 由业界顶尖专家讲授的免费短课程，可在一小时或更短时间内上手最新的生成式 AI 工具与技术。 ✅
@@ -19,6 +20,8 @@
   * [MIT OpenCourseWare](https://ocw.mit.edu/) - MIT OpenCourseWare 在线发布超过 2,500 门 MIT 课程的资料，免费与世界各地的学习者和教育者分享知识。YouTube 频道见 [@mitocw](https://www.youtube.com/@mitocw/featured)。 ✅
   * [Reactive Resume](https://rxresu.me) - 免费开源的简历构建工具，内置数十种模板。可导出为 PDF、DOCX，还支持（默认关闭、可自行开启）生成公开可分享的简历链接。 ✅
   * [Roadmap.sh](https://roadmap.sh) - 免费的学习路线图，涵盖从 Blockchain 到 UX Design 等开发领域的方方面面。 ✅
+  * [SharpSkill](https://sharpskill.dev/) - Free tier of a technical interview preparation platform including cheatsheets, flashcards, tests and code review exercises in 20 technologies, plus public job market data by technology and country. ❓
+  * [TCM Academy Free Tier](https://tcm-sec.com/academy/tcm-academy-free-tier/) - Free, full six course tier with over 40 hours of training for IT beginners. ❓
   * [The Odin Project](https://www.theodinproject.com/) - 免费的开源平台，课程内容专注于用于 Web 开发的 JavaScript 和 Ruby。 ✅
   * [W3Schools](https://www.w3schools.com/) - 提供 HTML、CSS、JavaScript 等 Web 开发技术的免费教程。 ✅
   * [WebTerm Learn](https://learn.webterm.app) - 在浏览器内的模拟终端中学习 Linux 终端、Git 和 Vim。全部 129 节课程免费；每门课程的第一节无需账号。 ❓

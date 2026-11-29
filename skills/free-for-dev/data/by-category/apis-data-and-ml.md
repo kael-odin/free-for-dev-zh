@@ -1,4 +1,4 @@
-# API、数据与机器学习（139 条服务）
+# API、数据与机器学习（152 条服务）
 
 
   * [Abstract API](https://www.abstractapi.com) - 面向多种用例的 API 套件，包括 IP 地理定位、电话号码验证和邮箱验证等。 ✅
@@ -7,8 +7,9 @@
   * [Apify](https://www.apify.com/) - 网页抓取与自动化平台，可为任意网站创建 API 并提取数据。提供现成的爬虫、集成代理和定制方案。免费计划每月赠送 $5 平台额度。 ✅
   * [APITemplate.io](https://apitemplate.io) - 通过简单的 API 或 Zapier、Airtable 等自动化工具自动生成图片和 PDF 文档，无需 CSS/HTML。免费计划包含每月 50 张图片和 3 个模板。 ✅
   * [APIVerve](https://apiverve.com) - 可免费即时使用 120+ 个 API，注重质量、一致性与可靠性。免费套餐每月最多 50 个 API Token。（2025-06-25 时可能已下线） ❓
-  * [Arize AI](https://arize.com/) - AI 可观测性与评估平台，帮助团队理解、评估并持续改进 AI agent 与应用。免费计划包含不限用户数与评估次数、每月 25k spans 与 1GB 数据摄入、15 天数据保留，以及 Signal（每月 10 个 issue）。无需信用卡。也可通过开源的 Arize Phoenix 自托管。 🟡
+  * [App AI Gateway](https://appaigateway.com/) - Gateway/proxy for calling AI providers from iOS applications without shipping provider keys or building your own backend. Only allows requests from your real app via App Attest, with rate limits and budgets per user and per app. The free plan includes 1,000 requests per month, no card required. ❓
   * [Beeceptor](https://beeceptor.com) - 无代码的云端平台，用于 Mock 和调试多协议 API（REST、SOAP、gRPC 与 GraphQL），提供即时可用的服务器，支持基于规则的逻辑、CRUD 与有状态 Mock、代理转发以及 CORS 管理，加快集成与测试。免费计划每天包含 50 次请求，并提供公开的 dashboard/endpoint，任何拿到 dashboard URL 的人都可以查看提交的请求和响应。 ✅
+  * [Beliq](https://beliq.eu) - European REST API platform for e-invoicing, including generating, validating and delivering e-invoices. The free plan includes 20 live documents/month, plus 400 sandbox documents/month (no card required). ❓
   * [BigDataCloud](https://www.bigdatacloud.com/) - 为现代 Web 提供快速、准确且免费的 API（不限量或每月最多 10K-50K 次），涵盖 IP 地理定位、逆地理编码、网络洞察、邮箱与手机号验证、客户端信息等。 ✅
   * [Brave Search API](https://brave.com/search/api/) - 独立的 Web、新闻、图片、视频搜索及 AI/LLM 上下文 API，适合 RAG 流水线和 AI agent。免费层每月包含 $5 额度（需信用卡验证）。 🟡
   * [Browse AI](https://www.browse.ai) - 网页数据抓取与监控。每月免费 1k credits，相当于 1k 个并发请求。 ✅
@@ -20,14 +21,16 @@
   * [CometML](https://www.comet.com/site/) - MLOps 平台，提供实验跟踪、模型生产管理、模型注册表（model registry）与完整数据血缘，覆盖从训练到生产的完整工作流。对个人与学术用户免费。 ✅
   * [Commerce Layer](https://commercelayer.io) - 可组合式商务（composable commerce）API，可从任意前端构建、下单并管理订单。开发者计划免费提供每月 100 笔订单与最多 1,000 个 SKU。 ✅
   * [Composio](https://composio.dev/) - 面向 AI Agent 与 LLM 的集成平台，可接入 200+ 个覆盖 agentic 互联网的工具。 ✅
+  * [Context.dev](https://www.context.dev/) - Web scraping API with 1,000 API credits per month (1,000 standard scrapes) plus 10,000 one-time Logo Link requests, no credit card required. ❓
   * [Conversion Tools](https://conversiontools.io/) - 在线文件转换器，支持文档、图片、视频、音频与电子书。提供 REST API，以及 Node.js、PHP、Python 库。付费计划支持最大 50 GB 的文件；免费层级受文件大小（20MB）与转换次数（30/天、300/月）限制。 ✅
+  * [cors.dev](https://cors.dev/) - CORS proxy for calling third-party APIs from frontend code: prefix any HTTPS URL with `https://proxy.cors.dev/`. Free without signup or an API key for GET and HEAD requests, 600 requests per minute per IP, responses up to 1 MiB, no monthly quota. ❓
   * [Country-State-City Microservice API](https://country-state-city.rebuscando.info/) - 以 API 与微服务形式提供国家、地区、省份、城市、邮政编码等各类信息。免费层级每天最多 100 次请求。 ✅
   * [Coupler](https://www.coupler.io/) - 在应用之间同步数据的集成工具，可创建实时仪表盘与报告、转换和处理数值，并收集与备份洞察。免费计划限 1 个用户、1 个数据连接、1 个数据源与 1 个数据目标，且需手动刷新数据。 ✅
   * [CraftMyPDF](https://craftmypdf.com) - 通过可复用模板自动生成 PDF 文档，提供拖拽式编辑器和简单的 API。免费计划每月可生成 100 个 PDF，并包含三个模板。 ✅
   * [Cube](https://cube.dev/) - Cube 帮助数据工程师和应用开发者从现代数据存储中访问数据，将其组织为一致的定义，并交付给每一个应用。使用 Cube 最快的方式是 Cube Cloud，其免费额度为每天 1,000 次查询。 ❓
   * [CurlHub](https://curlhub.io) - 用于检查和调试 API 调用的代理服务。免费计划包含每月 10,000 次请求。 ✅
-  * [CurrencyScoop](https://currencyscoop.com) - 面向金融科技应用的实时汇率数据 API。免费套餐每月包含 5,000 次调用。 ✅
-  * [CustomJS](https://www.customjs.io) - HTML to PDF、PDF 转 PNG/文本，以及 PDF 拆分/提取/合并 API。免费额度为每月 600 次调用。 ✅
+  * [CurrencyBeacon](https://currencybeacon.com/) - 面向金融科技应用的实时汇率数据 API。免费套餐每月包含 5,000 次调用。 ✅
+  * [CustomJS](https://www.customjs.space) - HTML to PDF、PDF 转 PNG/文本，以及 PDF 拆分/提取/合并 API。免费额度为每月 600 次调用。 ✅
   * [Data Fetcher](https://datafetcher.com) - 无需编写代码即可将 Airtable 连接到任何应用或 API。提供类 Postman 界面，可在 Airtable 中运行 API 请求。内置数十款应用的预置集成。免费套餐每月包含 100 次运行。 ❓
   * [Dataimporter.io](https://www.dataimporter.io) - 用于连接、清理数据并导入 Salesforce 的工具。免费套餐每月最多支持 20,000 条记录。 ✅
   * [Datalore](https://datalore.jetbrains.com) - JetBrains 出品的 Python notebook 服务。每月含 10 GB 存储空间和 120 小时运行时长。 ✅
@@ -35,12 +38,12 @@
   * [DB-IP](https://db-ip.com/api/free) - 免费 IP 地理定位 API，每个 IP 每天 1k 次请求；CC-BY 4.0 许可下的 lite 数据库同样免费。 ✅
   * [DeepAR](https://developer.deepar.ai) - 一套 SDK 即可为任何平台提供增强现实（AR）面部滤镜。免费计划支持最多 10 个月度活跃用户（MAU），可同时追踪最多 4 张人脸。 ✅
   * [Deepnote](https://deepnote.com) - 一款新型数据科学 notebook，兼容 Jupyter，支持实时协作与云端运行。免费层包含不限量的个人项目、不限量的基础机器（5GB RAM 和 2vCPU），以及最多 3 名编辑者的团队。 ✅
-  * [Compare JSON](https://comparejson.com) - 一款在线工具，用于比较两个 JSON 数据结构之间的差异，帮助你快速定位 JSON 数据中的不同之处。 ✅
   * [Disease.sh](https://disease.sh/) - 免费 API，提供准确的数据，用于构建与 Covid-19 相关的实用应用。 ✅
+  * [DocSpring](https://docspring.com) - Fill out PDF forms, generate PDFs and Word documents, and collect e-signatures. Free developer plan includes unlimited test PDFs and 10 filled PDFs per month. Up to 10 templates, 2 users, and 2 integrations. No credit card required and no time limits. ❓
   * [Doczilla](https://www.doczilla.app/) - SaaS API，可直接从 HTML/CSS/JS 代码生成截图或 PDF。免费计划每月允许 250 份文档。 ✅
   * [Doppio](https://doppio.sh/) - 托管式 API，使用顶级渲染技术生成并私密存储 PDF 和截图。免费计划每月允许 400 份 PDF 和截图。 ✅
-  * [DocPenny](https://docpenny.com) - 基于 HTML 生成 PDF 文档，支持模板、webhook 回调与按积分计费。免费计划每月 50 个积分，无需信用卡。 ✅
   * [Doqlo](https://doqlo.com/) - 通过 Web 应用或 Public API 从 CSV 批量填写并邮件合并 PDF 表单。免费计划每月包含 100 份输出 PDF。 ✅
+  * [Dynamic Document API](https://dynamicdocumentapi.com/) - Turn data into pixel-perfect PDFs and images. The free plan includes 50 renders per month and access to 2 templates from the template gallery or your own. ❓
   * [DynamicDocs](https://advicement.io) - 通过 JSON to PDF API 基于 LaTeX 模板生成 PDF 文档。免费计划每月允许 50 次 API 调用，并可使用模板库。 ✅
   * [Earnings Feed](https://earningsfeed.com/api) - 提供 SEC 文件、内部人交易与机构持仓的实时 API。免费层每分钟 15 次请求。 ✅
   * [Estuary](https://estuary.dev/) - 面向 CDC、流式与批量数据集成的实时数据集成平台，提供 200+ 托管连接器。免费计划包含每月 10 GB 数据迁移量和最多 2 个连接器实例，无时限，无需信用卡。 ✅
@@ -69,10 +72,12 @@
   * [IP2Location.io](https://www.ip2location.io/) - 免费增值（freemium）模式、快速可靠的 IP 地理位置定位 API。可获取城市、坐标、ISP、ASN、AS 数据等信息。免费套餐每月含 50k credits。IP2Location.io 还提供每月 500 次 WHOIS 和托管域名查询，可查看域名注册详情并找出托管在特定 IP 上的域名。升级到付费套餐可获得更多功能。 ✅
   * [Proxmint GeoIP](https://proxmint.com/tools/ip-lookup) - 免费 IP → 国家/城市/ASN JSON API，无需密钥，开放 CORS。基于 MaxMind GeoLite2。 ✅
   * [ip2geo.dev](https://ip2geo.dev) - IP 地理位置定位 API，可将 IP 地址转换为包含城市、国家、时区、ASN 和货币等在内的位置数据。免费套餐每月含 1,000 次请求。 ✅
+  * [IP99](https://ip99.com/) - IP risk and geolocation API with passive DNS and certificate transparency. Free without a key: 500 IP lookups/day; 10 domain/cert trial lookups/day. ❓
   * [ipaddress.sh](https://ipaddress.sh) - 简单的公网 IP 地址获取服务，支持多种[格式](https://about.ipaddress.sh/)。 ✅
   * [ipapi.is](https://ipapi.is/) - 由开发者打造、面向开发者的可靠 IP 地址 API，拥有业内最强的 Hosting Detection（托管检测）能力。免费套餐提供 1000 次查询，无需注册。 ✅
   * [ipapi](https://ipapi.co/) - Kloudend, Inc 出品的 IP 地址位置 API——构建在 AWS 之上的可靠地理位置 API，受财富 500 强企业信赖。免费套餐提供每月 30k 次查询（每天 1k 次），无需注册。 ✅
   * [ipbase.com](https://ipbase.com) - IP Geolocation API - 永久免费套餐，每月提供 150 次请求。 ✅
+  * [IPDatum](https://www.ipdatum.com) - IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/anycast classification API with confidence radius. Free tier includes 1,000 requests/day without signup or 50,000 requests/day with a free API key (batch up to 100 IPs). ❓
   * [IPinfo](https://ipinfo.io/) - 快速、准确且免费（每月最多 50k 次）的 IP 地址数据 API。提供涵盖地理位置、公司、运营商、IP 段、域名、滥用联系人等详情的多款 API。所有付费 API 均可免费试用。 ✅
   * [IPLocate](https://www.iplocate.io) - IP 地理定位 API，每天最多 1,000 次请求免费。包含代理/VPN/托管（hosting）检测、ASN 数据、IP to Company 等功能。IPLocate 还提供可免费下载的 IP to Country 与 IP to ASN 数据库，支持 CSV 或兼容 GeoIP 的 MMDB 格式。 ✅
   * [IPTrace](https://iptrace.io) - 一个简单得让人不好意思的 API，为你的业务提供可靠且实用的 IP 地理定位数据，每月 50,000 次免费查询。 ✅
@@ -80,6 +85,8 @@
   * [JSON to Table](https://jsontotable.org) - 将 JSON 转换为交互式表格，便于在线快速查看、编辑和分享。 ✅
   * [JSON2Video](https://json2video.com) - 一个视频编辑 API，可通过编程或无代码方式自动化制作视频营销和社交媒体视频。 ✅
   * [JSONing](https://jsoning.com/api/) - 从一个 JSON 对象创建假的 REST API，并可自定义 HTTP 状态码、响应头和响应体。 ✅
+  * [Jsonpage](https://jsonpage.com/en/) - Company data API for France and 13 other countries (SIREN, SIRET, VAT check). Free plan: 1,000 requests per day, no credit card. ❓
+  * [Kardinal](https://kardinal.ai/) - Route optimization API for delivery and field service fleets: multi-vehicle routing with time windows, vehicle capacities and other real-world constraints, also usable by AI agents. Free tier includes 1,000 stops that never expire, no credit card required. ❓
   * [Labelixa](https://labelixa.com) - Zebra ZPL 标签渲染与校验 API 及浏览器查看器。免费层包含匿名渲染配额以及无水印的条形码生成，无需绑卡。 ✅
   * [LayerCall](https://www.layercall.com) - 一次调用即可对 IP、邮箱、电话、域名或设备进行欺诈与信任评分，并为 AI agent 提供授权与 Web Bot Auth 验证。每月 1,000 次查询免费，无需绑卡。 ✅
   * [LoginLlama](https://loginllama.app) - 一个登录安全 API，用于检测欺诈性和可疑登录并通知你的客户。每月 1,000 次登录检测免费。 ✅
@@ -93,44 +100,50 @@
   * [Mocko.dev](https://mocko.dev/) - 免费代理你的 API，在云端选择要 mock 的端点并检查流量，加快开发与集成测试。 ✅
   * [Multi-Exit IP Address Checker](https://ip.alstra.ca/) - 一款免费简洁的工具，可在多个节点检查你的出口 IP，了解你的 IP 在全球不同地区和服务看来是什么样子。适合用来测试 Control D 这类基于规则的 DNS 分流工具。 ✅
   * [NASdisks Drive Data API](https://www.nasdisks.com/data/) - 免费、无需密钥、支持 CORS 的 API，提供 NAS HDD/SSD 规格、按型号划分的 CMR/SMR 分类，以及基于 Backblaze Drive Stats 得出的年化故障率。返回 JSON 或 CSV，采用 CC BY 4.0 许可，无需注册。 ❓
+  * [Network Data Labs](https://www.networkdatalabs.com) - An IP geolocation API with accuracy radius and confidence level, ASN, and Tor, known VPN, privacy relay and hosting signals. The free plan includes 1,000 requests per day. ❓
   * [News API](https://newsapi.org) - 用代码搜索网络新闻并获取 JSON 结果。开发者每天有 100 次免费查询。文章有 24 小时延迟。 ✅
+  * [nosocial Embed API](https://nosocial.eu/api-docs) - A free API for developers to embed public posts from X, Instagram, TikTok, YouTube, Bluesky, Threads, Facebook, Telegram, Reddit, and LinkedIn on their websites. It returns the embed HTML and any required scripts as JSON. No API key and no request limits. ❓
   * [OCR.Space](https://ocr.space/) - OCR API，可解析图片和 PDF 文件并以 JSON 格式返回文本结果。每月 25,000 次请求免费，文件大小上限 1MB。 ✅
   * [OpenAPI3 Designer](https://openapidesigner.com/) - 免费以可视化方式创建 Open API 3 定义。 ✅
+  * [Orshot](https://orshot.com) - Automate Videos, PDFs and Images from templates via API, n8n, Zapier and AI Agents. Design templates in a visual editor (or import from Canva or Figma), then automate bulk generation from your data source. The free plan includes 100 render credits every month. ❓
   * [Parseur](https://parseur.com) - 每月 20 页免费：从 PDF、电子邮件中提取数据。AI 驱动，提供完整 API 访问。 ✅
   * [PDF-API.io](https://pdf-api.io) - PDF 自动化 API，提供可视化模板编辑器或 HTML 转 PDF、动态数据集成，以及通过 API 进行 PDF 渲染。免费计划包含 1 个模板、每月 100 份 PDF。 ✅
   * [PDFBolt](https://pdfbolt.com) - 面向开发者的 PDF 生成 API，以隐私为核心设计理念。文档风格仿照 Stripe，每月包含 500 次免费 PDF 转换。 ✅
   * [Pexafy](https://docs.pexafy.com) - 语义图像搜索 API，聚合 9 个免费图库来源（Unsplash、Pexels、Pixabay、Kaboompics 等），以统一的 JSON schema 提供 900 万+ 张图片，无需逐个来源单独对接。支持自然语言查询、以图搜图，并可按颜色、方向和许可协议过滤。读取端点开放 CORS，可直接在浏览器中运行。免费计划包含每月 5,000 次 API 请求和 1 个 key，无需应用审核。 ✅
   * [Pixela](https://pixe.la/) - 免费的 daystream 数据库服务。所有操作均通过 API 完成，还支持以热力图和折线图进行可视化。 ❓
+  * [PolyDoc](https://polydoc.tech) - REST API for HTML to PDF and screenshot generation. Including templates, PDF/A and PDF/UA output, privacy-focused, and more features. The free plan includes 150 conversions/month. ❓
   * [Posthook](https://posthook.io) - 可将 webhook 定时安排在未来某一时间触发，支持自动重试、送达跟踪和失败告警。免费计划包含每月 1,000 个 webhook。 ✅
   * [Postman](https://postman.com) - Postman 是一个面向 API 开发的协作平台，帮助简化工作流、更快地构建更好的 API。Postman App 可永久免费使用，Postman 云端功能在特定限额内同样永久免费。 ✅
   * [PrefectCloud](https://www.prefect.io/cloud/) - 完整的数据流自动化平台。免费计划包含 5 个已部署的工作流和每月 500 分钟的 serverless 计算额度。 ✅
   * [Preset Cloud](https://preset.io/) - 托管的 Apache Superset 服务。对最多 5 名用户的团队永久免费，提供不限量的仪表盘与图表、无代码图表构建器以及协作式 SQL 编辑器。 ✅
-  * [ProxySentry](https://proxysentry.io/) - 用于检测住宅代理和 VPN 的 IP API。ProxySentry.io 在 rapidapi.com 上提供免费层，每月 10k 次请求。 ✅
   * [Publora](https://publora.com) - 发布 API：通过一次 HTTPS 调用即可发布或定时发布到 10 个社交网络，也可由 AI agent 通过 MCP 调用。永久免费：每月 15 条帖子、3 个关联账号，支持除 X 外的所有网络。 🟡
   * [Reducto](https://reducto.ai) - 把任意非结构化文档（PDF、XLSX、JPG、PPTX 等）转换为结构化 JSON 数据。可解析、提取数据并编辑 PDF 表单。提供免费层，含 15k 免费 credits，并支持按量付费。 ✅
   * [Rendi](https://rendi.dev) - FFmpeg API——面向 FFmpeg 的 REST API，可在线运行 FFmpeg 而无需自建基础设施。免费层提供每月处理配额和 4 个 vCPU。 ❓
-  * [RequestBin.com](https://requestbin.com) - 创建一个免费的 endpoint，可向其发送 HTTP 请求。发送到该 endpoint 的任何 HTTP 请求都会连同 payload 和 headers 一起被记录下来，便于查看来自 webhook 及其他服务的回调内容。 ✅
+  * [Rizamo](https://rizamo.com) - Social media publishing API: schedule and publish to Instagram, Facebook, TikTok, Threads, YouTube and more over REST, webhooks or an MCP server for AI agents, with comment inbox and analytics. Free forever for 2 connected accounts, unlimited posts, every feature included, no credit card. ❓
+  * [ROIC.ai](https://www.roic.ai/) - Financial Data API: income statements, balance sheets and cash flows, and earnings call transcripts (with audio and slides) for 68k+ companies. Free tier: 5 requests/minute, 2 years of history, no credit card. ❓
   * [Simplescraper](https://simplescraper.io) - 每次操作完成后触发你的 webhook。免费计划包含 100 个云端抓取 credits。 ❓
   * [Geekflare API](https://geekflare.com/api/) - Geekflare API 可将网页抓取为 Markdown、截图、执行 TLS 扫描和 DNS 查询、测试加载时间等。免费计划每月提供 500 个 API credits（例如 500 次 DNS 查询、250 次 web 抓取或 100 次截图）。参见 [credit 对照表](https://docs.geekflare.com/api/api-credit-mapping)。 ✅
   * [SmartParse](https://smartparse.io) - SmartParse 是一个数据迁移与 CSV 转 API 平台，提供节省时间和成本的开发者工具。Free 层级每月包含 300 个 Processing Units、浏览器上传、数据隔离、熔断机制和任务提醒。 ❓
   * [Sofodata](https://www.sofodata.com/) - 从 CSV 文件创建安全的 RESTful API。上传 CSV 文件后即可立即通过 API 访问数据，加快应用开发。免费计划包含 2 个 API 和每月 2,500 次 API 调用，无需信用卡。 ❓
   * [Svix](https://www.svix.com/) - Webhooks 即服务（Webhooks as a Service）。免费额度为每月最多发送 50,000 条消息。 ✅
   * [Tavily AI](https://tavily.com/) - 用于在线搜索的 API，可快速获得洞察并进行全面研究，还支持对研究结果进行整理。Free 层级每月 1,000 次请求，无需信用卡。 ✅
-  * [TemplateFox](https://pdftemplateapi.com) - PDF 生成 API，提供可视化模板编辑器、动态数据合并，以及 7 种语言的 SDK。免费计划包含每月 60 份 PDF 和 3 个模板。 ❓
+  * [TemplateFox](https://templatefox.com) - PDF 生成 API，提供可视化模板编辑器、动态数据合并，以及 7 种语言的 SDK。免费计划包含每月 60 份 PDF 和 3 个模板。 ❓
   * [The IP API](https://theipapi.com/) - IP 地理定位 API，每天提供 1,000 次免费请求。提供 IP 地址的位置信息，包括国家、城市、地区等。 ✅
+  * [TimeLogic API](https://timelogicapi.com) - World time and timezone API with cryptographically signed JSON responses, so you can verify the time wasn't tampered with. Get the current time by timezone, IP address or coordinates, convert between zones, check DST changes, and do business-day date math. WorldTimeAPI-compatible endpoints for apps that used worldtimeapi.org. Free plan includes 10,000 requests/month on all endpoints. ❓
   * [timezone.io](https://www.timezone.io/docs/worldtimeapi) - 提供任意时区或 IP 地址的当前时间、UTC 偏移量与夏令时（DST）信息，兼容已停运的 WorldTimeAPI（客户端只需更换主机地址）。免费，无需 API key 或注册，每 IP 每分钟 60 次请求，支持 HTTPS 或纯 HTTP。 ❓
   * [TinyMCE](https://www.tiny.cloud) - 富文本编辑 API。核心功能可免费无限量使用。 ✅
   * [Tomorrow.io Weather API](https://www.tomorrow.io/weather-api/) - 提供免费计划的天气 API。提供准确且最新的全球天气预报，以及历史数据和天气监测方案。 ✅
+  * [TradingCalendars](https://tradingcalendars.com) - Offers a free plan for Market Holidays API (10 API calls a day, no card). FX, bank, payment-system, and exchange calendars for fintech and market infrastructure — plus live open, half-day, or closed status for every exchange, through one API. ❓
   * [Treblle](https://www.treblle.com) - Treblle 帮助团队构建、发布和治理 API，提供高级的 API 日志聚合、可观测性、文档与调试功能。所有功能均可免费使用，但免费套餐每月请求量上限为 250k 次。 ❓
   * [Trophy](https://trophy.so) - Trophy 是面向消费级应用的游戏化层。使用预构建的 API 和开源 UI 组件，即可上线成就、连续打卡、积分、排行榜等功能。月活跃用户不超过 1,000 人免费。 ✅
   * [UniRateAPI](https://unirateapi.com) - 提供 590 多种货币及加密货币的实时汇率。免费计划不限制 API 调用次数，适合开发者和金融类应用。 ✅
   * [URLpipe](https://urlpipe.dev) - 在页面 JavaScript 执行完成后读取任意页面：返回 Markdown、截图、元数据、控制台错误以及 Lighthouse 审计结果。每月免费 1000 credits。 ❓
   * [vatcheckapi.com](https://vatcheckapi.com) - 简单免费的 VAT 号码验证 API。每月 150 次免费验证。 ✅
   * [vatnode](https://vatnode.dev) - 欧盟 VAT 号码验证 REST API，支持 VIES 及各国税务登记库回退查询，并返回官方 VIES 咨询编号以备审计记录。免费额度为每月 100 次验证，无需信用卡。 ✅
+  * [VPNDetection](https://vpndetection.io) - VPN, proxy and hosting detection API for any IP address. The free plan answers the VPN, Tor and relay flags, country and ASN, with no API key, signup or monthly cap. ❓
   * [WeatherXu](https://weatherxu.com/) - 通过 API 提供全球天气数据，包括实时天气、逐小时与逐日预报以及天气预警。整合 AI 模型与 ML 系统分析并融合多个气象模型，以提升预报准确度。免费额度包含每月 10,000 次 API 调用。 ✅
   * [Webhooker](https://webhooker.eu/) - 托管在德国的 Webhook 网关。提供签名验证、重试、死信队列与重放功能。免费计划：每月 10,000 个事件。 ✅
   * [WebScraping.AI](https://webscraping.ai) - 简单的 Web Scraping API，内置解析、Chrome 渲染与代理。每月 2,000 次免费 API 调用。 ✅
-  * [Weights & Biases](https://wandb.ai) - 面向开发者的 MLOps 平台。通过实验跟踪、数据集版本管理与模型管理，更快构建更好的模型。免费额度仅限个人项目，包含 100 GB 存储空间。 ✅
   * [What Is My IP](https://whatismyip.help) - 一项免费服务，可通过 API 查询你的公网 IPv4 和 IPv6 地址及相关请求数据，支持多种输出格式，适用于自动化、脚本和网络故障排查。 ✅
   * [What The Diff](https://whatthediff.ai) - AI 驱动的代码审查助手。免费套餐每月限额 25,000 tokens（约 10 个 PR）。 ❓
   * [XFlux](https://www.xfluxapi.com) - X/Twitter 读取 REST API（个人资料、搜索、时间线）及账号监控。免费额度：每月 1,000 次 API 调用、1 个监控器、即时发放 API key。付费计划提供 HTTP webhooks，$19/月起。 🔴

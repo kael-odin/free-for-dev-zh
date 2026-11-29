@@ -1,4 +1,4 @@
-# 测试（35 条服务）
+# 测试（37 条服务）
 
 
   * [Appetize](https://appetize.io) - 在浏览器中直接使用这款基于云端的 Android 手机/平板模拟器与 iPhone/iPad 模拟器来测试你的 Android 和 iOS 应用。免费层包含 2 个并发会话，每月 30 分钟使用时长。应用大小无限制。 ✅
@@ -29,9 +29,11 @@
   * [Sherlo](https://sherlo.io) - 面向 React Native 应用的视觉回归测试。免费计划：每月 1,000 张快照，支持 iOS 与 Android 模拟器。 ✅
   * [snippets.uilicious.com](https://snippets.uilicious.com) - 类似 CodePen 的跨浏览器测试工具。UI-licious 让你像编写用户故事一样编写测试，并提供免费平台 UI-licious Snippets——无需注册即可在 Chrome 上运行不限次数的测试，每次运行最长 3 分钟。发现了 bug？可以复制该测试的唯一 URL 发给开发者，精确展示如何复现这个 bug。 ✅
   * [SSR (Server-side Rendering) Checker](https://www.crawlably.com/ssr-checker/) - 通过将页面的服务端渲染版本与常规版本进行可视化对比，检查任意 URL 的 SSR（服务端渲染）情况。 ✅
+  * [stateofpixel](https://stateofpixel.com) - Catch UI regressions before they merge. Your CI takes the screenshots with Playwright, Storybook or any tool that writes PNGs, and a person approves each change on the pull request. Open source and self-hostable. Free up to 10 GB. ❓
   * [testingbot.com](https://testingbot.com/) - Selenium 浏览器与设备测试，[开源项目免费](https://testingbot.com/open-source) ✅
   * [Testspace.com](https://testspace.com/) - 一个用于发布自动化测试结果的 Dashboard，以及一个借助 GitHub 把手工测试实现为代码的 Framework。该服务[对开源项目免费](https://github.com/marketplace/testspace-com)，账户每月可包含 450 条测试结果。 ✅
-  * [tesults.com](https://www.tesults.com) - 测试结果报告与测试用例管理。可与主流测试框架集成。开源软件开发者、个人、教育工作者以及刚起步的小团队，可以在基础免费项目之外申请折扣和免费方案。 ✅
+  * [tesults.com](https://www.tesults.com) - Test results reporting, release records and test case management, with an MCP server for AI agents. Free plan with unlimited users, 5 targets, up to 100 test cases per run and 30 days of results history. Free Standard plan for open source projects. ❓
+  * [UI Verify](https://uiverify.ai) - Visual regression testing for Storybook, Playwright and Vitest, built for coding agents. 10,000 snapshots per month free, no credit card. 50,000 per month for open-source projects. ❓
   * [UseWebhook.com](https://usewebhook.com) - 在浏览器中捕获并检查 webhook。可转发到 localhost，或从历史记录中重放。免费使用。 ✅
   * [Vaadin](https://vaadin.com) - 使用 Java 或 TypeScript 构建可扩展的 UI，借助集成的工具链、组件与设计系统更快迭代、更好地设计并简化开发流程。项目数量不限，并提供五年免费维护。 ✅
   * [VibeView](https://vibeview.io) - 基于浏览器的 iOS、Android、Apple TV 和 Android TV 模拟器，支持通过录制的操作流程或自然语言指令进行 AI 驱动的测试自动化。免费额度包含 2 个并发会话和每月 30 分钟的串流时长。自带 API key 可绕过内置的 AI 用量额度。 🟡

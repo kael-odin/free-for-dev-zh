@@ -1,4 +1,4 @@
-# 身份验证、授权与用户管理（28 条服务）
+# 身份验证、授权与用户管理（29 条服务）
 
 
   * [360username](https://360username.com/) - 免费工具，可在 90+ 个社交平台上搜索某个用户名，找出匹配的个人资料。 🟡
@@ -13,6 +13,7 @@
   * [Cloud-IAM](https://www.cloud-iam.com/) - Keycloak 身份与访问管理（IAM）托管服务。免费额度为最多 100 个用户和 1 个 realm。 ✅
   * [Descope](https://www.descope.com/) - 高度可定制的 AuthN 流程，同时提供 no-code 与 API/SDK 两种接入方式。免费额度为每月 7,500 个活跃用户、50 个 tenant（其中最多 5 个 SAML/SSO tenant）。 ✅
   * [duo.com](https://duo.com/) - 为网站或应用提供两步验证（2FA）。10 个用户以内免费，涵盖所有认证方式、不限量集成及硬件令牌。 ✅
+  * [Frontegg](https://frontegg.com) - Customer identity for B2B SaaS: authentication, SSO/SCIM, MFA, RBAC and multi-tenant user management. The free plan includes 7,500 MAUs ❓
   * [Kinde](https://kinde.com/) - 简单、可靠的身份认证，几分钟即可集成到你的产品中，起步所需功能一应俱全，含 7,500 个免费 MAU。 ✅
   * [logintc.com](https://www.logintc.com/) - 通过推送通知实现双因素认证（2FA），最多 10 名用户免费，可用于 VPN、网站和 SSH。 ✅
   * [Logto](https://logto.io/) - 为你的产品开发、保护并管理用户身份，同时覆盖认证与授权。最多 5,000 MAU 免费，并提供开源自托管方案。 ✅
@@ -23,7 +24,7 @@
   * [Phase Two](https://phasetwo.io) - Keycloak 开源身份与访问管理。免费 realm 最多支持 1000 用户、10 个 SSO 连接，基于 Phase Two 的 Keycloak 增强容器，包含 [Organization](https://phasetwo.io/product/organizations/) 扩展。 ✅
   * [PropelAuth](https://propelauth.com) - 只需几行代码即可立即向任意规模的公司销售，最多 200 用户和 10k 封事务性邮件（Transactional Emails）免费（带水印标识："Powered by PropelAuth"）。 ✅
   * [Scalekit](https://scalekit.com) - 面向 B2B SaaS 的企业级 SSO（SAML、OIDC）、SCIM 用户开通及社交账号登录。免费额度包含 100 万 MAU、100 个组织、1 个 SSO 连接和 1 个 SCIM 连接。 ❓
-  * [Stack Auth](https://stack-auth.com) - 开源身份认证，告别糟糕体验。对开发者最友好的解决方案，五分钟即可上手。可免费自托管，也提供托管 SaaS 版本，每月 10k 免费月活跃用户（MAU）。 🟡
+  * [Hexclave](https://stack-auth.com) - 开源身份认证，告别糟糕体验。对开发者最友好的解决方案，五分钟即可上手。可免费自托管，也提供托管 SaaS 版本，每月 10k 免费月活跃用户（MAU）。 🟡
   * [Stytch](https://www.stytch.com/) - 一站式平台，提供用于身份认证与欺诈防护的 API 和 SDK。免费计划包含 10,000 个月活跃用户、不限数量的组织、5 个 SSO 或 SCIM 连接，以及 1,000 个 M2M token。 🟡
   * [SuperTokens](https://supertokens.com/) - 开源用户身份认证服务，可原生集成到你的应用中——助你快速上手，同时掌控用户与开发者体验。最多 5000 MAUs 免费。 ✅
   * [Unkey](https://www.unkey.com/) - 开源的 API key 管理与限流平台。每月 100,000 次请求及 100 个活跃 API key 以内免费，可完整使用 key 创建、吊销与限流等全部功能。 ❓

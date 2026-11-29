@@ -1,4 +1,4 @@
-# 设计与 UI（33 条服务）
+# 设计与 UI（34 条服务）
 
 
   * [Beste](https://beste.co) - 基于 shadcn/ui 区块、以组合优先（composition-first）为理念的网站构建器。免费计划支持绑定自己的自定义域名，并包含不限数量的页面、多语言支持、博客、表单和托管。 ✅
@@ -11,9 +11,9 @@
   * [figma.com](https://www.figma.com) - 面向团队的在线协作设计工具；免费版包含不限数量的文件和查看者，最多 2 名编辑者和 3 个项目。 ✅
   * [Flows](https://flows.sh/) - 一个可高度定制的产品采用（product adoption）平台，用于构建新手引导与用户参与体验。每月追踪用户数不超过 250 可免费使用。 ✅
   * [JoyDemo](https://joydemo.com) - 为你的网站或应用创建可交互、可点击的演示。免费，演示数量与浏览次数均无限制。 ❓
-  * [landen.co](https://www.landen.co) - 为你的初创公司生成、编辑并发布精美的网站和落地页，全程无需代码。免费版允许你拥有一个网站，可完全自定义并发布到网络上。 ✅
   * [lensdump.com](https://lensdump.com/) - 免费云图床服务。 ❓
   * [Logo.dev](https://www.logo.dev) - 公司 Logo API，收录 44M+ 个品牌，调用方式简单到只需请求一个 URL。前 10,000 次 API 调用免费。 ✅
+  * [logoapi.sh](https://logoapi.sh/) - Company logo API with no key or signup, the ideal Clearbit logo API alternative with SVG logos for any domain. 2M free requests a month per site. ❓
   * [marvelapp.com](https://marvelapp.com/) - 设计、原型制作与协作，免费版仅限 1 个用户和 1 个项目。 🟡
   * [Mindmup.com](https://www.mindmup.com/) - 免费创建不限量的思维导图并存储在云端。你的思维导图随处可用，可即时从任何设备访问。 🟡
   * [Mockplus iDoc](https://www.mockplus.com/idoc) - Mockplus iDoc 是一款强大的设计协作与设计交付（handoff）工具。免费版包含 3 个用户和 5 个项目，且所有功能均可用。 ✅
@@ -22,9 +22,10 @@
   * [Proto.io](https://www.proto.io) - 无需编码即可创建完全可交互的 UI 原型。免费版在免费试用结束后可用。免费版包含 1 个用户、1 个项目、5 个原型、100MB 在线存储空间，以及 proto.io 应用的预览。 ✅
   * [Quant Ux](https://quant-ux.com/) - Quant Ux 是一款原型设计与设计工具。完全免费且开源。 ✅
   * [Shadcn Studio](https://shadcnstudio.com/theme-editor) - 跨不同组件和布局预览主题的更改。 ✅
-  * [smartmockups.com](https://smartmockups.com/) - 创建产品样机（mockup），提供 200 个免费样机。 ✅
+  * [Canva](https://www.canva.com/mockups/) - 创建产品样机（mockup），提供 200 个免费样机。 ✅
   * [SVGicons.com](https://svgicons.com/) - 免费搜索引擎，收录 312K+ 个开源 SVG 图标，提供开箱即用的 SVG、React、Vue、HTML 和 CSS 代码。 ✅
   * [TeleportHQ](https://teleporthq.io/) - 低代码前端设计与开发平台。TeleportHQ 是一个协作式前端平台，可即时创建并发布 headless 静态网站。免费提供三个项目、不限协作者数量，并支持免费导出代码。 ✅
+  * [Umso](https://www.umso.com/) - Generate, edit, and publish beautiful websites and landing pages for your startup, all without code. The free plan covers one site with a homepage, blog and free subdomain, with Umso branding. ❓
   * [Unicorn Platform](https://unicornplatform.com/) - 省心的落地页搭建工具，附带托管服务。免费提供一个网站。 ✅
   * [Updrafts.app](https://updrafts.app) - 面向基于 tailwindcss 设计的所见即所得（WYSIWYG）建站工具。非商业用途免费。 ✅
   * [Webflow](https://webflow.com) - 带动画效果与网站托管的所见即所得（WYSIWYG）建站工具。免费提供两个项目。 ✅

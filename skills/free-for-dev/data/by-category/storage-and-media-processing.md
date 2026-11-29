@@ -1,4 +1,4 @@
-# 存储与媒体处理（50 条服务）
+# 存储与媒体处理（52 条服务）
 
 
   * [AndroidFileHost](https://androidfilehost.com/) - 免费文件分享平台，速度、带宽、文件数量、下载次数等均不设限制。主要面向 Android 开发相关文件，如 APK 构建包、自定义 ROM 及各类修改文件等，但似乎也接受其他任意文件。 ✅
@@ -16,7 +16,6 @@
   * [getpantry.cloud](https://getpantry.cloud/) - 一个简单的 JSON 数据存储 API，非常适合个人项目、黑客松和移动应用！ ✅
   * [GoFile.io](https://gofile.io/) - 免费的文件分享与存储平台，可通过网页界面和 API 使用。文件大小、带宽、下载次数等均无限制。但文件一旦不活跃（超过十天无下载）就会被删除。 ✅
   * [gumlet.com](https://www.gumlet.com/) - 通过 CDN 提供图片与视频的托管、处理与流媒体播放服务。免费额度较为慷慨：视频 250 GB / 月，图片 30 GB / 月。 🟡
-  * [hyperserve.io](https://hyperserve.io/) - 面向开发者的视频后端 API：接受用户上传的任意格式视频，转码为 MP4，并通过 CDN 全球分发。免费额度包含 50 个视频、单文件 1 GB、每月 250 GB 带宽。 🟡
   * [icedrive.net](https://www.icedrive.net/) - 简易云存储服务。提供 10 GB 免费存储空间 ❓
   * [image-charts.com](https://www.image-charts.com/) - 无限量生成图表图片，带水印 ❓
   * [ImageEngine](https://imageengine.io/) - ImageEngine 是一个易于使用的全球图片 CDN，60 秒内即可完成配置。支持 AVIF 与 JPEGXL，提供 WordPress、Magento、React、Vue 等插件。可[在此](https://imageengine.io/developer-program/)申领免费开发者账户。 ✅
@@ -25,6 +24,7 @@
   * [Imgbot](https://github.com/marketplace/imgbot) - Imgbot 是一个友好的机器人，可自动优化你的图片并节省时间。优化后的图片文件体积更小，且不牺牲画质。对开源项目免费。 ✅
   * [imgen](https://www.jitbit.com/imgen/) - 即时图像生成 API（在背景图上叠加文字、logo），用于生成 opengraph 图片，免费、无水印、带 CDN ❓
   * [imgix](https://www.imgix.com/) - 图片缓存、管理与 CDN。免费计划包含 1000 张源图、无限次转换和 100 GB 带宽 ✅
+  * [imgduck.com](https://imgduck.com/) - Minimalist and fast image hosting service with direct link and API support. Free tier offers 1GB storage and unlimited requests per month ❓
   * [internxt.com](https://internxt.com) - Internxt Drive 是一项基于绝对隐私与极致安全的零知识（zero-knowledge）文件存储服务。注册即可永久免费获得 10 GB 空间！ ✅
   * [kraken.io](https://kraken.io/) - 面向网站性能的图片优化即服务（SaaS），免费套餐支持最大 1 MB 的文件。 ✅
   * [LibreQR](https://libreqr.com) - 注重隐私、无追踪的免费二维码生成器。免费使用，不收集任何数据。 ✅
@@ -32,13 +32,14 @@
   * [nitropack.io](https://nitropack.io/) - 以全自动（autopilot）方式加速你的网站，提供完整的前端优化（缓存、图片与代码优化、CDN）。每月最多 5,000 次页面浏览量免费。 ✅
   * [npoint.io](https://www.npoint.io/) - 支持协作编辑 schema 的 JSON 存储。 ✅
   * [MantleDB](https://mantledb.sh) - 面向脚本和小型应用的匿名 JSON 存储，无需注册；使用 Master AID 进行更新、Read-Only RID 进行公开读取。免费层包含 1 个 bucket（上限 1 MB），并采用 72 小时不活跃即清除（scavenger）的策略。 ✅
-  * [otixo.com](https://www.otixo.com/) - 在一个地方加密、分享、复制和移动你所有云存储中的文件。基础套餐提供不限量的文件传输（单文件最大 250 MB），并允许 5 个加密文件。 ✅
+  * [We.Team](https://www.we.team/en) - 在一个地方加密、分享、复制和移动你所有云存储中的文件。基础套餐提供不限量的文件传输（单文件最大 250 MB），并允许 5 个加密文件。 ✅
   * [packagecloud.io](https://packagecloud.io/) - 提供 YUM、APT、RubyGem 和 PyPI 的托管软件包仓库。提供有限的免费套餐，开源套餐可通过申请获得。 ✅
   * [pcloud.com](https://www.pcloud.com/) - 云存储服务。提供最高 10 GB 的免费存储空间。 ✅
   * [Pinata IPFS](https://pinata.cloud) - Pinata 是在 IPFS 上上传和管理文件的最简单方式。友好的用户界面加上 IPFS API，让 Pinata 成为面向平台、创作者和收藏者的最易用的 IPFS pinning 服务。免费提供 1 GB 存储空间以及 API 访问。 🟡
   * [plot.ly](https://plot.ly/) - 绘制图表并分享你的数据。免费层包含不限量的公开文件和 10 个私有文件。 ✅
   * [podio.com](https://podio.com/) - 你可以与最多 5 人的团队一起使用 Podio，并试用 Basic Plan 的各项功能（用户管理除外）。 ✅
   * [Proton Drive](https://proton.me/drive) - 面向文件和重要文档的超安全云存储。免费套餐提供 5 GB 存储空间。 ✅
+  * [QRdx](https://qrdx.dev) - Free Open-source QR code generator, plus an image API that needs no key (SVG, PNG, WebP or EPS). Free: unlimited static QR codes with no account, the image API up to 300 requests a minute, and 10 dynamic QR codes with scan analytics on a free account. ❓
   * [QRtracer](https://qrtracer.io) - 免费二维码生成器，内置扫描分析、批量生成与品牌定制功能，主打可靠性且没有任何广告。 ✅
   * [QuickChart](https://quickchart.io) - 生成可嵌入的图片式图表、图形和二维码。 ✅
   * [redbooth.com](https://redbooth.com) - P2P 文件同步服务，最多 2 名用户可免费使用。 🔴
@@ -46,6 +47,7 @@
   * [sirv.com](https://sirv.com/) - 智能图片 CDN，支持实时图片优化与缩放。免费额度包含 500 MB 存储空间和 2 GB 流量。 ✅
   * [SlingSite](https://slingsite.github.io) - 免费批量生成图片和视频的所有优化版本。每张图片可获得以下格式：AVIF、WEBP 和 JPG，分别对应三种选定分辨率（桌面端、平板、移动端）；视频则可获得：WebM（VP9 编码）、MP4（HEVC，即 H.265 编码）和 MP4（AVC，即 H.264 编码），外加取自首帧的封面图。 ✅
   * [sync.com](https://www.sync.com/) - 端到端云存储服务，提供 5 GB 免费存储空间。 ✅
+  * [Tigris](https://www.tigrisdata.com/) - S3-compatible object storage with no egress fees. The free tier includes 5 GB of storage, 10,000 write requests and 100,000 read requests per month, with no card required. ❓
   * [tinypng.com](https://tinypng.com/) - 用于压缩和缩放 PNG 与 JPEG 图片的 API，每月免费提供 500 次压缩。 ✅
   * [transloadit.com](https://transloadit.com/) - 处理文件上传以及视频、音频、图片、文档的编码。通过 GitHub Student Developer Pack 面向开源项目、慈善机构和学生免费；商业应用可免费获得 2 GB 额度试用。 ✅
   * [twicpics.com](https://www.twicpics.com) - 响应式图片即服务。提供图片 CDN、媒体处理 API 以及用于自动化图片优化的前端库。每月流量在 3 GB 以内可免费使用。 ✅

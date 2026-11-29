@@ -1,7 +1,9 @@
-# 问题跟踪与项目管理（60 条服务）
+# 问题跟踪与项目管理（61 条服务）
 
 
   * [acunote.com](https://www.acunote.com/) - 最多支持 5 名团队成员的免费项目管理与 SCRUM 软件。 ❓
+  * [AgileHero](https://agilehero.io/) - All-in-one project management tool. Free plan includes kanban board, backlog, epics, estimation poker, MCP server, REST API and webhooks for 2 users. ❓
+  * [Archboard](https://getarchboard.app/) - Architecture diagrams your team and AI agents edit live. Free plan: 1 seat, 3 diagrams, all built-in node packs and live editing with your AI agents (MCP). ❓
   * [asana.com](https://asana.com/) - 私有项目可与协作者协作，免费使用。 ✅
   * [Backlog](https://backlog.com) - 一个平台集齐团队发布优秀项目所需的一切。免费套餐提供 1 个项目、10 名用户和 100MB 存储。 ✅
   * [Basecamp](https://basecamp.com/personal) - 待办清单、里程碑管理、论坛式消息、文件共享和时间跟踪。最多 3 个项目、20 名用户和 1GB 存储空间。 ✅
@@ -33,7 +35,6 @@
   * [Linear](https://linear.app/) - 界面简洁的 issue 跟踪工具。免费版支持不限成员数，文件上传上限 10MB，250 个 issue（不含归档）。 🟡
   * [Lucidchart](https://www.lucidchart.com/) - 带协作功能的在线图表绘制工具。免费版包含 3 份可编辑文档、100 个专业模板和基础协作功能。 🟡
   * [MeisterTask](https://www.meistertask.com/) - 面向团队的在线任务管理工具。免费版支持最多 3 个项目，项目成员数量不限。 🟡
-  * [MeuScrum](https://www.meuscrum.com/en) - 免费的在线 Scrum 工具，带看板（kanban board）。 ❓
   * [myspec.dev](https://myspec.dev/) - Spec-Driven Development（SDD）架构师工具，通过访谈开发者生成结构化的 4 文件 spec 包，并集成 MCP server。免费版覆盖 20 个项目和 100 个 spec 文件。 ❓
   * [nTask](https://www.ntaskmanager.com/) - 项目管理软件，帮助团队协作、规划、分析和管理日常任务。Essential 套餐永久免费，含 100 MB 存储空间和 5 个用户/团队。工作区、会议、任务分配、工时表和 issue 跟踪均不限量。 🟡
   * [Plane](https://plane.so/) - Plane 是一款简洁、可扩展的开源项目与产品管理工具。免费版支持不限成员数，文件上传上限 5MB，1000 个 issue。 🟡
@@ -46,7 +47,6 @@
   * [Shortcut](https://shortcut.com/) - 项目管理平台。最多 10 名用户永久免费。 ✅
   * [taiga.io](https://taiga.io/) - 面向初创公司和敏捷开发者的项目管理平台，对开源项目免费。 ✅
   * [taskade.com](https://www.taskade.com/) - 实时协作的任务清单与团队大纲工具。免费计划包含 1 个工作区，任务和项目数量不限；1GB 文件存储；1 周项目历史；每次视频会议最多 5 人参加。 ✅
-  * [Teaminal](https://www.teaminal.com) - 面向远程团队的站会、回顾与 Sprint 规划工具。最多 15 名用户可免费使用。 ✅
   * [teamwork.com](https://teamwork.com/) - 项目管理与团队聊天（Team Chat）。5 名用户和 2 个项目以内免费。提供付费 Premium 计划。 ✅
   * [teleretro.com](https://www.teleretro.com/) - 简单有趣的回顾（retrospective）工具，带有破冰环节、GIF 和表情符号。免费计划包含 3 次回顾，成员数量不限。 ✅
   * [Tenzu](https://tenzu.net/) - 面向敏捷团队的轻量级项目管理工具。该 SaaS 依靠免费捐赠维持，用户可以随时选择支付 0 元，没有任何功能付费墙 {[更多详情](https://tenzu.net/pricing/)} ✅
@@ -55,6 +55,7 @@
   * [Toggl](https://toggl.com/) - 提供两款免费效率工具。[Toggl Track](https://toggl.com/track/) 是时间管理与追踪应用，免费计划提供流畅的时间追踪与报告，专为自由职业者设计，追踪记录、项目、客户、标签、报告等数量不限；[Toggl Plan](https://toggl.com/plan/) 是任务规划工具，免费计划面向独立开发者，任务、里程碑和时间线数量不限。 ✅
   * [trello.com](https://trello.com/) - 基于看板的项目管理。个人看板数量不限，团队看板 10 个。 ✅
   * [Tweek](https://tweek.so/) - 简洁的每周待办日历与任务管理。 ❓
+  * [UserJot](https://userjot.com) - Live chat, feedback boards, a roadmap, and a changelog, so everything your customers say reaches the people and agents building your product. Free plan: Unlimited Posts, Unlimited Users, 3 Admin Roles, 2 Feedback Boards, Roadmap, Changelog. ❓
   * [Wikifactory](https://wikifactory.com/) - Product designing Service with Projects, VCS & Issues. The free plan offers unlimited projects & collaborators and 3GB storage. ❓
   * [Yodiz](https://www.yodiz.com/) - 敏捷开发与问题跟踪。免费版最多支持 3 名用户，项目数量不限。 ✅
   * [YouTrack](https://www.jetbrains.com/youtrack/buy/#edition=incloud) - 面向 FOSS 项目与私有项目的免费托管版 YouTrack（InCloud）（3 名用户免费）。包含时间跟踪与敏捷看板 ✅

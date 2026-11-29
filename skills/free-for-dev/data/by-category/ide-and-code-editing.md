@@ -1,4 +1,4 @@
-# IDE 与代码编辑（40 条服务）
+# IDE 与代码编辑（41 条服务）
 
 
 
@@ -10,12 +10,12 @@
   * [BlueJ](https://bluej.org) - BlueJ：一款专为初学者设计的免费 Java 开发环境，全球有数百万用户。由 Oracle 提供支持，并配有简单的 GUI 帮助初学者入门。 ✅
   * [Brackets](https://brackets.io/) - Brackets：一款专为 Web 开发设计的开源文本编辑器，轻量、易用且高度可定制。 ✅
   * [cacher.io](https://www.cacher.io) - Cacher：带标签功能的代码片段整理工具，支持 100+ 种编程语言。 ✅
-  * [cocalc.com](https://cocalc.com/) - CoCalc：云端协同计算平台。在浏览器中即可使用完整的 Ubuntu 环境，内置协作功能，并预装大量用于数学、科学与数据科学的免费软件：Python、LaTeX、Jupyter Notebooks、SageMath、scikit-learn 等。 🟡
+  * [cocalc.ai](https://cocalc.ai/) - CoCalc：云端协同计算平台。在浏览器中即可使用完整的 Ubuntu 环境，内置协作功能，并预装大量用于数学、科学与数据科学的免费软件：Python、LaTeX、Jupyter Notebooks、SageMath、scikit-learn 等。 🟡
   * [Code::Blocks](https://codeblocks.org) - Code::Blocks：免费的 Fortran 与 C/C++ IDE。开源，可运行于 Windows、macOS 和 Linux。 ✅
   * [Codeground](https://codeground.ai/) - CoderPad：免费的浏览器 IDE 与 playground，支持 15+ 种语言，外加 Postgres、MySQL、MongoDB 和 Redis。支持分享代码片段、编程面试和云端工作区。免费 playground 无需安装。 ✅
   * [codiga.io](https://codiga.io/) - Codiga：编程助手，可直接在 IDE 中搜索、定义和复用代码片段。对个人和小型组织免费。 ✅
   * [Components.studio](https://webcomponents.dev/) - 以隔离方式开发组件，通过 story 进行可视化展示与测试，并发布到 npm。 ✅
-  * [Eclipse Che](https://www.eclipse.org/che/) - 面向开发者团队的基于 Web 的 Kubernetes 原生 IDE，支持多语言开发。开源且由社区驱动。Red Hat 托管的在线实例可通过 [workspaces.openshift.com](https://workspaces.openshift.com/) 访问。 ✅
+  * [Eclipse Che](https://www.eclipse.dev/che/) - 面向开发者团队的基于 Web 的 Kubernetes 原生 IDE，支持多语言开发。开源且由社区驱动。Red Hat 托管的在线实例可通过 [workspaces.openshift.com](https://workspaces.openshift.com/) 访问。 ✅
   * [ForgeCode](https://forgecode.dev/) - 支持 Claude、GPT4 系列、Grok、Deepseek、Gemini 及所有前沿模型的 AI 结对编程工具。原生适配你的 CLI，并可与任何 IDE 无缝集成。免费额度包含基础 AI 模型访问与本地处理。 🟡
   * [GetVM](https://getvm.io) - Chrome 侧边栏，可即时获取免费 Linux 环境与 IDE。免费额度为每天 5 台 VM。 ❓
   * [JDoodle](https://www.jdoodle.com) - 支持 60 多种编程语言的在线编译器与编辑器，REST API 代码编译提供免费套餐，每天最多 200 credits。 ✅
@@ -28,6 +28,7 @@
   * [mockaroo](https://mockaroo.com/) - Mockaroo 可生成 CSV、JSON、SQL 和 Excel 格式的逼真测试数据，也可为后端 API 创建 mock。 ✅
   * [Mocklets](https://mocklets.com) - 基于 HTTP 的 mock API 模拟器，可帮助模拟 API，从而加快并行开发并进行更全面的测试，提供终身免费额度。 ✅
   * [OneCompiler](https://onecompiler.com/) - 免费在线编译器，支持 70+ 种语言，包括 Java、Python、C++、JavaScript。 ✅
+  * [OnlineCompiler.io](https://onlinecompiler.io/) - Online compiler and code execution API for 46 languages. The editor is free with no sign-in, and the free API plan includes 100,000 runs a month. ❓
   * [OnlineGDB](https://onlinegdb.com) - 一款免费的在线 IDE，支持 40+ 种语言，预装了大量库；还提供调试功能、编译 flags、教程以及 Q&A 问答页面。 ✅
   * [pterocos](https://pterocos.eu.org) - 一个免费开源的面向前端开发者的浏览器端编码环境。使用 VS Code 级别的编辑器（Monaco）编写 HTML、CSS 和 JS，支持实时预览、SCSS/TypeScript/Babel，并配有用于调试和建议的 AI 聊天助手。所有项目保存到本地存储。永久免费——无需注册账号。 ✅
   * [Paiza](https://paiza.cloud/en/) - 在浏览器中开发 Web 应用，无需任何本地环境配置。免费版提供一台服务器，生命周期为 24 小时，每天可运行 4 小时，配备 2 个 CPU 核心、2 GB 内存和 1 GB 存储。 ✅
