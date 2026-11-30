@@ -1,4 +1,4 @@
-# 存储与媒体处理（52 条服务）
+# 存储与媒体处理（53 条服务）
 
 
   * [AndroidFileHost](https://androidfilehost.com/) - 免费文件分享平台，速度、带宽、文件数量、下载次数等均不设限制。主要面向 Android 开发相关文件，如 APK 构建包、自定义 ROM 及各类修改文件等，但似乎也接受其他任意文件。 ✅
@@ -10,6 +10,7 @@
   * [Dropshare](https://dropsha.re) - 零知识文件共享。端到端加密的文件共享服务，采用 AES-256-GCM 加密，处理全部在客户端完成，服务器端完全不接触数据。免费上传最大 1GB 的文件，不收集任何数据。 ❓
   * [embed.ly](https://embed.ly/) - 提供用于在网页中嵌入媒体、响应式图片缩放以及从网页中提取元素的 API。每月最多 5,000 个 URL、每秒 15 次请求以内免费 ❓
   * [Ente](https://ente.io/) - Ente 是一个端到端加密的云服务，用于存储照片、视频和 2FA 密钥。也支持自行托管（self-hosted），并提供慷慨的永久免费额度 10GB。免费版用户的数据仅保留单一副本。 ✅
+  * [file.cafe](https://file.cafe/) - Free uploads up to 20 GB per file without an account; files are deleted after 7 days, or 30 days with a free account. Open-source CLI for uploading from the terminal or CI. ❓
   * [FileShot.io](https://fileshot.io) - 零知识加密文件共享。AES-256-GCM 浏览器端加密，确保文件在上传前已在浏览器内完成加密。发送方与接收方均无需注册账号。支持自托管（MIT 开源）。免费额度为不限上传次数、不限文件大小。 ❓
   * [file.io](https://www.file.io) - 提供 2 GB 的文件存储空间。文件在被下载一次后会自动删除。提供 REST API 用于操作存储。速率限制为每分钟 1 次请求。 ❓
   * [freetools.site](https://freetools.site/) - 免费在线工具。可转换或编辑文档、图像、音频、视频等多种文件。 ✅

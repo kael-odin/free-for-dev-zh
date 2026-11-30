@@ -1,6 +1,6 @@
 # free-for.dev 分类索引
 
-> 数据日期：2026-11-29 · 共 1410 条服务、57 个分类
+> 数据日期：2026-11-30 · 共 1412 条服务、57 个分类
 > 在线版：https://kael-odin.github.io/free-for-dev-zh/
 
 按用户需求定位分类，再读 `data/by-category/<文件>`（每个文件含该分类全部条目）。
@@ -31,7 +31,7 @@
 | [crash-and-exception-handling.md](crash-and-exception-handling) | 崩溃与异常处理 | 18 | 崩溃与异常上报 |
 | [search.md](search) | 搜索 | 3 | 站内/应用内搜索引擎 |
 | [education-and-career-development.md](education-and-career-development) | 教育与职业发展 | 24 | 学习资源、简历、职业发展 |
-| [email.md](email) | 邮件 | 86 | 邮件发送 API、企业/自定义域名邮箱 |
+| [email.md](email) | 邮件 | 87 | 邮件发送 API、企业/自定义域名邮箱 |
 | [feature-toggles-management-platforms.md](feature-toggles-management-platforms) | 功能开关管理平台 | 8 | 功能开关/灰度发布 |
 | [font.md](font) | 字体 | 10 | 免费字体 |
 | [forms.md](forms) | 表单 | 42 | 表单创建与数据收集 |
@@ -47,7 +47,7 @@
 | [managed-data-services.md](managed-data-services) | 托管数据服务 | 27 | 托管数据库：Postgres/MySQL/Mongo/Redis |
 | [tunneling-webrtc-web-socket-servers-and-other-routers.md](tunneling-webrtc-web-socket-servers-and-other-routers) | 隧道、WebRTC、Web Socket 服务器及其他路由器 | 17 | 内网穿透、隧道、WebRTC |
 | [issue-tracking-and-project-management.md](issue-tracking-and-project-management) | 问题跟踪与项目管理 | 61 | 项目管理与 issue 跟踪 |
-| [storage-and-media-processing.md](storage-and-media-processing) | 存储与媒体处理 | 52 | 对象存储、图片/视频处理 |
+| [storage-and-media-processing.md](storage-and-media-processing) | 存储与媒体处理 | 53 | 对象存储、图片/视频处理 |
 | [design-and-ui.md](design-and-ui) | 设计与 UI | 34 | 设计工具、UI 素材 |
 | [data-visualization-on-maps.md](data-visualization-on-maps) | 地图数据可视化 | 24 | 地图与地理数据可视化 |
 | [package-build-system.md](package-build-system) | 包构建系统 | 3 | 包构建系统 |

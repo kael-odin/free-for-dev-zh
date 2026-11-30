@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **署名与免责声明**：本清单翻译自 [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)（[free-for.dev](https://free-for.dev/)）。原始清单由原作者与 1600+ 贡献者编纂维护，版权归原作者所有；原仓库未声明开源许可证，本项目仅为便于中文读者查阅的非商业翻译镜像，如版权方有异议将按要求处理。本站与所列服务无任何关联，免费档信息以各官方页面为准，随时可能变动。
 
-**上游同步**：2026-11-29T03:42:06.647Z · 上游版本 `1f34a8722fb6` · 每日自动同步
+**上游同步**：2026-11-30T01:23:53.218Z · 上游版本 `cfe5388a537c` · 每日自动同步
 
 **「大陆可用性」标注**由 AI 辅助生成，仅供参考，欢迎提 PR 修正（编辑 `data/overrides.json`）：
 
@@ -1002,6 +1002,7 @@
   * [Is It Disposable](https://isitdisposable.com/) - 检测并拦截一次性邮箱地址。免费套餐每月提供 250 次查询，且无需绑定信用卡。 ✅
   * [KaiMail](https://kaimail.net) - 为自定义域名提供邮件转发服务，支持 ARC/DKIM 签名。免费计划包含 1 个域名、1 个邮箱、每月 300 封邮件，单封邮件大小上限 1MB。另提供邮件接收 webhook 功能。针对开源项目设有特别计划。 ✅
   * [mail-tester.com](https://www.mail-tester.com) - 检测邮件的 DNS/SPF/DKIM/DMARC 设置是否正确，每月 20 次免费。 ✅
+  * [Mailpassed DMARC monitoring](https://mailpassed.com/monitor) - A dashboard that explains DMARC reports in plain English. Free forever for one domain with a 30-day view and 13 months of report history, no credit card required ❓
   * [Maileroo](https://maileroo.com) - 面向开发者的 SMTP relay 与邮件 API。每月 5,000 封邮件，域名数量不限，附免费邮箱验证、黑名单监控、mail tester 等功能。 🟡
   * [mailcatcher.me](https://mailcatcher.me/) - 捕获邮件并通过 Web 界面展示。 ✅
   * [mailchannels.com](https://www.mailchannels.com) - 提供 REST API 与 SMTP 集成方式的 Email API，每月 3,000 封邮件以内免费。 ✅
@@ -1479,6 +1480,7 @@
   * [Dropshare](https://dropsha.re) - 零知识文件共享。端到端加密的文件共享服务，采用 AES-256-GCM 加密，处理全部在客户端完成，服务器端完全不接触数据。免费上传最大 1GB 的文件，不收集任何数据。 ❓
   * [embed.ly](https://embed.ly/) - 提供用于在网页中嵌入媒体、响应式图片缩放以及从网页中提取元素的 API。每月最多 5,000 个 URL、每秒 15 次请求以内免费 ❓
   * [Ente](https://ente.io/) - Ente 是一个端到端加密的云服务，用于存储照片、视频和 2FA 密钥。也支持自行托管（self-hosted），并提供慷慨的永久免费额度 10GB。免费版用户的数据仅保留单一副本。 ✅
+  * [file.cafe](https://file.cafe/) - Free uploads up to 20 GB per file without an account; files are deleted after 7 days, or 30 days with a free account. Open-source CLI for uploading from the terminal or CI. ❓
   * [FileShot.io](https://fileshot.io) - 零知识加密文件共享。AES-256-GCM 浏览器端加密，确保文件在上传前已在浏览器内完成加密。发送方与接收方均无需注册账号。支持自托管（MIT 开源）。免费额度为不限上传次数、不限文件大小。 ❓
   * [file.io](https://www.file.io) - 提供 2 GB 的文件存储空间。文件在被下载一次后会自动删除。提供 REST API 用于操作存储。速率限制为每分钟 1 次请求。 ❓
   * [freetools.site](https://freetools.site/) - 免费在线工具。可转换或编辑文档、图像、音频、视频等多种文件。 ✅

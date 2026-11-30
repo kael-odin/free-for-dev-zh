@@ -1,4 +1,4 @@
-# 邮件（86 条服务）
+# 邮件（87 条服务）
 
 
   * [Unitpost](https://www.unitpost.com/) - AI-First Transactional & Marketing Email Service. Free tier: 5,000 emails/mo, 200 emails/day, 10,000 contacts, 5 domains. No credit card required. SDKs, MCP and REST API available. ❓
@@ -43,6 +43,7 @@
   * [Is It Disposable](https://isitdisposable.com/) - 检测并拦截一次性邮箱地址。免费套餐每月提供 250 次查询，且无需绑定信用卡。 ✅
   * [KaiMail](https://kaimail.net) - 为自定义域名提供邮件转发服务，支持 ARC/DKIM 签名。免费计划包含 1 个域名、1 个邮箱、每月 300 封邮件，单封邮件大小上限 1MB。另提供邮件接收 webhook 功能。针对开源项目设有特别计划。 ✅
   * [mail-tester.com](https://www.mail-tester.com) - 检测邮件的 DNS/SPF/DKIM/DMARC 设置是否正确，每月 20 次免费。 ✅
+  * [Mailpassed DMARC monitoring](https://mailpassed.com/monitor) - A dashboard that explains DMARC reports in plain English. Free forever for one domain with a 30-day view and 13 months of report history, no credit card required ❓
   * [Maileroo](https://maileroo.com) - 面向开发者的 SMTP relay 与邮件 API。每月 5,000 封邮件，域名数量不限，附免费邮箱验证、黑名单监控、mail tester 等功能。 🟡
   * [mailcatcher.me](https://mailcatcher.me/) - 捕获邮件并通过 Web 界面展示。 ✅
   * [mailchannels.com](https://www.mailchannels.com) - 提供 REST API 与 SMTP 集成方式的 Email API，每月 3,000 封邮件以内免费。 ✅
