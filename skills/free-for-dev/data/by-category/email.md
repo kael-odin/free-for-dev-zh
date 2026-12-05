@@ -66,7 +66,7 @@
   * [Postmark](https://postmarkapp.com/) - 每月 100 封邮件免费，DMARC 周报不限量。 ✅
   * [Proton Mail](https://proton.me/mail) - 提供免费安全邮箱账户服务，内置端到端加密，免费 1GB 存储空间。 ✅
   * [Reloop](https://reloop.sh) - 面向开发者的交易邮件 API 与 SMTP。免费计划：每月 3,000 封邮件、每天 200 封，含 1 个自定义域名和 1 个 agent inbox。 ✅
-  * [Resend](https://resend.com) - 面向开发者的交易邮件 API。免费额度：每月 3,000 封、每天 100 封，可绑定 1 个自定义域名。 ✅
+  * [Resend](https://resend.com) - Transactional emails API for developers. 3,000 emails/month, 100 emails/day free, three custom domains. ❓
   * [SendBridge Mail Tester](https://sendbridge.com/mail-tester) - 免费邮件送达率测试，无需注册。会生成一个唯一的收件地址，然后分析 SPF、DKIM、DMARC、Rspamd 垃圾邮件评分、23+ 个 RBL 黑名单、反向 DNS 以及内容质量。测试次数不限，几秒出结果，报告页面可分享。 ✅
   * [Sender](https://www.sender.net) - 每月最多 15,000 封邮件，最多 2,500 个订阅者。 ✅
   * [Sendpulse](https://sendpulse.com) - 每月 500 个订阅者，每月 15,000 封邮件免费。 ✅

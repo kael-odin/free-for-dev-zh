@@ -1,4 +1,4 @@
-# API、数据与机器学习（152 条服务）
+# API、数据与机器学习（154 条服务）
 
 
   * [Abstract API](https://www.abstractapi.com) - 面向多种用例的 API 套件，包括 IP 地理定位、电话号码验证和邮箱验证等。 ✅
@@ -111,6 +111,7 @@
   * [PDFBolt](https://pdfbolt.com) - 面向开发者的 PDF 生成 API，以隐私为核心设计理念。文档风格仿照 Stripe，每月包含 500 次免费 PDF 转换。 ✅
   * [Pexafy](https://docs.pexafy.com) - 语义图像搜索 API，聚合 9 个免费图库来源（Unsplash、Pexels、Pixabay、Kaboompics 等），以统一的 JSON schema 提供 900 万+ 张图片，无需逐个来源单独对接。支持自然语言查询、以图搜图，并可按颜色、方向和许可协议过滤。读取端点开放 CORS，可直接在浏览器中运行。免费计划包含每月 5,000 次 API 请求和 1 个 key，无需应用审核。 ✅
   * [Pixela](https://pixe.la/) - 免费的 daystream 数据库服务。所有操作均通过 API 完成，还支持以热力图和折线图进行可视化。 ❓
+  * [PlanVortex](https://planvortex.com) - Publishing API: Post, schedule, read comments or DMs in all your social networks (Instagram, Facebook, TikTok, YouTube, LinkedIn and more). Includes API, webhooks and MCP for AI agents, plugin on ChatGPT. Free forever for 2 connected accounts, unlimited posts and users and API access, no credit card required. ❓
   * [PolyDoc](https://polydoc.tech) - REST API for HTML to PDF and screenshot generation. Including templates, PDF/A and PDF/UA output, privacy-focused, and more features. The free plan includes 150 conversions/month. ❓
   * [Posthook](https://posthook.io) - 可将 webhook 定时安排在未来某一时间触发，支持自动重试、送达跟踪和失败告警。免费计划包含每月 1,000 个 webhook。 ✅
   * [Postman](https://postman.com) - Postman 是一个面向 API 开发的协作平台，帮助简化工作流、更快地构建更好的 API。Postman App 可永久免费使用，Postman 云端功能在特定限额内同样永久免费。 ✅
@@ -146,6 +147,7 @@
   * [WebScraping.AI](https://webscraping.ai) - 简单的 Web Scraping API，内置解析、Chrome 渲染与代理。每月 2,000 次免费 API 调用。 ✅
   * [What Is My IP](https://whatismyip.help) - 一项免费服务，可通过 API 查询你的公网 IPv4 和 IPv6 地址及相关请求数据，支持多种输出格式，适用于自动化、脚本和网络故障排查。 ✅
   * [What The Diff](https://whatthediff.ai) - AI 驱动的代码审查助手。免费套餐每月限额 25,000 tokens（约 10 个 PR）。 ❓
+  * [Worklittle](https://docs.worklittle.com) - Jobs API and MCP server over 7.5M+ open job listings: search, job details, company search, salary averages and market stats. Free with no card required. A personal key gets 1,000 search results, 10,000 job detail calls and 100 stats calls a month for free. ❓
   * [XFlux](https://www.xfluxapi.com) - X/Twitter 读取 REST API（个人资料、搜索、时间线）及账号监控。免费额度：每月 1,000 次 API 调用、1 个监控器、即时发放 API key。付费计划提供 HTTP webhooks，$19/月起。 🔴
   * [wolfram.com](https://wolfram.com/language/) - 云端内置的基于知识的算法。 ❓
   * [wrapapi.com](https://wrapapi.com/) - 将任意网站转换为可参数化的 API。每月 30k 次 API 调用。 ✅

@@ -1,4 +1,4 @@
-# 地图数据可视化（24 条服务）
+# 地图数据可视化（25 条服务）
 
 
   * [Clockwork Micro](https://clockworkmicro.com/) - 像钟表一样精准运转的地图工具。每月 50,000 次免费查询（地图瓦片、db2vector、高程）。 ✅
@@ -24,6 +24,7 @@
   * [positionstack](https://positionstack.com/) - 为全球地点和坐标提供免费地理编码。个人使用每月 25,000 次请求。 ✅
   * [stadiamaps.com](https://stadiamaps.com/) - Map tiles, routing, navigation, and other geospatial APIs. 200,000 free credits/month for non-commercial usage and testing. ❓
   * [SqlInt](https://sqlint.com) - 浏览器内 SQL 工作区，附带多种免费工具，包括 JOIN 可视化、SQL 格式化器、CSV/JSON 转 SQL 转换器以及练习题，无需账号或信用卡。 ✅
+  * [WayMatrix](https://www.waymatrix.io) - Provides travel duration and distance matrices, directions and isochrone API for North America. The free plan covers 25,000 elements a month with no card required. ❓
   * [waymorphic.com](https://waymorphic.com/) - Vector map tiles (OpenMapTiles schema), MapLibre styles, geocoding and reverse geocoding APIs. No API key, no request limit, fair use policy. ❓
 
 **[⬆️ 返回顶部](#table-of-contents)**

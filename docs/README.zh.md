@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **署名与免责声明**：本清单翻译自 [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)（[free-for.dev](https://free-for.dev/)）。原始清单由原作者与 1600+ 贡献者编纂维护，版权归原作者所有；原仓库未声明开源许可证，本项目仅为便于中文读者查阅的非商业翻译镜像，如版权方有异议将按要求处理。本站与所列服务无任何关联，免费档信息以各官方页面为准，随时可能变动。
 
-**上游同步**：2026-11-30T01:23:53.218Z · 上游版本 `cfe5388a537c` · 每日自动同步
+**上游同步**：2026-12-05T01:24:03.992Z · 上游版本 `3f5068305d51` · 每日自动同步
 
 **「大陆可用性」标注**由 AI 辅助生成，仅供参考，欢迎提 PR 修正（编辑 `data/overrides.json`）：
 
@@ -350,6 +350,7 @@
   * [PDFBolt](https://pdfbolt.com) - 面向开发者的 PDF 生成 API，以隐私为核心设计理念。文档风格仿照 Stripe，每月包含 500 次免费 PDF 转换。 ✅
   * [Pexafy](https://docs.pexafy.com) - 语义图像搜索 API，聚合 9 个免费图库来源（Unsplash、Pexels、Pixabay、Kaboompics 等），以统一的 JSON schema 提供 900 万+ 张图片，无需逐个来源单独对接。支持自然语言查询、以图搜图，并可按颜色、方向和许可协议过滤。读取端点开放 CORS，可直接在浏览器中运行。免费计划包含每月 5,000 次 API 请求和 1 个 key，无需应用审核。 ✅
   * [Pixela](https://pixe.la/) - 免费的 daystream 数据库服务。所有操作均通过 API 完成，还支持以热力图和折线图进行可视化。 ❓
+  * [PlanVortex](https://planvortex.com) - Publishing API: Post, schedule, read comments or DMs in all your social networks (Instagram, Facebook, TikTok, YouTube, LinkedIn and more). Includes API, webhooks and MCP for AI agents, plugin on ChatGPT. Free forever for 2 connected accounts, unlimited posts and users and API access, no credit card required. ❓
   * [PolyDoc](https://polydoc.tech) - REST API for HTML to PDF and screenshot generation. Including templates, PDF/A and PDF/UA output, privacy-focused, and more features. The free plan includes 150 conversions/month. ❓
   * [Posthook](https://posthook.io) - 可将 webhook 定时安排在未来某一时间触发，支持自动重试、送达跟踪和失败告警。免费计划包含每月 1,000 个 webhook。 ✅
   * [Postman](https://postman.com) - Postman 是一个面向 API 开发的协作平台，帮助简化工作流、更快地构建更好的 API。Postman App 可永久免费使用，Postman 云端功能在特定限额内同样永久免费。 ✅
@@ -385,6 +386,7 @@
   * [WebScraping.AI](https://webscraping.ai) - 简单的 Web Scraping API，内置解析、Chrome 渲染与代理。每月 2,000 次免费 API 调用。 ✅
   * [What Is My IP](https://whatismyip.help) - 一项免费服务，可通过 API 查询你的公网 IPv4 和 IPv6 地址及相关请求数据，支持多种输出格式，适用于自动化、脚本和网络故障排查。 ✅
   * [What The Diff](https://whatthediff.ai) - AI 驱动的代码审查助手。免费套餐每月限额 25,000 tokens（约 10 个 PR）。 ❓
+  * [Worklittle](https://docs.worklittle.com) - Jobs API and MCP server over 7.5M+ open job listings: search, job details, company search, salary averages and market stats. Free with no card required. A personal key gets 1,000 search results, 10,000 job detail calls and 100 stats calls a month for free. ❓
   * [XFlux](https://www.xfluxapi.com) - X/Twitter 读取 REST API（个人资料、搜索、时间线）及账号监控。免费额度：每月 1,000 次 API 调用、1 个监控器、即时发放 API key。付费计划提供 HTTP webhooks，$19/月起。 🔴
   * [wolfram.com](https://wolfram.com/language/) - 云端内置的基于知识的算法。 ❓
   * [wrapapi.com](https://wrapapi.com/) - 将任意网站转换为可参数化的 API。每月 30k 次 API 调用。 ✅
@@ -553,7 +555,7 @@
   * [scrutinizer-ci.com](https://scrutinizer-ci.com/) - 持续代码检查平台，开源项目免费。 ✅
   * [semanticdiff.com](https://app.semanticdiff.com/) - 为 GitHub pull request 和 commit 提供理解编程语言语义的 diff，公开仓库免费。 ✅
   * [shields.io](https://shields.io) - 面向开源项目的质量元数据徽章（badges）服务。 ✅
-  * [SonarQube Cloud](https://sonarsouce.com) - 为 Java、JavaScript、C/C++、C#、VB.NET、PHP、Objective-C、Swift、Python、Groovy 等更多语言提供自动化源代码分析，开源项目免费 ✅
+  * [SonarQube Cloud](https://sonarsource.com) - 为 Java、JavaScript、C/C++、C#、VB.NET、PHP、Objective-C、Swift、Python、Groovy 等更多语言提供自动化源代码分析，开源项目免费 ✅
 * [tomosu.ai](https://tomosu.ai/) - Scores a repository or pull request with a 0-100 Production Reliability Index, plus fix suggestions and a merge verdict. Free for one repository (public or private) through the VS Code/Cursor plugin, web scan, and GitHub App PR comments. ❓
 
 **[⬆️ 返回顶部](#table-of-contents)**
@@ -829,6 +831,7 @@
   * [Better Stack](https://betterstack.com/better-uptime) - 将 uptime 监控、事件管理、on-call 排班/告警与状态页整合在单一产品中。免费计划包含 10 个监控项，检查频率为 3 分钟，并提供状态页。 ✅
   * [bleemeo.com](https://bleemeo.com) - 免费版支持 3 台服务器、5 个 uptime 监控项，用户数、仪表盘数量与告警规则均不设上限。 ✅
   * [checklyhq.com](https://checklyhq.com) - 面向开发者的开源 E2E / 拨测（Synthetic monitoring）与深度 API 监控服务。免费版包含 1 个用户，以及 10k 次 API 与网络检查 / 1.5k 次浏览器检查运行额度。 🟡
+  * [Checkmeup](https://checkmeup.net) - Cron, uptime, SSL, domain, port and DNS monitoring with status pages. Free for 10 monitors with 5-minute checks, no card. ❓
   * [Core Web Vitals History](https://punits.dev/core-web-vitals-historical/) - 查询某个 URL 或网站的 Core Web Vitals 历史数据。 ❓
   * [cronalive.com](https://cronalive.com) - 为 cron 任务提供 Heartbeat（心跳）监控，另含 HTTP 在线状态与 TLS 证书到期检查，并提供一个可根据你的 scheduler 自动创建检查项的 Laravel 包。免费额度：10 个检查项，HTTP 检查间隔最短 5 分钟，30 天历史记录，每月 50k 次 ping。 ✅
   * [cronitor.io](https://cronitor.io/) - 为 cron 任务、网站、API 等提供性能洞察与 uptime 监控。免费版包含 5 个监控项。 ✅
@@ -874,6 +877,7 @@
   * [Relvato](https://www.relvato.com) - Continuous website monitoring - Relvato rechecks all your site vitals (performance, critical user journeys, visual design, security, SEO, legal compliance, accessibility etc) after every code update. Free for one site, no card needed. MCP also available. ❓
   * [robusta.dev](https://home.robusta.dev/) - 基于 Prometheus 的强大 Kubernetes 监控。可接入自有的 Prometheus，或安装一体化套件。免费版支持最多 20 个 Kubernetes 节点。可通过 Slack、Microsoft Teams、Discord 等发送告警。可与 PagerDuty、OpsGenie、VictorOps、DataDog 等众多工具集成。 ✅
   * [Runframe](https://runframe.io/) - 值班告警、事件管理以及公开/私有状态页。免费计划包含最多 5 个用户、1 个团队、1 个值班排班、基础状态页、事件生命周期管理，以及 Slack 原生的事件响应。 ✅
+  * [SearchVitals](https://searchvitals.com) - Real-time Core Web Vitals (INP/LCP/CLS) diagnostics, uptime monitoring, and crawler access testing. Free plan includes 5 uptime checks (10-minute interval) and free online audit tools. ❓
   * [Servervana](https://servervana.com) - 面向大型项目和团队的高级 uptime 监控。提供 HTTP 监控、基于浏览器的监控、DNS 监控、域名监控、状态页等。免费版包含 10 个 HTTP 监控项、1 个 DNS 监控项和 1 个状态页。 ✅
   * [Simple Observability](https://simpleobservability.com) - 在统一平台上提供强大的服务器监控，整合指标与日志，无需复杂的设置。1 台服务器免费。 ✅
   * [sitesure.net](https://sitesure.net) - 网站与 cron 监控 - 2 个监控项免费。 ✅
@@ -1025,7 +1029,7 @@
   * [Postmark](https://postmarkapp.com/) - 每月 100 封邮件免费，DMARC 周报不限量。 ✅
   * [Proton Mail](https://proton.me/mail) - 提供免费安全邮箱账户服务，内置端到端加密，免费 1GB 存储空间。 ✅
   * [Reloop](https://reloop.sh) - 面向开发者的交易邮件 API 与 SMTP。免费计划：每月 3,000 封邮件、每天 200 封，含 1 个自定义域名和 1 个 agent inbox。 ✅
-  * [Resend](https://resend.com) - 面向开发者的交易邮件 API。免费额度：每月 3,000 封、每天 100 封，可绑定 1 个自定义域名。 ✅
+  * [Resend](https://resend.com) - Transactional emails API for developers. 3,000 emails/month, 100 emails/day free, three custom domains. ❓
   * [SendBridge Mail Tester](https://sendbridge.com/mail-tester) - 免费邮件送达率测试，无需注册。会生成一个唯一的收件地址，然后分析 SPF、DKIM、DMARC、Rspamd 垃圾邮件评分、23+ 个 RBL 黑名单、反向 DNS 以及内容质量。测试次数不限，几秒出结果，报告页面可分享。 ✅
   * [Sender](https://www.sender.net) - 每月最多 15,000 封邮件，最多 2,500 个订阅者。 ✅
   * [Sendpulse](https://sendpulse.com) - 每月 500 个订阅者，每月 15,000 封邮件免费。 ✅
@@ -1222,6 +1226,7 @@
   * [backendless.com](https://backendless.com/) - 面向移动端和 Web 的 BaaS，免费提供 1 GB 文件存储、每月 50,000 条推送通知，以及表中 1000 个数据对象。 ✅
   * [connectycube.com](https://connectycube.com) - 不限量的聊天消息、点对点语音与视频通话、文件附件和推送通知。应用用户数不超过 1000 时免费。 ❓
   * [convex.dev](https://convex.dev/) - 响应式后端即服务（BaaS），托管你的数据（支持关联关系的文档与可序列化的 ACID 事务）、serverless 函数，以及向各类客户端流式推送更新的 WebSocket。小项目免费——最多 1M 条记录、每月 5M 次函数调用。 ❓
+  * [FastHook](https://www.fasthook.io/) - Connect your apps to automate tasks. The free plan includes 5,000 credits per month and supports up to 3 active workflows. ❓
   * [Flutter Flow](https://flutterflow.io) - 无需编写一行代码即可构建 Flutter 应用 UI。还提供 Firebase 集成。免费计划包含 UI Builder 的完整访问权限和免费模板。 ✅
   * [getstream.io](https://getstream.io/) - 用几个小时（而非几周）构建可扩展的应用内聊天、消息、音视频和 Feed 流。 ✅
   * [IFTTT](https://ifttt.ai/) - 自动化你常用的应用和设备。免费 2 个 Applet。 ✅
@@ -1448,6 +1453,7 @@
   * [Sflow](https://sflow.io) - sflow.io 是一款面向敏捷软件开发、市场营销、销售和客户支持的项目管理工具，尤其适合外包和跨组织协作项目。免费计划最多支持 3 个项目和 5 名成员。 ✅
   * [Shake](https://www.shakebugs.com/) - 面向移动应用的应用内 bug 报告与反馈工具。免费计划为每个应用每月 10 条 bug 报告。 ✅
   * [Shortcut](https://shortcut.com/) - 项目管理平台。最多 10 名用户永久免费。 ✅
+  * [Suggix](https://www.suggix.com/) - Feedback, roadmap, and changelog tool; free plan has unlimited roadmap and changelog features, plus 1 feedback board, 100 feedback posts, 1 admin, and unlimited end users. ❓
   * [taiga.io](https://taiga.io/) - 面向初创公司和敏捷开发者的项目管理平台，对开源项目免费。 ✅
   * [taskade.com](https://www.taskade.com/) - 实时协作的任务清单与团队大纲工具。免费计划包含 1 个工作区，任务和项目数量不限；1GB 文件存储；1 周项目历史；每次视频会议最多 5 人参加。 ✅
   * [teamwork.com](https://teamwork.com/) - 项目管理与团队聊天（Team Chat）。5 名用户和 2 个项目以内免费。提供付费 Premium 计划。 ✅
@@ -1593,6 +1599,7 @@
   * [positionstack](https://positionstack.com/) - 为全球地点和坐标提供免费地理编码。个人使用每月 25,000 次请求。 ✅
   * [stadiamaps.com](https://stadiamaps.com/) - Map tiles, routing, navigation, and other geospatial APIs. 200,000 free credits/month for non-commercial usage and testing. ❓
   * [SqlInt](https://sqlint.com) - 浏览器内 SQL 工作区，附带多种免费工具，包括 JOIN 可视化、SQL 格式化器、CSV/JSON 转 SQL 转换器以及练习题，无需账号或信用卡。 ✅
+  * [WayMatrix](https://www.waymatrix.io) - Provides travel duration and distance matrices, directions and isochrone API for North America. The free plan covers 25,000 elements a month with no card required. ❓
   * [waymorphic.com](https://waymorphic.com/) - Vector map tiles (OpenMapTiles schema), MapLibre styles, geocoding and reverse geocoding APIs. No API key, no request limit, fair use policy. ❓
 
 **[⬆️ 返回顶部](#table-of-contents)**

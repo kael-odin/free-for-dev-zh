@@ -1,4 +1,4 @@
-# 监控（72 条服务）
+# 监控（74 条服务）
 
 
   * [12happy](https://www.12hpy.com/) - Free uptime service monitoring with status page for your product. Apps for both iOS and Android, notifications via Slack, Telegram and E-mail. Various locations. Free plan includes 50 monitors checked every 5 minutes. ❓
@@ -11,6 +11,7 @@
   * [Better Stack](https://betterstack.com/better-uptime) - 将 uptime 监控、事件管理、on-call 排班/告警与状态页整合在单一产品中。免费计划包含 10 个监控项，检查频率为 3 分钟，并提供状态页。 ✅
   * [bleemeo.com](https://bleemeo.com) - 免费版支持 3 台服务器、5 个 uptime 监控项，用户数、仪表盘数量与告警规则均不设上限。 ✅
   * [checklyhq.com](https://checklyhq.com) - 面向开发者的开源 E2E / 拨测（Synthetic monitoring）与深度 API 监控服务。免费版包含 1 个用户，以及 10k 次 API 与网络检查 / 1.5k 次浏览器检查运行额度。 🟡
+  * [Checkmeup](https://checkmeup.net) - Cron, uptime, SSL, domain, port and DNS monitoring with status pages. Free for 10 monitors with 5-minute checks, no card. ❓
   * [Core Web Vitals History](https://punits.dev/core-web-vitals-historical/) - 查询某个 URL 或网站的 Core Web Vitals 历史数据。 ❓
   * [cronalive.com](https://cronalive.com) - 为 cron 任务提供 Heartbeat（心跳）监控，另含 HTTP 在线状态与 TLS 证书到期检查，并提供一个可根据你的 scheduler 自动创建检查项的 Laravel 包。免费额度：10 个检查项，HTTP 检查间隔最短 5 分钟，30 天历史记录，每月 50k 次 ping。 ✅
   * [cronitor.io](https://cronitor.io/) - 为 cron 任务、网站、API 等提供性能洞察与 uptime 监控。免费版包含 5 个监控项。 ✅
@@ -56,6 +57,7 @@
   * [Relvato](https://www.relvato.com) - Continuous website monitoring - Relvato rechecks all your site vitals (performance, critical user journeys, visual design, security, SEO, legal compliance, accessibility etc) after every code update. Free for one site, no card needed. MCP also available. ❓
   * [robusta.dev](https://home.robusta.dev/) - 基于 Prometheus 的强大 Kubernetes 监控。可接入自有的 Prometheus，或安装一体化套件。免费版支持最多 20 个 Kubernetes 节点。可通过 Slack、Microsoft Teams、Discord 等发送告警。可与 PagerDuty、OpsGenie、VictorOps、DataDog 等众多工具集成。 ✅
   * [Runframe](https://runframe.io/) - 值班告警、事件管理以及公开/私有状态页。免费计划包含最多 5 个用户、1 个团队、1 个值班排班、基础状态页、事件生命周期管理，以及 Slack 原生的事件响应。 ✅
+  * [SearchVitals](https://searchvitals.com) - Real-time Core Web Vitals (INP/LCP/CLS) diagnostics, uptime monitoring, and crawler access testing. Free plan includes 5 uptime checks (10-minute interval) and free online audit tools. ❓
   * [Servervana](https://servervana.com) - 面向大型项目和团队的高级 uptime 监控。提供 HTTP 监控、基于浏览器的监控、DNS 监控、域名监控、状态页等。免费版包含 10 个 HTTP 监控项、1 个 DNS 监控项和 1 个状态页。 ✅
   * [Simple Observability](https://simpleobservability.com) - 在统一平台上提供强大的服务器监控，整合指标与日志，无需复杂的设置。1 台服务器免费。 ✅
   * [sitesure.net](https://sitesure.net) - 网站与 cron 监控 - 2 个监控项免费。 ✅

@@ -1,4 +1,4 @@
-# 问题跟踪与项目管理（61 条服务）
+# 问题跟踪与项目管理（62 条服务）
 
 
   * [acunote.com](https://www.acunote.com/) - 最多支持 5 名团队成员的免费项目管理与 SCRUM 软件。 ❓
@@ -45,6 +45,7 @@
   * [Sflow](https://sflow.io) - sflow.io 是一款面向敏捷软件开发、市场营销、销售和客户支持的项目管理工具，尤其适合外包和跨组织协作项目。免费计划最多支持 3 个项目和 5 名成员。 ✅
   * [Shake](https://www.shakebugs.com/) - 面向移动应用的应用内 bug 报告与反馈工具。免费计划为每个应用每月 10 条 bug 报告。 ✅
   * [Shortcut](https://shortcut.com/) - 项目管理平台。最多 10 名用户永久免费。 ✅
+  * [Suggix](https://www.suggix.com/) - Feedback, roadmap, and changelog tool; free plan has unlimited roadmap and changelog features, plus 1 feedback board, 100 feedback posts, 1 admin, and unlimited end users. ❓
   * [taiga.io](https://taiga.io/) - 面向初创公司和敏捷开发者的项目管理平台，对开源项目免费。 ✅
   * [taskade.com](https://www.taskade.com/) - 实时协作的任务清单与团队大纲工具。免费计划包含 1 个工作区，任务和项目数量不限；1GB 文件存储；1 周项目历史；每次视频会议最多 5 人参加。 ✅
   * [teamwork.com](https://teamwork.com/) - 项目管理与团队聊天（Team Chat）。5 名用户和 2 个项目以内免费。提供付费 Premium 计划。 ✅

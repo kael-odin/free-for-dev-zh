@@ -27,7 +27,7 @@
   * [scrutinizer-ci.com](https://scrutinizer-ci.com/) - 持续代码检查平台，开源项目免费。 ✅
   * [semanticdiff.com](https://app.semanticdiff.com/) - 为 GitHub pull request 和 commit 提供理解编程语言语义的 diff，公开仓库免费。 ✅
   * [shields.io](https://shields.io) - 面向开源项目的质量元数据徽章（badges）服务。 ✅
-  * [SonarQube Cloud](https://sonarsouce.com) - 为 Java、JavaScript、C/C++、C#、VB.NET、PHP、Objective-C、Swift、Python、Groovy 等更多语言提供自动化源代码分析，开源项目免费 ✅
+  * [SonarQube Cloud](https://sonarsource.com) - 为 Java、JavaScript、C/C++、C#、VB.NET、PHP、Objective-C、Swift、Python、Groovy 等更多语言提供自动化源代码分析，开源项目免费 ✅
 * [tomosu.ai](https://tomosu.ai/) - Scores a repository or pull request with a 0-100 Production Reliability Index, plus fix suggestions and a merge verdict. Free for one repository (public or private) through the VS Code/Cursor plugin, web scan, and GitHub App PR comments. ❓
 
 **[⬆️ 返回顶部](#table-of-contents)**
