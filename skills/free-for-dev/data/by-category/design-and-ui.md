@@ -1,6 +1,7 @@
-# 设计与 UI（34 条服务）
+# 设计与 UI（35 条服务）
 
 
+  * [app.page](https://app.page) - A website builder for landing, support and privacy pages that app stores ask for. Free for 1 app, and includes access to all themes, multi-language support, free subdomain with a small app.page badge and hosting. It also has a free screenshot generator with no account needed. ❓
   * [Beste](https://beste.co) - 基于 shadcn/ui 区块、以组合优先（composition-first）为理念的网站构建器。免费计划支持绑定自己的自定义域名，并包含不限数量的页面、多语言支持、博客、表单和托管。 ✅
   * [BoxySVG](https://boxy-svg.com) - 一款可安装的免费 Web 应用，用于绘制 SVG，并可导出为 SVG、PNG、JPEG 等格式。 ✅
   * [BrandIcons](https://brandicons.dev) - Favicon API。基于 AI 的图标发现能力，即使域名没有图标、甚至没有网站服务器也能找到图标。免费额度为每月 500,000 次请求，需附带署名（attribution）。 ✅

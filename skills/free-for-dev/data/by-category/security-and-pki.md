@@ -1,14 +1,15 @@
-# 安全与 PKI（43 条服务）
+# 安全与 PKI（44 条服务）
 
 
   * [aikido.dev](https://www.aikido.dev) - 一体化应用安全（AppSec）平台，涵盖 SCA、SAST、CSPM、DAST、Secrets、IaC、恶意软件检测、容器扫描、EOL 等。免费计划包含 2 个用户、10 个仓库、1 个云、2 个容器与 1 个域名的扫描。 ❓
-  * [CertAvert](https://certavert.com/monitoring) - Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 15 domains free, get expiry notifications, email, Slack or Discord. No credit card required for signup. ❓
+  * [CertAvert](https://certavert.com/monitoring) - Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 25 domains with all features free, get expiry notifications, email, Slack, Teams or Discord. No credit card required for signup. ❓
   * [CertKit](https://www.certkit.io/certificate-management) - 管理 SSL 证书的签发、续期与监控。可搜索 Certificate Transparency（证书透明度）日志。Beta 结束后免费提供 3 张证书和 1 个用户。 ❓
   * [CertObserver CT Search](https://certobserver.com/ct-search) - 查找记录在 Certificate Transparency 日志中的公开 SSL/TLS 证书。CT 搜索免费，但 CT 监控为付费功能。 ✅
   * [CertPost](https://www.certpost.ai) - 对 443 端口或自定义端口（SMTP/IMAP）上的 SSL/TLS 证书进行实时监控。直接读取线上返回的证书，进行完整证书链校验，并在证书到期前通过 email 或 webhook 发出告警。免费版可永久监控 3 张证书。 ✅
   * [Chainguard](https://www.chainguard.dev/) - Hardened, minimal container images and a software supply chain security platform. The Starter plan is free with no credit card: five users, five container images, 50,000 dependency pulls and 100 GB of artifact storage per month. ❓
   * [Corgea](https://corgea.com/) - 免费的自主安全平台，可在 20 多种语言和框架中查找、验证并修复不安全的代码和依赖包。免费计划包含 1 个用户和 2 个仓库。 ✅
   * [crypteron.com](https://www.crypteron.com/) - 云优先、对开发者友好的安全平台，防止 .NET 和 Java 应用中的数据泄露。 ✅
+  * [ctlogs.dev](https://ctlogs.dev/) - Search the public Certificate Transparency record for TLS certificates by domain, subdomain, organization, IP address, serial or fingerprint, on the website or through a JSON API. Free API key for non-commercial use: 10,000 credits/month, 100 requests/hour. One request at a time, covering certificates valid now or expired within the last 90 days. ❓
   * [CyberChef](https://gchq.github.io/CyberChef/) - 一款简单直观的 Web 应用，无需复杂工具或编程语言即可分析和解码/编码数据，堪称密码学与加密领域的瑞士军刀。所有功能免费使用，无任何限制。开源，可自行部署。 🟡
   * [CyberShield Studio](https://cybershieldstudio.com/) - Security monitoring for e-commerce store operators and developers. Weekly scans for JavaScript changes or injection, tracking before consent, security header settings, and vulnerable client-side libraries and WordPress plugins. Free plan monitors 1 store (home page + checkout path) with 30 days of history. No credit card required. ❓
   * [DJ Checkup](https://djcheckup.com) - 使用这款免费的自动化体检工具扫描你的 Django 站点是否存在安全缺陷。由 Pony Checkup 网站 fork 而来。 ✅

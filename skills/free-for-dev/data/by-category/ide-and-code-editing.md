@@ -1,4 +1,4 @@
-# IDE 与代码编辑（41 条服务）
+# IDE 与代码编辑（40 条服务）
 
 
 
@@ -33,7 +33,6 @@
   * [pterocos](https://pterocos.eu.org) - 一个免费开源的面向前端开发者的浏览器端编码环境。使用 VS Code 级别的编辑器（Monaco）编写 HTML、CSS 和 JS，支持实时预览、SCSS/TypeScript/Babel，并配有用于调试和建议的 AI 聊天助手。所有项目保存到本地存储。永久免费——无需注册账号。 ✅
   * [Paiza](https://paiza.cloud/en/) - 在浏览器中开发 Web 应用，无需任何本地环境配置。免费版提供一台服务器，生命周期为 24 小时，每天可运行 4 小时，配备 2 个 CPU 核心、2 GB 内存和 1 GB 存储。 ✅
   * [PHPSandbox](https://phpsandbox.io/) - PHP 在线开发环境。 ❓
-  * [Replit](https://replit.com/) - 支持多种编程语言的云端编码环境。 ✅
   * [RunMat](https://runmat.com/sandbox) - 浏览器中的 GPU 加速数值计算 IDE。可编写并运行 MATLAB 语法的 .m 文件，通过 WebAssembly 和 WebGPU 自动获得 GPU 加速。无需安装、无需账号、无许可费用。开源运行时，支持 CLI、NPM 包和 Jupyter kernel。 ❓
   * [SoloLearn](https://code.sololearn.com) - 适合运行代码片段的云端编程演练场，支持多种编程语言。运行代码无需注册，但在平台上保存代码则需要注册。还为初中级学习者提供免费课程。 ✅
   * [stackblitz.com](https://stackblitz.com/) - 在线/云端代码 IDE，用于创建、编辑和部署全栈应用。支持各种流行的基于 NodeJs 的前端与后端框架。创建新项目的短链接：[https://node.new](https://node.new)。 ✅

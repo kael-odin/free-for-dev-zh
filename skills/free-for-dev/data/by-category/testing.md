@@ -1,4 +1,4 @@
-# 测试（37 条服务）
+# 测试（39 条服务）
 
 
   * [Appetize](https://appetize.io) - 在浏览器中直接使用这款基于云端的 Android 手机/平板模拟器与 iPhone/iPad 模拟器来测试你的 Android 和 iOS 应用。免费层包含 2 个并发会话，每月 30 分钟使用时长。应用大小无限制。 ✅
@@ -9,6 +9,7 @@
   * [Checkly](https://checklyhq.com) - 面向现代 DevOps 的 code-first 合成监控（synthetic monitoring）服务，以远低于传统厂商的价格监控你的 API 和应用。基于 Monitoring as Code 工作流与 Playwright 构建。为开发者提供慷慨的免费额度。 ✅
   * [CORS-Tester](https://cors-error.dev/cors-tester/) - 一款面向开发者和 API 测试人员的免费工具，可检查某个域名的 API 是否启用了 CORS，并找出缺失之处，提供可操作的洞察。 ✅
   * [cypress.io](https://www.cypress.io/) - 为任何在浏览器中运行的东西提供快速、简单且可靠的测试。Cypress Test Runner 永久免费且开源，无任何限制。Cypress Dashboard 对开源项目免费，最多支持 5 名用户。 ✅
+  * [Emuly](https://emuly.xyz) - Run an Android emulator for free in the cloud. It uses your free GitHub Codespaces allowance. ❓
   * [everystep-automation.com](https://www.everystep-automation.com/) - 录制并回放在网页浏览器中执行的所有步骤并生成脚本，免费版功能选项较少。 ✅
   * [gridlastic.com](https://www.gridlastic.com/) - 提供 Selenium Grid 测试，免费计划包含最多 4 个并行 selenium 节点/10 次 grid 启动/每月 4,000 测试分钟。 ✅
   * [katalon.com](https://katalon.com) - 提供一个可帮助各种规模、处于不同测试成熟度阶段的团队的测试平台，包括 Katalon Studio、TestOps（含免费的 Visual Testing）、TestCloud 和 Katalon Recorder。 ✅
@@ -37,6 +38,7 @@
   * [UseWebhook.com](https://usewebhook.com) - 在浏览器中捕获并检查 webhook。可转发到 localhost，或从历史记录中重放。免费使用。 ✅
   * [Vaadin](https://vaadin.com) - 使用 Java 或 TypeScript 构建可扩展的 UI，借助集成的工具链、组件与设计系统更快迭代、更好地设计并简化开发流程。项目数量不限，并提供五年免费维护。 ✅
   * [VibeView](https://vibeview.io) - 基于浏览器的 iOS、Android、Apple TV 和 Android TV 模拟器，支持通过录制的操作流程或自然语言指令进行 AI 驱动的测试自动化。免费额度包含 2 个并发会话和每月 30 分钟的串流时长。自带 API key 可绕过内置的 AI 用量额度。 🟡
+  * [VisualCI](https://visualci.com) - Visual regression and snapshot testing for PDFs, screenshots, JSON, HTML and text; your coding agent reviews each change over MCP. Free plan: 25,000 credits a month (1 per snapshot checked, 10 per image diff). Public open source projects get 1,000,000 credits a month free. ❓
   * [webhook.site](https://webhook.site) - 通过自定义 URL 验证 webhook、出站 HTTP 请求或电子邮件。临时 URL 和电子邮件地址始终免费。 ✅
   * [websitepulse.com](https://www.websitepulse.com/tools/) - 提供多种免费的网络与服务器工具。 ❓
   * [kogiQA](https://kogiqa.com) - 一款无需选择器即可运行的 Web UI 自动化工具。每位开发者每月可免费获得 500 次 action。 ✅

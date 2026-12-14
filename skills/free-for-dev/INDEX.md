@@ -1,6 +1,6 @@
 # free-for.dev 分类索引
 
-> 数据日期：2026-12-05 · 共 1419 条服务、57 个分类
+> 数据日期：2026-12-14 · 共 1439 条服务、57 个分类
 > 在线版：https://kael-odin.github.io/free-for-dev-zh/
 
 按用户需求定位分类，再读 `data/by-category/<文件>`（每个文件含该分类全部条目）。
@@ -11,48 +11,48 @@
 | [major-cloud-providers.md](major-cloud-providers) | 主要云服务提供商 | 84 | 大厂云的永久免费额度（GCP/AWS/Azure/Oracle/IBM），白嫖云服务器（如 Oracle 免费虚拟机）、对象存储、Serverless 先看这 |
 | [cloud-management-solutions.md](cloud-management-solutions) | 云管理解决方案 | 7 | 多云管理与成本面板 |
 | [source-code-repos.md](source-code-repos) | 源代码仓库 | 13 | 代码托管、私有仓库 |
-| [apis-data-and-ml.md](apis-data-and-ml) | API、数据与机器学习 | 154 | 各类公共 API、数据集、机器学习服务 |
-| [artifact-repos.md](artifact-repos) | 制品仓库 | 6 | 制品库：npm/Docker 镜像/二进制托管 |
-| [tools-for-teams-and-collaboration.md](tools-for-teams-and-collaboration) | 团队与协作工具 | 82 | 团队协作与沟通工具 |
-| [cms.md](cms) | CMS | 12 | 内容管理/无头 CMS，做内容站用 |
+| [apis-data-and-ml.md](apis-data-and-ml) | API、数据与机器学习 | 158 | 各类公共 API、数据集、机器学习服务 |
+| [artifact-repos.md](artifact-repos) | 制品仓库 | 7 | 制品库：npm/Docker 镜像/二进制托管 |
+| [tools-for-teams-and-collaboration.md](tools-for-teams-and-collaboration) | 团队与协作工具 | 83 | 团队协作与沟通工具 |
+| [cms.md](cms) | CMS | 11 | 内容管理/无头 CMS，做内容站用 |
 | [code-generation.md](code-generation) | 代码生成 | 5 | AI 或自动化代码生成 |
 | [code-quality.md](code-quality) | 代码质量 | 28 | 代码质量、静态分析 |
 | [code-search-and-browsing.md](code-search-and-browsing) | 代码搜索与浏览 | 4 | 代码搜索与浏览（多仓库导航） |
 | [ci-and-cd.md](ci-and-cd) | CI 与 CD | 20 | 持续集成/部署流水线 |
-| [testing.md](testing) | 测试 | 37 | 测试：UI/API/负载/爬虫测试 |
-| [security-and-pki.md](security-and-pki) | 安全与 PKI | 43 | 安全扫描、漏洞检测、SSL/证书 |
+| [testing.md](testing) | 测试 | 39 | 测试：UI/API/负载/爬虫测试 |
+| [security-and-pki.md](security-and-pki) | 安全与 PKI | 44 | 安全扫描、漏洞检测、SSL/证书 |
 | [authentication-authorization-and-user-management.md](authentication-authorization-and-user-management) | 身份验证、授权与用户管理 | 29 | 登录鉴权、SSO、MFA、用户管理 |
 | [mobile-app-distribution-and-feedback.md](mobile-app-distribution-and-feedback) | 移动应用分发与反馈 | 8 | App 测试分发与用户反馈 |
 | [management-system.md](management-system) | 管理系统 | 8 | 设备与应用管理：MDM/MAM、应用部署管理 |
-| [messaging-and-streaming.md](messaging-and-streaming) | 消息传递与流处理 | 22 | 消息推送、聊天、实时流 |
+| [messaging-and-streaming.md](messaging-and-streaming) | 消息传递与流处理 | 23 | 消息推送、聊天、实时流 |
 | [log-management.md](log-management) | 日志管理 | 8 | 日志收集与分析 |
 | [translation-management.md](translation-management) | 翻译管理 | 15 | 软件本地化/i18n 翻译管理 |
-| [monitoring.md](monitoring) | 监控 | 74 | 服务监控、uptime、心跳、告警 |
+| [monitoring.md](monitoring) | 监控 | 77 | 服务监控、uptime、心跳、告警 |
 | [crash-and-exception-handling.md](crash-and-exception-handling) | 崩溃与异常处理 | 18 | 崩溃与异常上报 |
 | [search.md](search) | 搜索 | 3 | 站内/应用内搜索引擎 |
 | [education-and-career-development.md](education-and-career-development) | 教育与职业发展 | 24 | 学习资源、简历、职业发展 |
-| [email.md](email) | 邮件 | 87 | 邮件发送 API、企业/自定义域名邮箱 |
+| [email.md](email) | 邮件 | 88 | 邮件发送 API、企业/自定义域名邮箱 |
 | [feature-toggles-management-platforms.md](feature-toggles-management-platforms) | 功能开关管理平台 | 8 | 功能开关/灰度发布 |
 | [font.md](font) | 字体 | 10 | 免费字体 |
-| [forms.md](forms) | 表单 | 42 | 表单创建与数据收集 |
+| [forms.md](forms) | 表单 | 43 | 表单创建与数据收集 |
 | [generative-ai.md](generative-ai) | 生成式 AI | 22 | 生成式 AI/LLM 的免费额度与 API |
 | [cdn-and-protection.md](cdn-and-protection) | CDN 与防护 | 17 | CDN、防攻击、WAF |
 | [paas.md](paas) | PaaS | 27 | 应用托管部署（Vercel/Netlify 类，前端和小服务最常用） |
 | [baas.md](baas) | BaaS | 21 | 后端全家桶：数据库+鉴权+存储+实时（小项目后端零成本） |
 | [low-code-platform.md](low-code-platform) | 低代码平台 | 10 | 低代码开发平台 |
-| [web-hosting.md](web-hosting) | 虚拟主机 | 28 | 静态/传统网站托管 |
+| [web-hosting.md](web-hosting) | 虚拟主机 | 29 | 静态/传统网站托管 |
 | [dns.md](dns) | DNS | 23 | DNS 托管、DDNS |
 | [domain.md](domain) | 域名 | 4 | 免费域名与子域名 |
 | [iaas.md](iaas) | IaaS | 6 | 存储型基础设施：对象存储、IPFS/去中心化存储（要免费云服务器看 major-cloud-providers） |
 | [managed-data-services.md](managed-data-services) | 托管数据服务 | 27 | 托管数据库：Postgres/MySQL/Mongo/Redis |
 | [tunneling-webrtc-web-socket-servers-and-other-routers.md](tunneling-webrtc-web-socket-servers-and-other-routers) | 隧道、WebRTC、Web Socket 服务器及其他路由器 | 17 | 内网穿透、隧道、WebRTC |
 | [issue-tracking-and-project-management.md](issue-tracking-and-project-management) | 问题跟踪与项目管理 | 62 | 项目管理与 issue 跟踪 |
-| [storage-and-media-processing.md](storage-and-media-processing) | 存储与媒体处理 | 53 | 对象存储、图片/视频处理 |
-| [design-and-ui.md](design-and-ui) | 设计与 UI | 34 | 设计工具、UI 素材 |
-| [data-visualization-on-maps.md](data-visualization-on-maps) | 地图数据可视化 | 25 | 地图与地理数据可视化 |
+| [storage-and-media-processing.md](storage-and-media-processing) | 存储与媒体处理 | 54 | 对象存储、图片/视频处理 |
+| [design-and-ui.md](design-and-ui) | 设计与 UI | 35 | 设计工具、UI 素材 |
+| [data-visualization-on-maps.md](data-visualization-on-maps) | 地图数据可视化 | 27 | 地图与地理数据可视化 |
 | [package-build-system.md](package-build-system) | 包构建系统 | 3 | 包构建系统 |
-| [ide-and-code-editing.md](ide-and-code-editing) | IDE 与代码编辑 | 41 | 云 IDE、代码编辑器 |
-| [analytics-events-and-statistics.md](analytics-events-and-statistics) | 分析、事件与统计 | 40 | 网站统计、事件分析（GA 替代品在这） |
+| [ide-and-code-editing.md](ide-and-code-editing) | IDE 与代码编辑 | 40 | 云 IDE、代码编辑器 |
+| [analytics-events-and-statistics.md](analytics-events-and-statistics) | 分析、事件与统计 | 42 | 网站统计、事件分析（GA 替代品在这） |
 | [visitor-session-recording.md](visitor-session-recording) | 访客会话录制 | 10 | 用户会话录制与回放 |
 | [international-mobile-number-verification-api-and-sdk.md](international-mobile-number-verification-api-and-sdk) | 国际手机号码验证 API 与 SDK | 2 | 国际手机号验证 |
 | [payment-and-billing-integration.md](payment-and-billing-integration) | 支付与账单集成 | 19 | 支付与计费集成 |

@@ -1,4 +1,4 @@
-# API、数据与机器学习（154 条服务）
+# API、数据与机器学习（158 条服务）
 
 
   * [Abstract API](https://www.abstractapi.com) - 面向多种用例的 API 套件，包括 IP 地理定位、电话号码验证和邮箱验证等。 ✅
@@ -6,8 +6,9 @@
   * [AnyHook](https://anyhook.net) - 入站 webhook 中继服务：将 Stripe、GitHub 或 LINE bot 的 webhook 指向它，它会先存储每个事件再投递给你的处理端点，当你的端点宕机时自动重试，并保留可回放的日志。可通过 API 创建端点，无需注册账号。免费计划包含每月 3,000 个事件、1 个应用、3 次重试和 3 天保留期，无需信用卡。 ❓
   * [Apify](https://www.apify.com/) - 网页抓取与自动化平台，可为任意网站创建 API 并提取数据。提供现成的爬虫、集成代理和定制方案。免费计划每月赠送 $5 平台额度。 ✅
   * [APITemplate.io](https://apitemplate.io) - 通过简单的 API 或 Zapier、Airtable 等自动化工具自动生成图片和 PDF 文档，无需 CSS/HTML。免费计划包含每月 50 张图片和 3 个模板。 ✅
-  * [APIVerve](https://apiverve.com) - 可免费即时使用 120+ 个 API，注重质量、一致性与可靠性。免费套餐每月最多 50 个 API Token。（2025-06-25 时可能已下线） ❓
+  * [APIVerve](https://apiverve.com) - Get instant access to over 430+ APIs, built with quality, consistency, and reliability in mind. The free plan includes 200 credits per month, no credit card required. ❓
   * [App AI Gateway](https://appaigateway.com/) - Gateway/proxy for calling AI providers from iOS applications without shipping provider keys or building your own backend. Only allows requests from your real app via App Attest, with rate limits and budgets per user and per app. The free plan includes 1,000 requests per month, no card required. ❓
+  * [AssetFeed](https://assetfeed.com/models) - AI text detection, OCR, text embeddings, reranking and finance news classification models. Our free plan includes 100 credits and our AI models in the browser are free for some requests. ❓
   * [Beeceptor](https://beeceptor.com) - 无代码的云端平台，用于 Mock 和调试多协议 API（REST、SOAP、gRPC 与 GraphQL），提供即时可用的服务器，支持基于规则的逻辑、CRUD 与有状态 Mock、代理转发以及 CORS 管理，加快集成与测试。免费计划每天包含 50 次请求，并提供公开的 dashboard/endpoint，任何拿到 dashboard URL 的人都可以查看提交的请求和响应。 ✅
   * [Beliq](https://beliq.eu) - European REST API platform for e-invoicing, including generating, validating and delivering e-invoices. The free plan includes 20 live documents/month, plus 400 sandbox documents/month (no card required). ❓
   * [BigDataCloud](https://www.bigdatacloud.com/) - 为现代 Web 提供快速、准确且免费的 API（不限量或每月最多 10K-50K 次），涵盖 IP 地理定位、逆地理编码、网络洞察、邮箱与手机号验证、客户端信息等。 ✅
@@ -27,6 +28,7 @@
   * [Country-State-City Microservice API](https://country-state-city.rebuscando.info/) - 以 API 与微服务形式提供国家、地区、省份、城市、邮政编码等各类信息。免费层级每天最多 100 次请求。 ✅
   * [Coupler](https://www.coupler.io/) - 在应用之间同步数据的集成工具，可创建实时仪表盘与报告、转换和处理数值，并收集与备份洞察。免费计划限 1 个用户、1 个数据连接、1 个数据源与 1 个数据目标，且需手动刷新数据。 ✅
   * [CraftMyPDF](https://craftmypdf.com) - 通过可复用模板自动生成 PDF 文档，提供拖拽式编辑器和简单的 API。免费计划每月可生成 100 个 PDF，并包含三个模板。 ✅
+  * [Crystal Ball Markets rates API](https://crystalballmarkets.com/markets/rates-api) - Exchange rates, live market quotes and gold prices by country, as JSON. Free, no sign-up, up to 60 requests a minute. Requires only a visible link back credit. ❓
   * [Cube](https://cube.dev/) - Cube 帮助数据工程师和应用开发者从现代数据存储中访问数据，将其组织为一致的定义，并交付给每一个应用。使用 Cube 最快的方式是 Cube Cloud，其免费额度为每天 1,000 次查询。 ❓
   * [CurlHub](https://curlhub.io) - 用于检查和调试 API 调用的代理服务。免费计划包含每月 10,000 次请求。 ✅
   * [CurrencyBeacon](https://currencybeacon.com/) - 面向金融科技应用的实时汇率数据 API。免费套餐每月包含 5,000 次调用。 ✅
@@ -66,7 +68,7 @@
   * [Invantive Cloud](https://cloud.invantive.com/) - 通过 Invantive SQL 或 OData4（通常配合 Power BI 或 Power Query）访问 Exact Online、Twinfield、ActiveCampaign、Visma 等 70 多个（云）平台。包含数据复制与交换。面向开发者和实施顾问提供免费计划；部分平台免费，但有数据量限制。 ✅
   * [IP Geolocation API by ipwho.org](https://ipwho.org/) - 每天 2,000 次免费请求。以非企业级的价格提供企业级的快速 API。深受开发者、企业、政府和教育客户信赖。服务器分布在 12+ 个地区。 ✅
   * [IP Geolocation API](https://www.abstractapi.com/ip-geolocation-api) - 来自 Abstract 的 IP Geolocation API — 提供 1,000 次免费请求。 ✅
-  * [IP Geolocation](https://ipgeolocation.io/) - IP Geolocation API — 面向开发者的永久免费计划，每日限 1,000 次请求。 ✅
+  * [IPGeolocation.io](https://ipgeolocation.io/) - IP Geolocation API - The free Developer plan includes 1,000 API credits per day and allows production and commercial use. ❓
   * [ip-api](https://ip-api.com) - IP Geolocation API，非商业用途免费，无需 API key，免费计划限同一 IP 地址每分钟 45 次请求。 ✅
   * [IP.City](https://ip.city) - 每天免费提供 100 次 IP 地理位置查询。 ✅
   * [IP2Location.io](https://www.ip2location.io/) - 免费增值（freemium）模式、快速可靠的 IP 地理位置定位 API。可获取城市、坐标、ISP、ASN、AS 数据等信息。免费套餐每月含 50k credits。IP2Location.io 还提供每月 500 次 WHOIS 和托管域名查询，可查看域名注册详情并找出托管在特定 IP 上的域名。升级到付费套餐可获得更多功能。 ✅
@@ -104,6 +106,7 @@
   * [News API](https://newsapi.org) - 用代码搜索网络新闻并获取 JSON 结果。开发者每天有 100 次免费查询。文章有 24 小时延迟。 ✅
   * [nosocial Embed API](https://nosocial.eu/api-docs) - A free API for developers to embed public posts from X, Instagram, TikTok, YouTube, Bluesky, Threads, Facebook, Telegram, Reddit, and LinkedIn on their websites. It returns the embed HTML and any required scripts as JSON. No API key and no request limits. ❓
   * [OCR.Space](https://ocr.space/) - OCR API，可解析图片和 PDF 文件并以 JSON 格式返回文本结果。每月 25,000 次请求免费，文件大小上限 1MB。 ✅
+  * [Onyxcine PDF API](https://onyxcine.com/pdf) - Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/month with 2x rollover, no credit card required. ❓
   * [OpenAPI3 Designer](https://openapidesigner.com/) - 免费以可视化方式创建 Open API 3 定义。 ✅
   * [Orshot](https://orshot.com) - Automate Videos, PDFs and Images from templates via API, n8n, Zapier and AI Agents. Design templates in a visual editor (or import from Canva or Figma), then automate bulk generation from your data source. The free plan includes 100 render credits every month. ❓
   * [Parseur](https://parseur.com) - 每月 20 页免费：从 PDF、电子邮件中提取数据。AI 驱动，提供完整 API 访问。 ✅
@@ -120,6 +123,7 @@
   * [Publora](https://publora.com) - 发布 API：通过一次 HTTPS 调用即可发布或定时发布到 10 个社交网络，也可由 AI agent 通过 MCP 调用。永久免费：每月 15 条帖子、3 个关联账号，支持除 X 外的所有网络。 🟡
   * [Reducto](https://reducto.ai) - 把任意非结构化文档（PDF、XLSX、JPG、PPTX 等）转换为结构化 JSON 数据。可解析、提取数据并编辑 PDF 表单。提供免费层，含 15k 免费 credits，并支持按量付费。 ✅
   * [Rendi](https://rendi.dev) - FFmpeg API——面向 FFmpeg 的 REST API，可在线运行 FFmpeg 而无需自建基础设施。免费层提供每月处理配额和 4 个 vCPU。 ❓
+  * [Revecto](https://revecto.dev) - HTML to PDF API. Includes 500 PDFs/month, 2 templates. ❓
   * [Rizamo](https://rizamo.com) - Social media publishing API: schedule and publish to Instagram, Facebook, TikTok, Threads, YouTube and more over REST, webhooks or an MCP server for AI agents, with comment inbox and analytics. Free forever for 2 connected accounts, unlimited posts, every feature included, no credit card. ❓
   * [ROIC.ai](https://www.roic.ai/) - Financial Data API: income statements, balance sheets and cash flows, and earnings call transcripts (with audio and slides) for 68k+ companies. Free tier: 5 requests/minute, 2 years of history, no credit card. ❓
   * [Simplescraper](https://simplescraper.io) - 每次操作完成后触发你的 webhook。免费计划包含 100 个云端抓取 credits。 ❓

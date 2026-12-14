@@ -1,4 +1,4 @@
-# 表单（42 条服务）
+# 表单（43 条服务）
 
 
   * [Backforms](https://backforms.com) - Multi-channel headless form backend offering 300 submissions per month, spam protection, and instant alerts via WhatsApp (BYOK), Telegram, Discord, and email on the free plan. ❓
@@ -12,8 +12,9 @@
   * [Formcarry.com](https://formcarry.com) - HTTP POST 表单端点，免费套餐每月允许 100 次提交。 ❓
   * [Formester.com](https://formester.com) - 在你的网站上分享并嵌入外观独特的表单——创建表单的数量不限，也没有按套餐限制功能。免费额度为每月最多 100 次提交。 ✅
   * [Formgong](https://formgong.com/) - Multilingual form backend for generated websites that need contact or other forms. Free tier: 250 submissions/month, email and Telegram notifications. ❓
-  * [Forminit](https://forminit.com/) - 面向开发者的 Headless 表单后端服务。免费套餐每月允许 100 次表单提交，包含文件上传、服务端字段校验、邮件通知、垃圾信息防护以及 Zapier 集成。 🟡
+  * [Forminit](https://forminit.com/) - Headless form backend for websites and apps. The free plan includes 250 submissions per month, file uploads with 100 MB of storage, server-side validation, and spam protection. Classify submissions with AI, track trends with form analytics, and automate notifications through email, Slack, Discord, or webhooks. Conditional workflows, Zapier integration, and CSV export are also included. ❓
   * [FormKeep.com](https://www.formkeep.com/) - 提供不限数量的表单，每月 50 次提交额度，包含垃圾信息防护、邮件通知，以及可导出 HTML 的拖拽式设计器。其他功能包括自定义字段规则、团队协作，以及与 Google Sheets、Slack、ActiveCampaign 和 Zapier 的集成。 ✅
+  * [Formkove](https://formkove.com/) - Form backend for HTML and JS forms with AI spam filtering, honeypot and Turnstile support, email notifications, CSV exports, and a hosted MCP server. Free tier includes 300 submissions/month plus a 50-submission trial of AI tags, routing, and integrations (Slack, Teams, Discord, Sheets, webhooks, and more). ❓
   * [Form Plume](https://formplume.com) - Form Plume 是一个面向 HTML 和 JavaScript 表单的表单后端服务。只需一个 endpoint，即可获得垃圾信息过滤、邮件通知、文件上传、webhook 以及一个整洁的收件箱。免费额度为每月 500 次提交。 ❓
   * [Formlane](https://smallwerk.com/formlane) - Formlane is a form backend for static websites, site builders or AI-built apps. One endpoint gets email notifications with reply-to, spam-filtering without captcha and a CSV export. All submissions are stored in Frankfurt. Free Plan: 250 submissions/mo, no trial. ❓
   * [formlets.com](https://formlets.com/) - 在线表单，每月不限单页表单数量，每月 100 次提交，支持邮件通知。 ❓

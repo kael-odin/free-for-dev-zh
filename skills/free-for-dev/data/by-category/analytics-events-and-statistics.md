@@ -1,6 +1,6 @@
-# 分析、事件与统计（40 条服务）
+# 分析、事件与统计（42 条服务）
 
-
+  * [A7s](https://a7s.ai/) - Web analytics for the AI agent era with separate human and AI traffic tracking, revenue attribution, GSC SEO radars, and a remote MCP server. Free tier includes 5 sites, 100k monthly human pageviews, unbilled AI traffic and custom events, and forever daily totals. ❓
   * [amplitude.com](https://amplitude.com/) - 每月 100 万事件，最多 2 个应用 ❓
   * [AppFit](https://appfit.io) - AppFit 是一款综合性的分析与产品管理工具，旨在实现跨平台的分析数据与产品更新的无缝管理。免费计划包含每月 10,000 个事件、产品日志与每周洞察。 ❓
   * [Aptabase](https://aptabase.com) - 开源、注重隐私且简洁的移动与桌面应用分析工具。提供 Swift、Kotlin、React Native、Flutter、Electron 等多种 SDK。每月最多 20,000 个事件免费。 ❓
@@ -40,6 +40,7 @@
   * [TraceLog](https://tracelog.io/) - 面向电商的 AI 分析服务。用自然语言就你的分析数据提问，获取可执行的建议，并借助 AI 驱动的洞察提升收入。每月最多 10k 事件免费。 ❓
   * [Trackingplan](https://www.trackingplan.com/) - 自动检测数字分析、营销数据与像素（pixel）方面的问题，维护始终最新的 tracking plan，并促进无缝协作。可将其部署到有真实流量的生产环境，或无需编写代码即可为回归测试添加分析覆盖。 ❓
   * [TrackWith Dicloud](https://dicloud.net/trackwith-privacy-focused-analytics/) - 免费的轻量级隐私优先 Google Analytics 替代品。页面浏览量、访客数不限量，页面热力图与目标追踪也不限量。免费版支持最多 3 个域名，每个域名 600 次会话回放。 ❓
+  * [TruVisits](https://truvisits.app) - Privacy-first Web and Product analytics platform, that counts only human visits with bots sorted out, with goals, funnels, journey, errors, and an MCP for AI assistants. Free Plan :Unlimited Sites, 25,000 human pageviews per month, 50,000 for the first 30 days with 6 months of data retention. ❓
   * [Umami](https://umami.is/) - 简单、快速、注重隐私的开源 Google Analytics 替代品。 ✅
 
 **[⬆️ 返回顶部](#table-of-contents)**

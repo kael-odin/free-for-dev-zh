@@ -1,4 +1,4 @@
-# 虚拟主机（28 条服务）
+# 虚拟主机（29 条服务）
 
 
   * [Alwaysdata](https://www.alwaysdata.com/) - 1 GB 免费网页托管，支持 MySQL、PostgreSQL、RabbitMQ、.NET、Deno、Elixir、Go、Java、Lua、Node.js、PHP、Python、Ruby、Rust。可自定义 Web 服务器，支持通过 FTP、WebDAV 和 SSH 访问。包含邮箱、邮件列表和应用安装器。免费套餐不支持自定义域名。 ✅
@@ -23,6 +23,7 @@
   * [render.com](https://render.com) - 统一云平台，可用于构建和运行应用与网站，提供免费 SSL、全球 CDN、私有网络以及从 Git 自动部署，web 服务、数据库和静态网页均有完全免费的套餐。 ✅
   * [Revdoku](https://revdoku.com/) - 直接从 ChatGPT、Claude、Codex 等 AI agent 发布文件、报告和自定义微型站点，可设为公开或密码保护网站。免费额度：2GB 存储、2 个在线站点/应用、1 个数据库（25 MB）、3 个 AI 连接、每个 bucket 1k 个文件（单文件 100 MB）、基础分析。 ❓
   * [ShipStatic](https://shipstatic.com) - AI agent 可自主驱动的静态托管服务：运行 `npx @shipstatic/ship ./dist` 即可上线网站，无需安装、无需注册、无需代码仓库、无需构建。同时提供 MCP、SDK 和 API。免费账户的网站可永久保留，附带自动 HTTPS、全球边缘分发和不限流量带宽；自定义域名为付费功能。 ❓
+  * [Solta](https://solta.now) - Solta turns a file into a site with its own link. Paste HTML, drop a folder or a PDF, and share it. The MCP connector lets Claude, ChatGPT and any other AI app that supports MCP publish and update sites for you. The free plan includes 2 live sites, 100 MB of storage and uploads up to 10 MB. Publishing works without an account. ❓
   * [SourceForge](https://sourceforge.net/) - 免费查找、创建和发布开源软件 ✅
   * [surge.sh](https://surge.sh/) - 面向前端开发者的静态网站发布服务。支持不限数量的站点，可绑定自定义域名 🟡
   * [tilda.cc](https://tilda.cc/) - 一个站点、50 个页面、50 MB 存储空间，170+ 个区块中仅开放主要的预定义区块，不支持自定义字体、favicon 和自定义域名。 ✅

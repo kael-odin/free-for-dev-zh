@@ -5,7 +5,7 @@
   * [Braintrust](https://www.braintrustdata.com/) - 面向 Gen AI 的 Evals、prompt playground 与数据管理。免费计划每周提供最多 1,000 条私有 eval 数据行。 🟡
   * [Clair](https://askclair.ai/) - Clinical AI Reference。学生可免费使用其专业工具套件，包含 Open Search、Clinical Summary、Med Review、Drug Interactions、ICD-10 Codes 和 Stewardship。另提供专业套件的免费试用。 ✅
   * [Comet Opik](https://www.comet.com/site/products/opik/) - 在开发与生产全生命周期中评估、测试并上线 LLM 应用。[#开源](https://github.com/comet-ml/opik/) ✅
-  * [evalship](https://evalship.com) - Tests, monitors and optimizes every AI call your product makes, and notifies you when one fails. Free for 1 private repo for 2 users, 5,000 events a month, 30 days of history. Free for public repos. ❓
+  * [evalship](https://evalship.com) - Catches issues in your AI prompts and responses: simple monitoring and evals for shipping AI-powered features daily. Free for 1 private repo for 2 users, 250,000 events a month, 30 days of history. Free for public repos. ❓
   * [Future AGI](https://futureagi.com) - 开源平台，用于评估、观测和改进 LLM 与 AI agent 应用，提供 tracing、evals、模拟和 guardrails。免费层包含 50GB 存储、2K eval credits、每月 100K 次 AI 网关请求、1M token 的文本 agent 模拟和 60 分钟语音模拟，另有不限量的项目/席位，以及平台成本为 $0 的 BYOK LLM-as-judge。[#开源](https://github.com/future-agi/future-agi) ✅
   * [Gonka Broker](https://gonkabroker.com/) - 由去中心化 Gonka.ai GPU 网络提供的 OpenAI 兼容 API，服务开源模型。每月 1M+ 免费 token。可与众多 AI 工具轻松集成。 ✅
   * [Langfuse](https://langfuse.com/) - 开源 LLM 工程平台，帮助团队协作调试、分析和迭代 LLM 应用。永久免费计划包含每月 50k 条 observations 和全部平台功能。[#开源](https://github.com/langfuse/langfuse) ✅

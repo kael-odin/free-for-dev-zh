@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **署名与免责声明**：本清单翻译自 [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)（[free-for.dev](https://free-for.dev/)）。原始清单由原作者与 1600+ 贡献者编纂维护，版权归原作者所有；原仓库未声明开源许可证，本项目仅为便于中文读者查阅的非商业翻译镜像，如版权方有异议将按要求处理。本站与所列服务无任何关联，免费档信息以各官方页面为准，随时可能变动。
 
-**上游同步**：2026-12-05T01:24:03.992Z · 上游版本 `3f5068305d51` · 每日自动同步
+**上游同步**：2026-12-14T01:24:04.668Z · 上游版本 `c2c523354559` · 每日自动同步
 
 **「大陆可用性」标注**由 AI 辅助生成，仅供参考，欢迎提 PR 修正（编辑 `data/overrides.json`）：
 
@@ -245,8 +245,9 @@
   * [AnyHook](https://anyhook.net) - 入站 webhook 中继服务：将 Stripe、GitHub 或 LINE bot 的 webhook 指向它，它会先存储每个事件再投递给你的处理端点，当你的端点宕机时自动重试，并保留可回放的日志。可通过 API 创建端点，无需注册账号。免费计划包含每月 3,000 个事件、1 个应用、3 次重试和 3 天保留期，无需信用卡。 ❓
   * [Apify](https://www.apify.com/) - 网页抓取与自动化平台，可为任意网站创建 API 并提取数据。提供现成的爬虫、集成代理和定制方案。免费计划每月赠送 $5 平台额度。 ✅
   * [APITemplate.io](https://apitemplate.io) - 通过简单的 API 或 Zapier、Airtable 等自动化工具自动生成图片和 PDF 文档，无需 CSS/HTML。免费计划包含每月 50 张图片和 3 个模板。 ✅
-  * [APIVerve](https://apiverve.com) - 可免费即时使用 120+ 个 API，注重质量、一致性与可靠性。免费套餐每月最多 50 个 API Token。（2025-06-25 时可能已下线） ❓
+  * [APIVerve](https://apiverve.com) - Get instant access to over 430+ APIs, built with quality, consistency, and reliability in mind. The free plan includes 200 credits per month, no credit card required. ❓
   * [App AI Gateway](https://appaigateway.com/) - Gateway/proxy for calling AI providers from iOS applications without shipping provider keys or building your own backend. Only allows requests from your real app via App Attest, with rate limits and budgets per user and per app. The free plan includes 1,000 requests per month, no card required. ❓
+  * [AssetFeed](https://assetfeed.com/models) - AI text detection, OCR, text embeddings, reranking and finance news classification models. Our free plan includes 100 credits and our AI models in the browser are free for some requests. ❓
   * [Beeceptor](https://beeceptor.com) - 无代码的云端平台，用于 Mock 和调试多协议 API（REST、SOAP、gRPC 与 GraphQL），提供即时可用的服务器，支持基于规则的逻辑、CRUD 与有状态 Mock、代理转发以及 CORS 管理，加快集成与测试。免费计划每天包含 50 次请求，并提供公开的 dashboard/endpoint，任何拿到 dashboard URL 的人都可以查看提交的请求和响应。 ✅
   * [Beliq](https://beliq.eu) - European REST API platform for e-invoicing, including generating, validating and delivering e-invoices. The free plan includes 20 live documents/month, plus 400 sandbox documents/month (no card required). ❓
   * [BigDataCloud](https://www.bigdatacloud.com/) - 为现代 Web 提供快速、准确且免费的 API（不限量或每月最多 10K-50K 次），涵盖 IP 地理定位、逆地理编码、网络洞察、邮箱与手机号验证、客户端信息等。 ✅
@@ -266,6 +267,7 @@
   * [Country-State-City Microservice API](https://country-state-city.rebuscando.info/) - 以 API 与微服务形式提供国家、地区、省份、城市、邮政编码等各类信息。免费层级每天最多 100 次请求。 ✅
   * [Coupler](https://www.coupler.io/) - 在应用之间同步数据的集成工具，可创建实时仪表盘与报告、转换和处理数值，并收集与备份洞察。免费计划限 1 个用户、1 个数据连接、1 个数据源与 1 个数据目标，且需手动刷新数据。 ✅
   * [CraftMyPDF](https://craftmypdf.com) - 通过可复用模板自动生成 PDF 文档，提供拖拽式编辑器和简单的 API。免费计划每月可生成 100 个 PDF，并包含三个模板。 ✅
+  * [Crystal Ball Markets rates API](https://crystalballmarkets.com/markets/rates-api) - Exchange rates, live market quotes and gold prices by country, as JSON. Free, no sign-up, up to 60 requests a minute. Requires only a visible link back credit. ❓
   * [Cube](https://cube.dev/) - Cube 帮助数据工程师和应用开发者从现代数据存储中访问数据，将其组织为一致的定义，并交付给每一个应用。使用 Cube 最快的方式是 Cube Cloud，其免费额度为每天 1,000 次查询。 ❓
   * [CurlHub](https://curlhub.io) - 用于检查和调试 API 调用的代理服务。免费计划包含每月 10,000 次请求。 ✅
   * [CurrencyBeacon](https://currencybeacon.com/) - 面向金融科技应用的实时汇率数据 API。免费套餐每月包含 5,000 次调用。 ✅
@@ -305,7 +307,7 @@
   * [Invantive Cloud](https://cloud.invantive.com/) - 通过 Invantive SQL 或 OData4（通常配合 Power BI 或 Power Query）访问 Exact Online、Twinfield、ActiveCampaign、Visma 等 70 多个（云）平台。包含数据复制与交换。面向开发者和实施顾问提供免费计划；部分平台免费，但有数据量限制。 ✅
   * [IP Geolocation API by ipwho.org](https://ipwho.org/) - 每天 2,000 次免费请求。以非企业级的价格提供企业级的快速 API。深受开发者、企业、政府和教育客户信赖。服务器分布在 12+ 个地区。 ✅
   * [IP Geolocation API](https://www.abstractapi.com/ip-geolocation-api) - 来自 Abstract 的 IP Geolocation API — 提供 1,000 次免费请求。 ✅
-  * [IP Geolocation](https://ipgeolocation.io/) - IP Geolocation API — 面向开发者的永久免费计划，每日限 1,000 次请求。 ✅
+  * [IPGeolocation.io](https://ipgeolocation.io/) - IP Geolocation API - The free Developer plan includes 1,000 API credits per day and allows production and commercial use. ❓
   * [ip-api](https://ip-api.com) - IP Geolocation API，非商业用途免费，无需 API key，免费计划限同一 IP 地址每分钟 45 次请求。 ✅
   * [IP.City](https://ip.city) - 每天免费提供 100 次 IP 地理位置查询。 ✅
   * [IP2Location.io](https://www.ip2location.io/) - 免费增值（freemium）模式、快速可靠的 IP 地理位置定位 API。可获取城市、坐标、ISP、ASN、AS 数据等信息。免费套餐每月含 50k credits。IP2Location.io 还提供每月 500 次 WHOIS 和托管域名查询，可查看域名注册详情并找出托管在特定 IP 上的域名。升级到付费套餐可获得更多功能。 ✅
@@ -343,6 +345,7 @@
   * [News API](https://newsapi.org) - 用代码搜索网络新闻并获取 JSON 结果。开发者每天有 100 次免费查询。文章有 24 小时延迟。 ✅
   * [nosocial Embed API](https://nosocial.eu/api-docs) - A free API for developers to embed public posts from X, Instagram, TikTok, YouTube, Bluesky, Threads, Facebook, Telegram, Reddit, and LinkedIn on their websites. It returns the embed HTML and any required scripts as JSON. No API key and no request limits. ❓
   * [OCR.Space](https://ocr.space/) - OCR API，可解析图片和 PDF 文件并以 JSON 格式返回文本结果。每月 25,000 次请求免费，文件大小上限 1MB。 ✅
+  * [Onyxcine PDF API](https://onyxcine.com/pdf) - Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/month with 2x rollover, no credit card required. ❓
   * [OpenAPI3 Designer](https://openapidesigner.com/) - 免费以可视化方式创建 Open API 3 定义。 ✅
   * [Orshot](https://orshot.com) - Automate Videos, PDFs and Images from templates via API, n8n, Zapier and AI Agents. Design templates in a visual editor (or import from Canva or Figma), then automate bulk generation from your data source. The free plan includes 100 render credits every month. ❓
   * [Parseur](https://parseur.com) - 每月 20 页免费：从 PDF、电子邮件中提取数据。AI 驱动，提供完整 API 访问。 ✅
@@ -359,6 +362,7 @@
   * [Publora](https://publora.com) - 发布 API：通过一次 HTTPS 调用即可发布或定时发布到 10 个社交网络，也可由 AI agent 通过 MCP 调用。永久免费：每月 15 条帖子、3 个关联账号，支持除 X 外的所有网络。 🟡
   * [Reducto](https://reducto.ai) - 把任意非结构化文档（PDF、XLSX、JPG、PPTX 等）转换为结构化 JSON 数据。可解析、提取数据并编辑 PDF 表单。提供免费层，含 15k 免费 credits，并支持按量付费。 ✅
   * [Rendi](https://rendi.dev) - FFmpeg API——面向 FFmpeg 的 REST API，可在线运行 FFmpeg 而无需自建基础设施。免费层提供每月处理配额和 4 个 vCPU。 ❓
+  * [Revecto](https://revecto.dev) - HTML to PDF API. Includes 500 PDFs/month, 2 templates. ❓
   * [Rizamo](https://rizamo.com) - Social media publishing API: schedule and publish to Instagram, Facebook, TikTok, Threads, YouTube and more over REST, webhooks or an MCP server for AI agents, with comment inbox and analytics. Free forever for 2 connected accounts, unlimited posts, every feature included, no credit card. ❓
   * [ROIC.ai](https://www.roic.ai/) - Financial Data API: income statements, balance sheets and cash flows, and earnings call transcripts (with audio and slides) for 68k+ companies. Free tier: 5 requests/minute, 2 years of history, no credit card. ❓
   * [Simplescraper](https://simplescraper.io) - 每次操作完成后触发你的 webhook。免费计划包含 100 个云端抓取 credits。 ❓
@@ -403,6 +407,7 @@
   * [Gemfury](https://gemfury.com) - 面向 Maven、PyPi、NPM、Go Module、Nuget、APT 和 RPM 仓库的私有与公共制品仓库，公共项目免费。 ✅
   * [jitpack.io](https://jitpack.io/) - GitHub 上面向 JVM 和 Android 项目的 Maven 仓库，公共项目免费。 🟡
   * [paperspace](https://www.paperspace.com/) - 构建与扩展 AI 模型，开发、训练和部署 AI 应用。免费方案：公共项目、5Gb 存储、基础实例。 🔴
+  * [Ravenstash](https://ravenstash.com) - Private registry for PyPI, npm, Maven, Docker images, and Helm charts, with a protected mirror that blocks known malware and holds back brand-new public releases. Free plan: 1 repository, 1 GB storage, 5,000 artifact reads/month, and unlimited bandwidth for individual developers. ❓
   * [RepoFlow](https://repoflow.io) - RepoFlow 简化包管理，支持 npm、PyPI、Docker、Go、Helm 等。云端版可免费试用：10GB 存储、10GB 带宽、100 个包、不限用户数；也提供仅限个人使用的自托管。 ✅
   * [RepoForge](https://repoforge.io) - 面向 Python、Debian、NPM 包和 Docker registry 的私有云托管仓库，开源/公共项目有免费方案。 ✅
   * [repsy.io](https://repsy.io) - 1 GB 免费私有/公共 Maven 仓库。 ✅
@@ -467,6 +472,7 @@
   * [SiteDots](https://sitedots.com/) - 直接在你的网站上共享网站项目的反馈，无需模拟、canvas 或其他变通手段。免费层功能完整可用。 ✅
   * [Slab](https://slab.com/) - 面向团队的现代知识管理服务。最多 10 名用户免费。 ✅
   * [slack.com](https://slack.com/) - 不限用户数免费使用，部分功能有所限制。 ✅
+  * [specgit](https://specgit.com/) - Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and boards right beside the code in GitHub, across browser, Obsidian, and MCP. Connects editing, inline comments, approvals, and publishing to how GitHub works natively, via commits, review threads, and merges, saving only what you changed. Free for 1 repository with unlimited collaborators, live editing, and draft commits, plus 5 publishes to main/week. ❓
   * [StatusPile](https://www.statuspile.com/) - 一个“状态页的状态页”。可以用它来追踪你的上游服务商的状态页。 ✅
   * [Stickies](https://stickies.app/) - 用于头脑风暴、内容整理和笔记的可视化协作应用。免费版最多 3 个 Walls、不限用户数、1 GB 存储。 ✅
   * [MeetBackdrops](https://meetbackdrops.com) - 为 Zoom、Microsoft Teams 和 Google Meet 视频通话提供免费高清虚拟背景。1,000+ 个工作室设计的环境，无需注册。 ✅
@@ -507,7 +513,6 @@
   * [Hygraph](https://hygraph.com/) - 为小型项目提供免费层。GraphQL 优先的 API。从旧式方案迁移到 GraphQL 原生的 Headless CMS，以 API 优先的方式交付全渠道内容。 ✅
   * [Prismic](https://www.prismic.io/) - Headless CMS。提供内容管理界面与完全托管、可扩展的 API。Community 计划面向单个用户提供不限量的 API 调用、文档、自定义类型、资产和语言区域，满足下一个项目所需的一切。Open Content/开源项目可申请更大的免费计划。 ✅
   * [Sanity.io](https://www.sanity.io/) - 结构化内容平台，提供开源编辑环境和实时托管数据存储。不限项目数，每个项目免费包含不限管理员用户、3 个非管理员用户、2 个数据集、500K 次 API CDN 请求、10 GB 带宽和 5 GB 资产。 ✅
-  * [Solo](https://soloist.ai) - Mozilla 出品的免费 AI 建站工具，只需几个简单输入即可为你的业务生成漂亮网站。免费自定义域名，无需信用卡。 ❓
   * [Squidex](https://squidex.io/) - 为小型项目提供免费层。API / GraphQL 优先。开源并基于事件溯源（event sourcing），自动为每次变更保存版本。 ✅
   * [Storyblok](https://www.storyblok.com) - 面向开发者和营销人员的 Headless CMS，兼容所有现代框架。Community（免费）版提供 Management API、Visual Editor、十个数据源、自定义字段类型、国际化（不限语言/区域设置）、Asset Manager（最多 2500 个资产）、图片优化服务、Search Query、Webhook，并包含每月 250GB 流量。 ✅
   * [TinaCMS](https://tina.io/) - Forestry.io 的替代品。开源的基于 Git 的 headless CMS，支持 Markdown、MDX 和 JSON。基础版免费，可供两名用户使用。 ✅
@@ -608,6 +613,7 @@
   * [Checkly](https://checklyhq.com) - 面向现代 DevOps 的 code-first 合成监控（synthetic monitoring）服务，以远低于传统厂商的价格监控你的 API 和应用。基于 Monitoring as Code 工作流与 Playwright 构建。为开发者提供慷慨的免费额度。 ✅
   * [CORS-Tester](https://cors-error.dev/cors-tester/) - 一款面向开发者和 API 测试人员的免费工具，可检查某个域名的 API 是否启用了 CORS，并找出缺失之处，提供可操作的洞察。 ✅
   * [cypress.io](https://www.cypress.io/) - 为任何在浏览器中运行的东西提供快速、简单且可靠的测试。Cypress Test Runner 永久免费且开源，无任何限制。Cypress Dashboard 对开源项目免费，最多支持 5 名用户。 ✅
+  * [Emuly](https://emuly.xyz) - Run an Android emulator for free in the cloud. It uses your free GitHub Codespaces allowance. ❓
   * [everystep-automation.com](https://www.everystep-automation.com/) - 录制并回放在网页浏览器中执行的所有步骤并生成脚本，免费版功能选项较少。 ✅
   * [gridlastic.com](https://www.gridlastic.com/) - 提供 Selenium Grid 测试，免费计划包含最多 4 个并行 selenium 节点/10 次 grid 启动/每月 4,000 测试分钟。 ✅
   * [katalon.com](https://katalon.com) - 提供一个可帮助各种规模、处于不同测试成熟度阶段的团队的测试平台，包括 Katalon Studio、TestOps（含免费的 Visual Testing）、TestCloud 和 Katalon Recorder。 ✅
@@ -636,6 +642,7 @@
   * [UseWebhook.com](https://usewebhook.com) - 在浏览器中捕获并检查 webhook。可转发到 localhost，或从历史记录中重放。免费使用。 ✅
   * [Vaadin](https://vaadin.com) - 使用 Java 或 TypeScript 构建可扩展的 UI，借助集成的工具链、组件与设计系统更快迭代、更好地设计并简化开发流程。项目数量不限，并提供五年免费维护。 ✅
   * [VibeView](https://vibeview.io) - 基于浏览器的 iOS、Android、Apple TV 和 Android TV 模拟器，支持通过录制的操作流程或自然语言指令进行 AI 驱动的测试自动化。免费额度包含 2 个并发会话和每月 30 分钟的串流时长。自带 API key 可绕过内置的 AI 用量额度。 🟡
+  * [VisualCI](https://visualci.com) - Visual regression and snapshot testing for PDFs, screenshots, JSON, HTML and text; your coding agent reviews each change over MCP. Free plan: 25,000 credits a month (1 per snapshot checked, 10 per image diff). Public open source projects get 1,000,000 credits a month free. ❓
   * [webhook.site](https://webhook.site) - 通过自定义 URL 验证 webhook、出站 HTTP 请求或电子邮件。临时 URL 和电子邮件地址始终免费。 ✅
   * [websitepulse.com](https://www.websitepulse.com/tools/) - 提供多种免费的网络与服务器工具。 ❓
   * [kogiQA](https://kogiqa.com) - 一款无需选择器即可运行的 Web UI 自动化工具。每位开发者每月可免费获得 500 次 action。 ✅
@@ -646,13 +653,14 @@
 ## 安全与 PKI
 
   * [aikido.dev](https://www.aikido.dev) - 一体化应用安全（AppSec）平台，涵盖 SCA、SAST、CSPM、DAST、Secrets、IaC、恶意软件检测、容器扫描、EOL 等。免费计划包含 2 个用户、10 个仓库、1 个云、2 个容器与 1 个域名的扫描。 ❓
-  * [CertAvert](https://certavert.com/monitoring) - Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 15 domains free, get expiry notifications, email, Slack or Discord. No credit card required for signup. ❓
+  * [CertAvert](https://certavert.com/monitoring) - Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 25 domains with all features free, get expiry notifications, email, Slack, Teams or Discord. No credit card required for signup. ❓
   * [CertKit](https://www.certkit.io/certificate-management) - 管理 SSL 证书的签发、续期与监控。可搜索 Certificate Transparency（证书透明度）日志。Beta 结束后免费提供 3 张证书和 1 个用户。 ❓
   * [CertObserver CT Search](https://certobserver.com/ct-search) - 查找记录在 Certificate Transparency 日志中的公开 SSL/TLS 证书。CT 搜索免费，但 CT 监控为付费功能。 ✅
   * [CertPost](https://www.certpost.ai) - 对 443 端口或自定义端口（SMTP/IMAP）上的 SSL/TLS 证书进行实时监控。直接读取线上返回的证书，进行完整证书链校验，并在证书到期前通过 email 或 webhook 发出告警。免费版可永久监控 3 张证书。 ✅
   * [Chainguard](https://www.chainguard.dev/) - Hardened, minimal container images and a software supply chain security platform. The Starter plan is free with no credit card: five users, five container images, 50,000 dependency pulls and 100 GB of artifact storage per month. ❓
   * [Corgea](https://corgea.com/) - 免费的自主安全平台，可在 20 多种语言和框架中查找、验证并修复不安全的代码和依赖包。免费计划包含 1 个用户和 2 个仓库。 ✅
   * [crypteron.com](https://www.crypteron.com/) - 云优先、对开发者友好的安全平台，防止 .NET 和 Java 应用中的数据泄露。 ✅
+  * [ctlogs.dev](https://ctlogs.dev/) - Search the public Certificate Transparency record for TLS certificates by domain, subdomain, organization, IP address, serial or fingerprint, on the website or through a JSON API. Free API key for non-commercial use: 10,000 credits/month, 100 requests/hour. One request at a time, covering certificates valid now or expired within the last 90 days. ❓
   * [CyberChef](https://gchq.github.io/CyberChef/) - 一款简单直观的 Web 应用，无需复杂工具或编程语言即可分析和解码/编码数据，堪称密码学与加密领域的瑞士军刀。所有功能免费使用，无任何限制。开源，可自行部署。 🟡
   * [CyberShield Studio](https://cybershieldstudio.com/) - Security monitoring for e-commerce store operators and developers. Weekly scans for JavaScript changes or injection, tracking before consent, security header settings, and vulnerable client-side libraries and WordPress plugins. Free plan monitors 1 store (home page + checkout path) with 30 days of history. No credit card required. ❓
   * [DJ Checkup](https://djcheckup.com) - 使用这款免费的自动化体检工具扫描你的 Django 站点是否存在安全缺陷。由 Pony Checkup 网站 fork 而来。 ✅
@@ -778,6 +786,7 @@
   * [SMSGate](https://sms-gate.app) - SMS Gateway for Android™ 可通过云路由在你的设备上收发短信。云服务完全免费（日发送量超过 10,000 条消息时建议告知官方，以维持所有用户的服务质量）。 ✅
   * [SuprSend](https://www.suprsend.com/) - SuprSend 是一套通知基础设施，以 API-first 方式简化产品通知。只需一个通知 API，即可在多个渠道创建并投递事务性、定时任务（crons）和用户运营类通知。免费计划每月 10,000 条通知，支持摘要（digest）、批量（batch）、多渠道、偏好设置、租户（tenant）、广播（broadcast）等多种工作流节点。 ✅
   * [synadia.com](https://synadia.com/ngs) - [NATS.io](https://nats.io) 托管服务。全球部署，可选 AWS、GCP 和 Azure。永久免费：单条消息最大 4k、50 个活跃连接、每月 5GB 数据。 ✅
+  * [textbee.dev](https://textbee.dev) - Open-source Android SMS gateway. Send and receive SMS through your own Android device with a REST API and webhooks. Free to send and receive up to 300 messages per month. ❓
   * [webpushr](https://www.webpushr.com/) - Web Push 通知——最多 10k 订阅者免费，推送通知不限量，支持浏览器内消息。 ✅
   * [vask](https://vask.dev) - 实时消息服务，兼容 Pusher。Dev 档免费，但仅限本地开发使用，包含 100 个并发连接、每月 1,000,000 次广播、不限量的客户端事件、32kb 消息大小上限。 ❓
 
@@ -855,6 +864,7 @@
   * [LastPing](https://lastping.dev) - 面向 AI agent、cron 任务和 CI 的死人开关（dead man's switch）监控。个人免费，监控项和通知目标数量不限。让 AI agent 为包括它们自身在内的一切搭建监控。 ✅
   * [linkok.com](https://linkok.com) - 在线死链检查工具，最多 100 页的小型网站可免费使用，开源项目完全免费。 ✅
   * [loader.io](https://loader.io/) - 免费的负载测试工具，有一定限制。 ✅
+  * [LogFunnel](https://logfunnel.com) - Event tracking and alerts for apps and background jobs. Free plan: 3,000 events/month, 7 days of history, 1 alert channel (Slack, Discord, Telegram or webhook), funnels over 7 days. ❓
   * [MarionetteOps.com](https://www.marionetteops.com/) - 服务器监控、公开状态页以及服务 uptime 监控。 ✅
   * [Middleware.io](https://middleware.io/) - Middleware 可观测性平台，提供对应用与技术栈的完整可见性，便于大规模监控和诊断问题。面向开发者社区提供永久免费计划：日志监控最多 1M 条日志事件，基础设施监控与 APM 最多支持 2 台主机。 ✅
   * [Monitorable](https://monitorable.io) - Server health monitoring for Linux (bare metal, VMs, LXC): host and Docker metrics, systemd services and SMART disk health, with alerting, OpenTelemetry Collector agent. Free for 3 servers, no card required. ❓
@@ -888,6 +898,7 @@
   * [SweetUptime](https://dicloud.net/sweetuptime-server-uptime-monitoring/) - 服务器监控、uptime 监控、DNS 与域名监控。免费额度可监控 10 台服务器、10 个 uptime 监控项和 10 个域名。 ❓
   * [syagent.com](https://syagent.com/) - 非商业免费服务器监控服务，提供告警与指标。 ❓
   * [The Network Tools](https://thenetworktools.com) - Automated domain and network infrastructure monitoring: scheduled DNS health, SSL certificate expiry, and email security (SPF/DKIM/DMARC) checks with public API and MCP server. Free tier includes 3 monitored domains, webhooks, and 100 req/min API. ❓
+  * [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) - offers 10 free monitors with HTTP, ping or TCP checks every five minutes and one hosted status page. ❓
   * [UptimeObserver.com](https://uptimeobserver.com) - 获取 20 个 uptime 监控项，检查间隔 5 分钟，并附带可自定义的状态页——即使用于商业用途。可通过 email 和 Telegram 接收无限制的实时通知。开始使用无需信用卡。 ✅
   * [uptimetoolbox.com](https://uptimetoolbox.com/) - 免费监控 5 个网站，检查间隔 3 分钟，提供公开状态页。 ✅
   * [Wachete](https://www.wachete.com) - 监控 5 个页面，每 24 小时检查一次。 ✅
@@ -895,6 +906,7 @@
   * [Xitoring.com](https://xitoring.com/) - Uptime 监控免费 20 个，Linux 和 Windows Server 监控免费 5 个，Status page 免费 1 个——另提供移动应用、多种通知渠道等更多功能！ ✅
   * [UptimeRobot](https://uptimerobot.com/) - 面向个人爱好项目的免费 uptime 监控服务。包含 50 个监控项，检查间隔为 5 分钟，支持 HTTP、ping、端口及关键词监控。 ✅
   * [Pingaroo](https://pingaroo.dev/) - 1 website, 2 URLs, uptime check with 15 minutes interval, SSL/DNS/domain checks, email alerts, no credit card needed. ❓
+  * [ViewMend](https://viewmend.com/) - Website change monitoring: checks your pages on a schedule and shows what changed in the text, layout and SEO fields, with before and after side by side. Free plan: 1 site, 3 pages checked daily, uptime monitoring for 1 page, 90 days of history, no credit card needed. ❓
 
 **[⬆️ 返回顶部](#table-of-contents)**
 
@@ -996,6 +1008,7 @@
   * [Emailvalidation.io](https://emailvalidation.io) - 每月 100 次免费邮箱验证 ✅
   * [Emitlo](https://emitlo.com) - 每月免费 12,000 封邮件，提供 Email API 和 SMTP，支持 SPF/DKIM/DMARC，无需信用卡。 ✅
   * [EtherealMail](https://ethereal.email) - Ethereal 是一个假的 SMTP 服务，主要面向 Nodemailer 和 EmailEngine 用户（但不限于此）。它是一个完全免费的“反事务”（anti-transactional）邮件服务，消息永远不会被真正投递。 ✅
+  * [FlatInbox](https://flatinbox.com) - Free business email on your own domain: 500 emails sent and 5,000 received a month, 10 GB storage, unlimited team members, addresses and domains. No credit card required. ❓
   * [forwardemail.net](https://forwardemail.net) - 为自定义域名提供免费邮件转发。可使用你的域名创建并转发不限数量的电子邮件地址（**注意**：因垃圾邮件问题，使用 .casa、.cf、.click、.email、.fit、.ga、.gdn、.gq、.lat、.loan、.london、.men、.ml、.pl、.rest、.ru、.tk、.top、.work 这些 TLD 需付费） ✅
   * [FrostyVerify](https://frostyverify.com) - Email verification, usable through a web app, a REST API and an MCP server + 1,000 Free Email verifications a month, no card ❓
   * [Groundmail](https://groundmail.dev) - Transactional email API and SMTP relay. 3,000 emails/month free (100/day), three domains, three agent mailboxes, inbound email included. ❓
@@ -1099,8 +1112,9 @@
   * [Formcarry.com](https://formcarry.com) - HTTP POST 表单端点，免费套餐每月允许 100 次提交。 ❓
   * [Formester.com](https://formester.com) - 在你的网站上分享并嵌入外观独特的表单——创建表单的数量不限，也没有按套餐限制功能。免费额度为每月最多 100 次提交。 ✅
   * [Formgong](https://formgong.com/) - Multilingual form backend for generated websites that need contact or other forms. Free tier: 250 submissions/month, email and Telegram notifications. ❓
-  * [Forminit](https://forminit.com/) - 面向开发者的 Headless 表单后端服务。免费套餐每月允许 100 次表单提交，包含文件上传、服务端字段校验、邮件通知、垃圾信息防护以及 Zapier 集成。 🟡
+  * [Forminit](https://forminit.com/) - Headless form backend for websites and apps. The free plan includes 250 submissions per month, file uploads with 100 MB of storage, server-side validation, and spam protection. Classify submissions with AI, track trends with form analytics, and automate notifications through email, Slack, Discord, or webhooks. Conditional workflows, Zapier integration, and CSV export are also included. ❓
   * [FormKeep.com](https://www.formkeep.com/) - 提供不限数量的表单，每月 50 次提交额度，包含垃圾信息防护、邮件通知，以及可导出 HTML 的拖拽式设计器。其他功能包括自定义字段规则、团队协作，以及与 Google Sheets、Slack、ActiveCampaign 和 Zapier 的集成。 ✅
+  * [Formkove](https://formkove.com/) - Form backend for HTML and JS forms with AI spam filtering, honeypot and Turnstile support, email notifications, CSV exports, and a hosted MCP server. Free tier includes 300 submissions/month plus a 50-submission trial of AI tags, routing, and integrations (Slack, Teams, Discord, Sheets, webhooks, and more). ❓
   * [Form Plume](https://formplume.com) - Form Plume 是一个面向 HTML 和 JavaScript 表单的表单后端服务。只需一个 endpoint，即可获得垃圾信息过滤、邮件通知、文件上传、webhook 以及一个整洁的收件箱。免费额度为每月 500 次提交。 ❓
   * [Formlane](https://smallwerk.com/formlane) - Formlane is a form backend for static websites, site builders or AI-built apps. One endpoint gets email notifications with reply-to, spam-filtering without captcha and a CSV export. All submissions are stored in Frankfurt. Free Plan: 250 submissions/mo, no trial. ❓
   * [formlets.com](https://formlets.com/) - 在线表单，每月不限单页表单数量，每月 100 次提交，支持邮件通知。 ❓
@@ -1140,7 +1154,7 @@
   * [Braintrust](https://www.braintrustdata.com/) - 面向 Gen AI 的 Evals、prompt playground 与数据管理。免费计划每周提供最多 1,000 条私有 eval 数据行。 🟡
   * [Clair](https://askclair.ai/) - Clinical AI Reference。学生可免费使用其专业工具套件，包含 Open Search、Clinical Summary、Med Review、Drug Interactions、ICD-10 Codes 和 Stewardship。另提供专业套件的免费试用。 ✅
   * [Comet Opik](https://www.comet.com/site/products/opik/) - 在开发与生产全生命周期中评估、测试并上线 LLM 应用。[#开源](https://github.com/comet-ml/opik/) ✅
-  * [evalship](https://evalship.com) - Tests, monitors and optimizes every AI call your product makes, and notifies you when one fails. Free for 1 private repo for 2 users, 5,000 events a month, 30 days of history. Free for public repos. ❓
+  * [evalship](https://evalship.com) - Catches issues in your AI prompts and responses: simple monitoring and evals for shipping AI-powered features daily. Free for 1 private repo for 2 users, 250,000 events a month, 30 days of history. Free for public repos. ❓
   * [Future AGI](https://futureagi.com) - 开源平台，用于评估、观测和改进 LLM 与 AI agent 应用，提供 tracing、evals、模拟和 guardrails。免费层包含 50GB 存储、2K eval credits、每月 100K 次 AI 网关请求、1M token 的文本 agent 模拟和 60 分钟语音模拟，另有不限量的项目/席位，以及平台成本为 $0 的 BYOK LLM-as-judge。[#开源](https://github.com/future-agi/future-agi) ✅
   * [Gonka Broker](https://gonkabroker.com/) - 由去中心化 Gonka.ai GPU 网络提供的 OpenAI 兼容 API，服务开源模型。每月 1M+ 免费 token。可与众多 AI 工具轻松集成。 ✅
   * [Langfuse](https://langfuse.com/) - 开源 LLM 工程平台，帮助团队协作调试、分析和迭代 LLM 应用。永久免费计划包含每月 50k 条 observations 和全部平台功能。[#开源](https://github.com/langfuse/langfuse) ✅
@@ -1288,6 +1302,7 @@
   * [render.com](https://render.com) - 统一云平台，可用于构建和运行应用与网站，提供免费 SSL、全球 CDN、私有网络以及从 Git 自动部署，web 服务、数据库和静态网页均有完全免费的套餐。 ✅
   * [Revdoku](https://revdoku.com/) - 直接从 ChatGPT、Claude、Codex 等 AI agent 发布文件、报告和自定义微型站点，可设为公开或密码保护网站。免费额度：2GB 存储、2 个在线站点/应用、1 个数据库（25 MB）、3 个 AI 连接、每个 bucket 1k 个文件（单文件 100 MB）、基础分析。 ❓
   * [ShipStatic](https://shipstatic.com) - AI agent 可自主驱动的静态托管服务：运行 `npx @shipstatic/ship ./dist` 即可上线网站，无需安装、无需注册、无需代码仓库、无需构建。同时提供 MCP、SDK 和 API。免费账户的网站可永久保留，附带自动 HTTPS、全球边缘分发和不限流量带宽；自定义域名为付费功能。 ❓
+  * [Solta](https://solta.now) - Solta turns a file into a site with its own link. Paste HTML, drop a folder or a PDF, and share it. The MCP connector lets Claude, ChatGPT and any other AI app that supports MCP publish and update sites for you. The free plan includes 2 live sites, 100 MB of storage and uploads up to 10 MB. Publishing works without an account. ❓
   * [SourceForge](https://sourceforge.net/) - 免费查找、创建和发布开源软件 ✅
   * [surge.sh](https://surge.sh/) - 面向前端开发者的静态网站发布服务。支持不限数量的站点，可绑定自定义域名 🟡
   * [tilda.cc](https://tilda.cc/) - 一个站点、50 个页面、50 MB 存储空间，170+ 个区块中仅开放主要的预定义区块，不支持自定义字体、favicon 和自定义域名。 ✅
@@ -1521,6 +1536,7 @@
   * [QuickChart](https://quickchart.io) - 生成可嵌入的图片式图表、图形和二维码。 ✅
   * [redbooth.com](https://redbooth.com) - P2P 文件同步服务，最多 2 名用户可免费使用。 🔴
   * [resmush.it](https://resmush.it) - reSmush.it 是一个免费的图片优化 API，已集成到 WordPress、Drupal、Magento 等常见 CMS 中。reSmush.it 是使用量最大的图片优化 API，已处理超过 70 亿张图片，且至今仍然免费。 ✅
+  * [Rixl](https://rixl.com) - Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs. Free tier ($0/month) includes 50 GB video storage, 1 GB image storage, up to 3 team members, and 100 API calls/hour. ❓
   * [sirv.com](https://sirv.com/) - 智能图片 CDN，支持实时图片优化与缩放。免费额度包含 500 MB 存储空间和 2 GB 流量。 ✅
   * [SlingSite](https://slingsite.github.io) - 免费批量生成图片和视频的所有优化版本。每张图片可获得以下格式：AVIF、WEBP 和 JPG，分别对应三种选定分辨率（桌面端、平板、移动端）；视频则可获得：WebM（VP9 编码）、MP4（HEVC，即 H.265 编码）和 MP4（AVC，即 H.264 编码），外加取自首帧的封面图。 ✅
   * [sync.com](https://www.sync.com/) - 端到端云存储服务，提供 5 GB 免费存储空间。 ✅
@@ -1536,6 +1552,7 @@
 <a id="sec-40"></a>
 ## 设计与 UI
 
+  * [app.page](https://app.page) - A website builder for landing, support and privacy pages that app stores ask for. Free for 1 app, and includes access to all themes, multi-language support, free subdomain with a small app.page badge and hosting. It also has a free screenshot generator with no account needed. ❓
   * [Beste](https://beste.co) - 基于 shadcn/ui 区块、以组合优先（composition-first）为理念的网站构建器。免费计划支持绑定自己的自定义域名，并包含不限数量的页面、多语言支持、博客、表单和托管。 ✅
   * [BoxySVG](https://boxy-svg.com) - 一款可安装的免费 Web 应用，用于绘制 SVG，并可导出为 SVG、PNG、JPEG 等格式。 ✅
   * [BrandIcons](https://brandicons.dev) - Favicon API。基于 AI 的图标发现能力，即使域名没有图标、甚至没有网站服务器也能找到图标。免费额度为每月 500,000 次请求，需附带署名（attribution）。 ✅
@@ -1585,11 +1602,13 @@
   * [Geokeo api](https://geokeo.com) - 带语言纠错等功能的地理编码 API，覆盖全球，每天 2,500 次免费查询。 ✅
   * [graphhopper.com](https://www.graphhopper.com/) - 为 Routing、Route Optimization、Distance Matrix、Geocoding 和 Map Matching 提供免费的开发者套餐。 ✅
   * [here](https://developer.here.com/) - 面向地图和位置感知类应用的 API 与 SDK，每月 250k 次事务免费。 ✅
-  * [IP Geolocation](https://ipgeolocation.io/) - 提供免费的 DEVELOPER 套餐，每月 30K 次请求。 ✅
+  * [IPGeolocation.io](https://ipgeolocation.io/) - The free Developer plan includes 1,000 API credits per day and allows production and commercial use. ❓
   * [ipstack](https://ipstack.com/) - 通过 IP 地址定位并识别网站访客。 ✅
   * [LatLng](https://www.latlng.work) - 地理编码、逆地理编码、地点、静态地图和矢量地图瓦片 API。免费层包含每天 3,000 次地理编码请求、300 次逆地理编码请求和 100 张静态地图图片。 ✅
   * [locationiq.com](https://locationiq.com/) - 地理编码、地图和 Routing API。每天 5,000 次请求免费。 ✅
   * [mapbox.com](https://www.mapbox.com/) - 地图、地理空间服务及用于展示地图数据的 SDK。 🔴
+  * [mapmira.com](https://mapmira.com/) - Map tiles, geocoding, routing, and map matching APIs. Free each month: 25,000 map loads, 100,000 raw tiles, 30,000 search units, 20,000 routing units, and 10,000 matching units. ❓
+  * [mapricot.com](https://mapricot.com/) - Free map tiles, plus geocoding, places, routing, and IP lookup APIs. 250,000 free requests every 30 days. ❓
   * [maps.stamen.com](https://maps.stamen.com/) - 免费的地图瓦片与瓦片托管服务。 ✅
   * [maptiler.com](https://www.maptiler.com/cloud/) - 矢量地图、地图服务及用于地图可视化的 SDK。提供每周更新的免费矢量瓦片和四种地图样式。 ✅
   * [nominatim.org](https://nominatim.org/) - OpenStreetMap 的免费地理编码服务，提供全球地址搜索功能和逆地理编码能力。 ✅
@@ -1648,7 +1667,6 @@
   * [pterocos](https://pterocos.eu.org) - 一个免费开源的面向前端开发者的浏览器端编码环境。使用 VS Code 级别的编辑器（Monaco）编写 HTML、CSS 和 JS，支持实时预览、SCSS/TypeScript/Babel，并配有用于调试和建议的 AI 聊天助手。所有项目保存到本地存储。永久免费——无需注册账号。 ✅
   * [Paiza](https://paiza.cloud/en/) - 在浏览器中开发 Web 应用，无需任何本地环境配置。免费版提供一台服务器，生命周期为 24 小时，每天可运行 4 小时，配备 2 个 CPU 核心、2 GB 内存和 1 GB 存储。 ✅
   * [PHPSandbox](https://phpsandbox.io/) - PHP 在线开发环境。 ❓
-  * [Replit](https://replit.com/) - 支持多种编程语言的云端编码环境。 ✅
   * [RunMat](https://runmat.com/sandbox) - 浏览器中的 GPU 加速数值计算 IDE。可编写并运行 MATLAB 语法的 .m 文件，通过 WebAssembly 和 WebGPU 自动获得 GPU 加速。无需安装、无需账号、无许可费用。开源运行时，支持 CLI、NPM 包和 Jupyter kernel。 ❓
   * [SoloLearn](https://code.sololearn.com) - 适合运行代码片段的云端编程演练场，支持多种编程语言。运行代码无需注册，但在平台上保存代码则需要注册。还为初中级学习者提供免费课程。 ✅
   * [stackblitz.com](https://stackblitz.com/) - 在线/云端代码 IDE，用于创建、编辑和部署全栈应用。支持各种流行的基于 NodeJs 的前端与后端框架。创建新项目的短链接：[https://node.new](https://node.new)。 ✅
@@ -1663,7 +1681,7 @@
 
 <a id="sec-44"></a>
 ## 分析、事件与统计
-
+  * [A7s](https://a7s.ai/) - Web analytics for the AI agent era with separate human and AI traffic tracking, revenue attribution, GSC SEO radars, and a remote MCP server. Free tier includes 5 sites, 100k monthly human pageviews, unbilled AI traffic and custom events, and forever daily totals. ❓
   * [amplitude.com](https://amplitude.com/) - 每月 100 万事件，最多 2 个应用 ❓
   * [AppFit](https://appfit.io) - AppFit 是一款综合性的分析与产品管理工具，旨在实现跨平台的分析数据与产品更新的无缝管理。免费计划包含每月 10,000 个事件、产品日志与每周洞察。 ❓
   * [Aptabase](https://aptabase.com) - 开源、注重隐私且简洁的移动与桌面应用分析工具。提供 Swift、Kotlin、React Native、Flutter、Electron 等多种 SDK。每月最多 20,000 个事件免费。 ❓
@@ -1703,6 +1721,7 @@
   * [TraceLog](https://tracelog.io/) - 面向电商的 AI 分析服务。用自然语言就你的分析数据提问，获取可执行的建议，并借助 AI 驱动的洞察提升收入。每月最多 10k 事件免费。 ❓
   * [Trackingplan](https://www.trackingplan.com/) - 自动检测数字分析、营销数据与像素（pixel）方面的问题，维护始终最新的 tracking plan，并促进无缝协作。可将其部署到有真实流量的生产环境，或无需编写代码即可为回归测试添加分析覆盖。 ❓
   * [TrackWith Dicloud](https://dicloud.net/trackwith-privacy-focused-analytics/) - 免费的轻量级隐私优先 Google Analytics 替代品。页面浏览量、访客数不限量，页面热力图与目标追踪也不限量。免费版支持最多 3 个域名，每个域名 600 次会话回放。 ❓
+  * [TruVisits](https://truvisits.app) - Privacy-first Web and Product analytics platform, that counts only human visits with bots sorted out, with goals, funnels, journey, errors, and an MCP for AI assistants. Free Plan :Unlimited Sites, 25,000 human pageviews per month, 50,000 for the first 30 days with 6 months of data retention. ❓
   * [Umami](https://umami.is/) - 简单、快速、注重隐私的开源 Google Analytics 替代品。 ✅
 
 **[⬆️ 返回顶部](#table-of-contents)**

@@ -1,4 +1,4 @@
-# 消息传递与流处理（22 条服务）
+# 消息传递与流处理（23 条服务）
 
 
   * [Ably](https://www.ably.com/) - 实时消息服务，具备在线状态、消息持久化与可靠送达保证。免费计划包含每月 3m 条消息、100 个峰值连接和 100 个峰值频道。 ✅
@@ -21,6 +21,7 @@
   * [SMSGate](https://sms-gate.app) - SMS Gateway for Android™ 可通过云路由在你的设备上收发短信。云服务完全免费（日发送量超过 10,000 条消息时建议告知官方，以维持所有用户的服务质量）。 ✅
   * [SuprSend](https://www.suprsend.com/) - SuprSend 是一套通知基础设施，以 API-first 方式简化产品通知。只需一个通知 API，即可在多个渠道创建并投递事务性、定时任务（crons）和用户运营类通知。免费计划每月 10,000 条通知，支持摘要（digest）、批量（batch）、多渠道、偏好设置、租户（tenant）、广播（broadcast）等多种工作流节点。 ✅
   * [synadia.com](https://synadia.com/ngs) - [NATS.io](https://nats.io) 托管服务。全球部署，可选 AWS、GCP 和 Azure。永久免费：单条消息最大 4k、50 个活跃连接、每月 5GB 数据。 ✅
+  * [textbee.dev](https://textbee.dev) - Open-source Android SMS gateway. Send and receive SMS through your own Android device with a REST API and webhooks. Free to send and receive up to 300 messages per month. ❓
   * [webpushr](https://www.webpushr.com/) - Web Push 通知——最多 10k 订阅者免费，推送通知不限量，支持浏览器内消息。 ✅
   * [vask](https://vask.dev) - 实时消息服务，兼容 Pusher。Dev 档免费，但仅限本地开发使用，包含 100 个并发连接、每月 1,000,000 次广播、不限量的客户端事件、32kb 消息大小上限。 ❓
 

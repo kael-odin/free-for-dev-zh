@@ -1,4 +1,4 @@
-# 监控（74 条服务）
+# 监控（77 条服务）
 
 
   * [12happy](https://www.12hpy.com/) - Free uptime service monitoring with status page for your product. Apps for both iOS and Android, notifications via Slack, Telegram and E-mail. Various locations. Free plan includes 50 monitors checked every 5 minutes. ❓
@@ -35,6 +35,7 @@
   * [LastPing](https://lastping.dev) - 面向 AI agent、cron 任务和 CI 的死人开关（dead man's switch）监控。个人免费，监控项和通知目标数量不限。让 AI agent 为包括它们自身在内的一切搭建监控。 ✅
   * [linkok.com](https://linkok.com) - 在线死链检查工具，最多 100 页的小型网站可免费使用，开源项目完全免费。 ✅
   * [loader.io](https://loader.io/) - 免费的负载测试工具，有一定限制。 ✅
+  * [LogFunnel](https://logfunnel.com) - Event tracking and alerts for apps and background jobs. Free plan: 3,000 events/month, 7 days of history, 1 alert channel (Slack, Discord, Telegram or webhook), funnels over 7 days. ❓
   * [MarionetteOps.com](https://www.marionetteops.com/) - 服务器监控、公开状态页以及服务 uptime 监控。 ✅
   * [Middleware.io](https://middleware.io/) - Middleware 可观测性平台，提供对应用与技术栈的完整可见性，便于大规模监控和诊断问题。面向开发者社区提供永久免费计划：日志监控最多 1M 条日志事件，基础设施监控与 APM 最多支持 2 台主机。 ✅
   * [Monitorable](https://monitorable.io) - Server health monitoring for Linux (bare metal, VMs, LXC): host and Docker metrics, systemd services and SMART disk health, with alerting, OpenTelemetry Collector agent. Free for 3 servers, no card required. ❓
@@ -68,6 +69,7 @@
   * [SweetUptime](https://dicloud.net/sweetuptime-server-uptime-monitoring/) - 服务器监控、uptime 监控、DNS 与域名监控。免费额度可监控 10 台服务器、10 个 uptime 监控项和 10 个域名。 ❓
   * [syagent.com](https://syagent.com/) - 非商业免费服务器监控服务，提供告警与指标。 ❓
   * [The Network Tools](https://thenetworktools.com) - Automated domain and network infrastructure monitoring: scheduled DNS health, SSL certificate expiry, and email security (SPF/DKIM/DMARC) checks with public API and MCP server. Free tier includes 3 monitored domains, webhooks, and 100 req/min API. ❓
+  * [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) - offers 10 free monitors with HTTP, ping or TCP checks every five minutes and one hosted status page. ❓
   * [UptimeObserver.com](https://uptimeobserver.com) - 获取 20 个 uptime 监控项，检查间隔 5 分钟，并附带可自定义的状态页——即使用于商业用途。可通过 email 和 Telegram 接收无限制的实时通知。开始使用无需信用卡。 ✅
   * [uptimetoolbox.com](https://uptimetoolbox.com/) - 免费监控 5 个网站，检查间隔 3 分钟，提供公开状态页。 ✅
   * [Wachete](https://www.wachete.com) - 监控 5 个页面，每 24 小时检查一次。 ✅
@@ -75,6 +77,7 @@
   * [Xitoring.com](https://xitoring.com/) - Uptime 监控免费 20 个，Linux 和 Windows Server 监控免费 5 个，Status page 免费 1 个——另提供移动应用、多种通知渠道等更多功能！ ✅
   * [UptimeRobot](https://uptimerobot.com/) - 面向个人爱好项目的免费 uptime 监控服务。包含 50 个监控项，检查间隔为 5 分钟，支持 HTTP、ping、端口及关键词监控。 ✅
   * [Pingaroo](https://pingaroo.dev/) - 1 website, 2 URLs, uptime check with 15 minutes interval, SSL/DNS/domain checks, email alerts, no credit card needed. ❓
+  * [ViewMend](https://viewmend.com/) - Website change monitoring: checks your pages on a schedule and shows what changed in the text, layout and SEO fields, with before and after side by side. Free plan: 1 site, 3 pages checked daily, uptime monitoring for 1 page, 90 days of history, no credit card needed. ❓
 
 **[⬆️ 返回顶部](#table-of-contents)**
 

@@ -1,4 +1,4 @@
-# 团队与协作工具（82 条服务）
+# 团队与协作工具（83 条服务）
 
 
   * [3Cols](https://3cols.com/) - 一款免费的云端代码片段管理器，支持个人使用与协作场景。 ❓
@@ -56,6 +56,7 @@
   * [SiteDots](https://sitedots.com/) - 直接在你的网站上共享网站项目的反馈，无需模拟、canvas 或其他变通手段。免费层功能完整可用。 ✅
   * [Slab](https://slab.com/) - 面向团队的现代知识管理服务。最多 10 名用户免费。 ✅
   * [slack.com](https://slack.com/) - 不限用户数免费使用，部分功能有所限制。 ✅
+  * [specgit](https://specgit.com/) - Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and boards right beside the code in GitHub, across browser, Obsidian, and MCP. Connects editing, inline comments, approvals, and publishing to how GitHub works natively, via commits, review threads, and merges, saving only what you changed. Free for 1 repository with unlimited collaborators, live editing, and draft commits, plus 5 publishes to main/week. ❓
   * [StatusPile](https://www.statuspile.com/) - 一个“状态页的状态页”。可以用它来追踪你的上游服务商的状态页。 ✅
   * [Stickies](https://stickies.app/) - 用于头脑风暴、内容整理和笔记的可视化协作应用。免费版最多 3 个 Walls、不限用户数、1 GB 存储。 ✅
   * [MeetBackdrops](https://meetbackdrops.com) - 为 Zoom、Microsoft Teams 和 Google Meet 视频通话提供免费高清虚拟背景。1,000+ 个工作室设计的环境，无需注册。 ✅

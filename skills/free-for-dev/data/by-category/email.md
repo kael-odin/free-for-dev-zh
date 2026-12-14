@@ -1,4 +1,4 @@
-# 邮件（87 条服务）
+# 邮件（88 条服务）
 
 
   * [Unitpost](https://www.unitpost.com/) - AI-First Transactional & Marketing Email Service. Free tier: 5,000 emails/mo, 200 emails/day, 10,000 contacts, 5 domains. No credit card required. SDKs, MCP and REST API available. ❓
@@ -33,6 +33,7 @@
   * [Emailvalidation.io](https://emailvalidation.io) - 每月 100 次免费邮箱验证 ✅
   * [Emitlo](https://emitlo.com) - 每月免费 12,000 封邮件，提供 Email API 和 SMTP，支持 SPF/DKIM/DMARC，无需信用卡。 ✅
   * [EtherealMail](https://ethereal.email) - Ethereal 是一个假的 SMTP 服务，主要面向 Nodemailer 和 EmailEngine 用户（但不限于此）。它是一个完全免费的“反事务”（anti-transactional）邮件服务，消息永远不会被真正投递。 ✅
+  * [FlatInbox](https://flatinbox.com) - Free business email on your own domain: 500 emails sent and 5,000 received a month, 10 GB storage, unlimited team members, addresses and domains. No credit card required. ❓
   * [forwardemail.net](https://forwardemail.net) - 为自定义域名提供免费邮件转发。可使用你的域名创建并转发不限数量的电子邮件地址（**注意**：因垃圾邮件问题，使用 .casa、.cf、.click、.email、.fit、.ga、.gdn、.gq、.lat、.loan、.london、.men、.ml、.pl、.rest、.ru、.tk、.top、.work 这些 TLD 需付费） ✅
   * [FrostyVerify](https://frostyverify.com) - Email verification, usable through a web app, a REST API and an MCP server + 1,000 Free Email verifications a month, no card ❓
   * [Groundmail](https://groundmail.dev) - Transactional email API and SMTP relay. 3,000 emails/month free (100/day), three domains, three agent mailboxes, inbound email included. ❓

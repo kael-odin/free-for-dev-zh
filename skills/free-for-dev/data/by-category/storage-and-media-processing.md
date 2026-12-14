@@ -1,4 +1,4 @@
-# 存储与媒体处理（53 条服务）
+# 存储与媒体处理（54 条服务）
 
 
   * [AndroidFileHost](https://androidfilehost.com/) - 免费文件分享平台，速度、带宽、文件数量、下载次数等均不设限制。主要面向 Android 开发相关文件，如 APK 构建包、自定义 ROM 及各类修改文件等，但似乎也接受其他任意文件。 ✅
@@ -45,6 +45,7 @@
   * [QuickChart](https://quickchart.io) - 生成可嵌入的图片式图表、图形和二维码。 ✅
   * [redbooth.com](https://redbooth.com) - P2P 文件同步服务，最多 2 名用户可免费使用。 🔴
   * [resmush.it](https://resmush.it) - reSmush.it 是一个免费的图片优化 API，已集成到 WordPress、Drupal、Magento 等常见 CMS 中。reSmush.it 是使用量最大的图片优化 API，已处理超过 70 亿张图片，且至今仍然免费。 ✅
+  * [Rixl](https://rixl.com) - Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs. Free tier ($0/month) includes 50 GB video storage, 1 GB image storage, up to 3 team members, and 100 API calls/hour. ❓
   * [sirv.com](https://sirv.com/) - 智能图片 CDN，支持实时图片优化与缩放。免费额度包含 500 MB 存储空间和 2 GB 流量。 ✅
   * [SlingSite](https://slingsite.github.io) - 免费批量生成图片和视频的所有优化版本。每张图片可获得以下格式：AVIF、WEBP 和 JPG，分别对应三种选定分辨率（桌面端、平板、移动端）；视频则可获得：WebM（VP9 编码）、MP4（HEVC，即 H.265 编码）和 MP4（AVC，即 H.264 编码），外加取自首帧的封面图。 ✅
   * [sync.com](https://www.sync.com/) - 端到端云存储服务，提供 5 GB 免费存储空间。 ✅
