@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **署名与免责声明**：本清单翻译自 [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)（[free-for.dev](https://free-for.dev/)）。原始清单由原作者与 1600+ 贡献者编纂维护，版权归原作者所有；原仓库未声明开源许可证，本项目仅为便于中文读者查阅的非商业翻译镜像，如版权方有异议将按要求处理。本站与所列服务无任何关联，免费档信息以各官方页面为准，随时可能变动。
 
-**上游同步**：2026-12-14T01:24:04.668Z · 上游版本 `c2c523354559` · 每日自动同步
+**上游同步**：2026-12-15T01:23:03.178Z · 上游版本 `8a48cafae538` · 每日自动同步
 
 **「大陆可用性」标注**由 AI 辅助生成，仅供参考，欢迎提 PR 修正（编辑 `data/overrides.json`）：
 
@@ -347,6 +347,7 @@
   * [OCR.Space](https://ocr.space/) - OCR API，可解析图片和 PDF 文件并以 JSON 格式返回文本结果。每月 25,000 次请求免费，文件大小上限 1MB。 ✅
   * [Onyxcine PDF API](https://onyxcine.com/pdf) - Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/month with 2x rollover, no credit card required. ❓
   * [OpenAPI3 Designer](https://openapidesigner.com/) - 免费以可视化方式创建 Open API 3 定义。 ✅
+  * [OpenFingerprint](https://openfingerprint.com) - Open source browser fingerprinting and signup abuse checks, server side included. Self-host it or use the hosted API. 500 unique visitors/month free. ❓
   * [Orshot](https://orshot.com) - Automate Videos, PDFs and Images from templates via API, n8n, Zapier and AI Agents. Design templates in a visual editor (or import from Canva or Figma), then automate bulk generation from your data source. The free plan includes 100 render credits every month. ❓
   * [Parseur](https://parseur.com) - 每月 20 页免费：从 PDF、电子邮件中提取数据。AI 驱动，提供完整 API 访问。 ✅
   * [PDF-API.io](https://pdf-api.io) - PDF 自动化 API，提供可视化模板编辑器或 HTML 转 PDF、动态数据集成，以及通过 API 进行 PDF 渲染。免费计划包含 1 个模板、每月 100 份 PDF。 ✅

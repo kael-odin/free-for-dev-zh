@@ -1,4 +1,4 @@
-# API、数据与机器学习（158 条服务）
+# API、数据与机器学习（159 条服务）
 
 
   * [Abstract API](https://www.abstractapi.com) - 面向多种用例的 API 套件，包括 IP 地理定位、电话号码验证和邮箱验证等。 ✅
@@ -108,6 +108,7 @@
   * [OCR.Space](https://ocr.space/) - OCR API，可解析图片和 PDF 文件并以 JSON 格式返回文本结果。每月 25,000 次请求免费，文件大小上限 1MB。 ✅
   * [Onyxcine PDF API](https://onyxcine.com/pdf) - Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/month with 2x rollover, no credit card required. ❓
   * [OpenAPI3 Designer](https://openapidesigner.com/) - 免费以可视化方式创建 Open API 3 定义。 ✅
+  * [OpenFingerprint](https://openfingerprint.com) - Open source browser fingerprinting and signup abuse checks, server side included. Self-host it or use the hosted API. 500 unique visitors/month free. ❓
   * [Orshot](https://orshot.com) - Automate Videos, PDFs and Images from templates via API, n8n, Zapier and AI Agents. Design templates in a visual editor (or import from Canva or Figma), then automate bulk generation from your data source. The free plan includes 100 render credits every month. ❓
   * [Parseur](https://parseur.com) - 每月 20 页免费：从 PDF、电子邮件中提取数据。AI 驱动，提供完整 API 访问。 ✅
   * [PDF-API.io](https://pdf-api.io) - PDF 自动化 API，提供可视化模板编辑器或 HTML 转 PDF、动态数据集成，以及通过 API 进行 PDF 渲染。免费计划包含 1 个模板、每月 100 份 PDF。 ✅
